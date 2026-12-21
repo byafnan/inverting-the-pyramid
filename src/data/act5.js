@@ -1,0 +1,1061 @@
+window.EPISODES = (window.EPISODES || []).concat([
+  {
+    "id": "ch17",
+    "act": 5,
+    "actTitle": "Act V: The Modern Inversion",
+    "label": "Ch 17",
+    "title": "The Coach Who Wasn't a Horse",
+    "year": "1987-2004",
+    "readMinutes": 4,
+    "hook": "A shoe salesman walked into AC Milan's dressing room, tossed out Italy's favourite sweeper, and rewrote who gets to coach football.",
+    "formationId": "4-2-3-1",
+    "unlockFormation": "4-2-3-1",
+    "beats": [
+      {
+        "heading": "The Jockey Rule",
+        "text": "Arrigo Sacchi was never a star player. Before AC Milan hired him in 1987, he sold shoes for his father's factory and learned the game by watching Holland from his sofa. When critics asked how an amateur could boss world-class defenders, he dropped one of football's best one-liners: a jockey does not need to have been born a horse."
+      },
+      {
+        "heading": "Killing the Sweeper at Home",
+        "text": "Italy loved its {{libero}} and tight {{man-marking}}, so Sacchi's radical {{zonal-marking}} back four looked reckless at first. Instead of shadowing shirts, his Milan squeezed all ten outfielders into a compact 25-metre block and moved like a single organism. In April 1989 they demolished Real Madrid 5-0 in the European Cup semifinal, then hammered Steaua Bucharest 4-0 in the final. In training, Sacchi famously pitted five defenders against ten attackers to prove shape beats raw talent."
+      },
+      {
+        "heading": "Clipboards Replace Playing Careers",
+        "text": "Once Sacchi proved an outsider could conquer Europe, the dressing-room door swung open for thinkers who never lived on stadium posters. José Mourinho worked as Bobby Robson's translator before winning titles of his own, and André Villas-Boas started as a teenager mailing tactical memos. Carlos Queiroz pushed coaching science further from Portugal to Manchester United."
+      },
+      {
+        "heading": "Broccoli, Laptops, and Two Holders",
+        "text": "Arsène Wenger arrived in England in 1996 and quietly banned the post-match pints and heavy fry-ups. He brought in stretching routines, nutrition plans, and wide scouting networks that turned Arsenal into athletes who passed with speed. Meanwhile Rafael Benítez popularized the {{double-pivot}}, parking two disciplined midfielders in front of the centre-backs so four attackers could hunt ahead without leaving the house unlocked."
+      }
+    ],
+    "puzzles": [
+      {
+        "prompt": "Your new manager never played professional football, and the veteran strikers are openly laughing in training. Which proof wins them over fastest?",
+        "id": "ch17-p1",
+        "options": [
+          {
+            "label": "Show a 5-versus-10 drill where five organized defenders beat ten improvising stars",
+            "correct": true,
+            "feedback": "Spot on. Sacchi literally ran that drill with Baresi, Maldini, Costacurta, Tassotti, and Galli holding out for 15 minutes against ten attackers."
+          },
+          {
+            "label": "Give everyone extra running laps until the jokes stop",
+            "correct": false,
+            "feedback": "Fitness matters, but punishment breeds resentment. Players trust ideas they can see working on the grass."
+          },
+          {
+            "label": "Let the oldest players pick their own defensive matchups",
+            "correct": false,
+            "feedback": "That hands control straight back to old habits and defeats the whole point of a modern system."
+          }
+        ]
+      }
+    ],
+    "deepCut": {
+      "title": "Why Sacchi hated lazy genius",
+      "paragraphs": [
+        "Sacchi grew up idolizing Honvéd, Real Madrid, Brazil, and Rinus Michels's 1974 Holland. What amazed him on television was never just the guy dribbling the ball. It was how the other nine outfielders shifted together when nobody was looking at them.",
+        "He believed Italy had grown culturally cautious, convinced that weaker diets and defensive history meant sitting deep was the only smart move. By winning back-to-back European Cups with high {{pressing}} and fearless movement, he broke the spell. Even teams that hated running suddenly had to learn how to work as a unit."
+      ]
+    }
+  },
+  {
+    "id": "ch18",
+    "act": 5,
+    "actTitle": "Act V: The Modern Inversion",
+    "label": "Ch 18",
+    "title": "Total Recall",
+    "year": "1991-2005",
+    "readMinutes": 4,
+    "hook": "Greece hijacked Euro 2004 with a 1970s sweeper while José Mourinho turned patience and steel into European silverware.",
+    "formationId": "4-2-3-1",
+    "beats": [
+      {
+        "heading": "Van Gaal's Disciplined Ajax",
+        "text": "Back in Amsterdam, Louis van Gaal inherited a club nostalgic for the dreamy chaos of the 1970s and turned it into a strict machine. His 1990s Ajax kept the ball through drilled passing rectangles and turned a centre-back into a deep playmaker. Jari Litmanen, his {{number-ten}}, had to sprint back and harass opponents the second possession slipped away."
+      },
+      {
+        "heading": "No Free Rides for Artists",
+        "text": "That shift spelled trouble for the slow, luxury playmaker who stood with hands on hips waiting for teammates to win the ball. Pressing systems crushed anyone who refused to track back or defend space. Coaches began preferring runners who could press like midfielders and cut inside like {{inverted-winger}} threats, leaving the touchline open for an {{overlap}}."
+      },
+      {
+        "heading": "Mourinho's Steel and Speed",
+        "text": "José Mourinho took modern pragmatism to the bank with Porto and Chelsea in the mid-2000s. His sides stayed compact, choked central lanes with fierce discipline, and struck like coiled springs the moment a pass went astray. Rather than hoarding the ball for show, Mourinho cared about controlling dangerous space and punishing tiny mistakes."
+      },
+      {
+        "heading": "The Old Lock Works One More Time",
+        "text": "At Euro 2004, Otto Rehhagel reminded Europe that forgotten ideas still bite when nobody prepares for them. His Greece side shocked France 1-0 in the quarterfinal and lifted the trophy using a classic {{libero}}, three tight markers, and ruthless set pieces. Opponents built to crack modern zones simply ran out of patience against a wall from 1974."
+      }
+    ],
+    "puzzles": [
+      {
+        "prompt": "You are facing a team that plays slow, patient possession in front of your box. What is the sharpest Mourinho-style way to beat them?",
+        "id": "ch18-p1",
+        "options": [
+          {
+            "label": "Stay compact centrally, funnel them wide, then break at top speed the second they lose the ball",
+            "correct": true,
+            "feedback": "Exactly right. Mourinho sacrificed sterile possession to own the most dangerous zones and attack unguarded space on transitions."
+          },
+          {
+            "label": "Send both full-backs high up the pitch and chase every back-pass to the keeper",
+            "correct": false,
+            "feedback": "One calm pass through that press leaves your centre-backs stranded in a huge footrace."
+          },
+          {
+            "label": "Drop your striker next to the keeper to mark their deepest midfielder",
+            "correct": false,
+            "feedback": "That surrenders any attacking threat and lets the opposition camp comfortably in your half."
+          }
+        ]
+      },
+      {
+        "prompt": "Why did traditional slow number 10s struggle during the early 2000s?",
+        "id": "ch18-p2",
+        "options": [
+          {
+            "label": "Tighter midfields squeezed their pocket, and teams could no longer afford a passenger without the ball",
+            "correct": true,
+            "feedback": "Bingo. Double pivots crowded the space behind strikers while pressing systems punished any player who skipped defensive duties."
+          },
+          {
+            "label": "Referees banned players from wearing the number 10 shirt in European competitions",
+            "correct": false,
+            "feedback": "Shirt numbers were never banned. It was the space around the role that vanished."
+          },
+          {
+            "label": "Goalkeepers grew too tall for through-balls to work anymore",
+            "correct": false,
+            "feedback": "Keeper height did not erase the role. Speed, compaction, and relentless defending did."
+          }
+        ]
+      }
+    ],
+    "deepCut": {
+      "title": "Why Greece broke Euro 2004",
+      "paragraphs": [
+        "Every other finalist in Portugal used a zonal back four. Otto Rehhagel looked at his modest squad and refused to serve up a watered-down copy of France or the Netherlands. Instead, he dusted off strict {{man-marking}} behind a spare sweeper and packed midfield with tireless runners.",
+        "Because young stars like Thierry Henry had spent years learning to drift past passive zones, getting shadowed tightly all night felt deeply annoying. Greece controlled the scoreboard without controlling the ball, proving tactics never move in one neat straight line."
+      ]
+    }
+  },
+  {
+    "id": "ch19",
+    "act": 5,
+    "actTitle": "Act V: The Modern Inversion",
+    "label": "Ch 19",
+    "title": "Ghosts and the Machine",
+    "year": "2006-2012",
+    "readMinutes": 5,
+    "hook": "Lose the ball, swarm the passer within five seconds. Welcome to modern counter-pressing, strikerless Roma, and Juanma Lillo.",
+    "formationId": "4-2-3-1-press",
+    "unlockFormation": "4-2-3-1-press",
+    "beats": [
+      {
+        "heading": "Bielsa's Man-Oriented Storm",
+        "text": "Marcelo Bielsa insisted football needed both structure and madness. Totally mechanized teams froze when the script broke, he warned, while teams built only on soloists collapsed on quiet nights. His sides chased opponents like hornets across the whole pitch, blending relentless {{pressing}} with blistering vertical attacks."
+      },
+      {
+        "heading": "Position Over Chaos",
+        "text": "Louis van Gaal answered the same question with colder geometry. At Ajax, Barcelona, and later Bayern Munich, his positional play told every player which slice of grass to occupy so passing lanes always stayed open. Move too early and you kill your teammate's space, so patience and discipline ruled everything."
+      },
+      {
+        "heading": "Spalletti's Vanishing Striker",
+        "text": "In 2006-07, Roma coach Luciano Spalletti ran out of fit centre-forwards and accidentally revived an old ghost. He put Francesco Totti up front as a {{false-nine}}, letting the Italian icon drop deep while wingers sliced through the empty middle. With no fixed striker to kick, defenders stared at each other in confusion."
+      },
+      {
+        "heading": "Klopp's Heavy-Metal Trap",
+        "text": "Jürgen Klopp took {{counter-pressing}} to a thrilling extreme at Borussia Dortmund. Rather than admiring long spells of sideways passing, Klopp argued that winning the ball back high up the pitch creates better chances than any playmaker could dream up. Lose it, swarm it within five seconds, then race straight for goal before the opponent blinks."
+      }
+    ],
+    "replay": {
+      "title": "The Counter-Pressing Trap",
+      "caption": "How a pressing 4-2-3-1 turns a loose pass into a shot before the opponent sets up.",
+      "steps": [
+        {
+          "label": "Step 1: Force play wide",
+          "ball": [
+            64,
+            12
+          ],
+          "home": [
+            {
+              "id": "st",
+              "x": 68,
+              "y": 24
+            },
+            {
+              "id": "lam",
+              "x": 56,
+              "y": 14
+            },
+            {
+              "id": "cam",
+              "x": 57,
+              "y": 31
+            },
+            {
+              "id": "ram",
+              "x": 56,
+              "y": 50
+            },
+            {
+              "id": "ldm",
+              "x": 42,
+              "y": 22
+            },
+            {
+              "id": "rdm",
+              "x": 44,
+              "y": 39
+            },
+            {
+              "id": "lb",
+              "x": 34,
+              "y": 12
+            },
+            {
+              "id": "lcb",
+              "x": 30,
+              "y": 27
+            },
+            {
+              "id": "rcb",
+              "x": 30,
+              "y": 42
+            },
+            {
+              "id": "rb",
+              "x": 34,
+              "y": 55
+            }
+          ],
+          "caption": "The striker curves his run to cut off the switch, funneling the enemy defender toward the touchline.",
+          "opponent": [
+            {
+              "role": "CB1",
+              "x": 70,
+              "y": 11
+            },
+            {
+              "role": "CB2",
+              "x": 76,
+              "y": 33
+            },
+            {
+              "role": "DM",
+              "x": 60,
+              "y": 26
+            },
+            {
+              "role": "CM",
+              "x": 54,
+              "y": 42
+            },
+            {
+              "role": "FB",
+              "x": 50,
+              "y": 9
+            }
+          ]
+        },
+        {
+          "label": "Step 2: Close the exits",
+          "ball": [
+            52,
+            11
+          ],
+          "home": [
+            {
+              "id": "st",
+              "x": 66,
+              "y": 22
+            },
+            {
+              "id": "lam",
+              "x": 56,
+              "y": 12
+            },
+            {
+              "id": "cam",
+              "x": 58,
+              "y": 24
+            },
+            {
+              "id": "ram",
+              "x": 58,
+              "y": 44
+            },
+            {
+              "id": "ldm",
+              "x": 45,
+              "y": 18
+            },
+            {
+              "id": "rdm",
+              "x": 46,
+              "y": 36
+            },
+            {
+              "id": "lb",
+              "x": 40,
+              "y": 11
+            },
+            {
+              "id": "lcb",
+              "x": 34,
+              "y": 26
+            },
+            {
+              "id": "rcb",
+              "x": 34,
+              "y": 41
+            },
+            {
+              "id": "rb",
+              "x": 38,
+              "y": 53
+            }
+          ],
+          "caption": "The left winger jumps the passer while the attacking midfielder blocks the backward lane to the anchor.",
+          "opponent": [
+            {
+              "role": "CB1",
+              "x": 72,
+              "y": 14
+            },
+            {
+              "role": "CB2",
+              "x": 76,
+              "y": 34
+            },
+            {
+              "role": "DM",
+              "x": 62,
+              "y": 25
+            },
+            {
+              "role": "CM",
+              "x": 55,
+              "y": 40
+            },
+            {
+              "role": "FB",
+              "x": 51,
+              "y": 10
+            }
+          ]
+        },
+        {
+          "label": "Step 3: Win it high",
+          "ball": [
+            51,
+            13
+          ],
+          "home": [
+            {
+              "id": "st",
+              "x": 69,
+              "y": 27
+            },
+            {
+              "id": "lam",
+              "x": 52,
+              "y": 13
+            },
+            {
+              "id": "cam",
+              "x": 56,
+              "y": 21
+            },
+            {
+              "id": "ram",
+              "x": 62,
+              "y": 46
+            },
+            {
+              "id": "ldm",
+              "x": 47,
+              "y": 19
+            },
+            {
+              "id": "rdm",
+              "x": 49,
+              "y": 35
+            },
+            {
+              "id": "lb",
+              "x": 43,
+              "y": 12
+            },
+            {
+              "id": "lcb",
+              "x": 36,
+              "y": 27
+            },
+            {
+              "id": "rcb",
+              "x": 36,
+              "y": 41
+            },
+            {
+              "id": "rb",
+              "x": 40,
+              "y": 53
+            }
+          ],
+          "caption": "Pinned against the chalk with nowhere to turn, the full-back loses the ball to the swarming press.",
+          "opponent": [
+            {
+              "role": "CB1",
+              "x": 71,
+              "y": 18
+            },
+            {
+              "role": "CB2",
+              "x": 78,
+              "y": 35
+            },
+            {
+              "role": "DM",
+              "x": 60,
+              "y": 27
+            },
+            {
+              "role": "CM",
+              "x": 56,
+              "y": 41
+            },
+            {
+              "role": "FB",
+              "x": 50,
+              "y": 9
+            }
+          ]
+        },
+        {
+          "label": "Step 4: Vertical strike",
+          "ball": [
+            77,
+            29
+          ],
+          "home": [
+            {
+              "id": "st",
+              "x": 78,
+              "y": 29
+            },
+            {
+              "id": "lam",
+              "x": 60,
+              "y": 14
+            },
+            {
+              "id": "cam",
+              "x": 67,
+              "y": 23
+            },
+            {
+              "id": "ram",
+              "x": 73,
+              "y": 49
+            },
+            {
+              "id": "ldm",
+              "x": 51,
+              "y": 24
+            },
+            {
+              "id": "rdm",
+              "x": 53,
+              "y": 39
+            },
+            {
+              "id": "lb",
+              "x": 46,
+              "y": 14
+            },
+            {
+              "id": "lcb",
+              "x": 39,
+              "y": 29
+            },
+            {
+              "id": "rcb",
+              "x": 39,
+              "y": 42
+            },
+            {
+              "id": "rb",
+              "x": 45,
+              "y": 54
+            }
+          ],
+          "caption": "Before the defence can recover, the ball slips into the open half-space for the striker charging onto goal.",
+          "opponent": [
+            {
+              "role": "CB1",
+              "x": 74,
+              "y": 21
+            },
+            {
+              "role": "CB2",
+              "x": 82,
+              "y": 37
+            },
+            {
+              "role": "DM",
+              "x": 64,
+              "y": 30
+            },
+            {
+              "role": "CM",
+              "x": 60,
+              "y": 43
+            },
+            {
+              "role": "FB",
+              "x": 56,
+              "y": 13
+            }
+          ]
+        }
+      ],
+      "formationId": "4-2-3-1-press"
+    },
+    "puzzles": [
+      {
+        "prompt": "Your team just lost the ball near the opponent's corner flag. What triggers a real counter-press?",
+        "id": "ch19-p1",
+        "options": [
+          {
+            "label": "Three nearest teammates immediately jump the ball and block the short exit passes",
+            "correct": true,
+            "feedback": "Correct. The moment an opponent wins possession, their eyes are down and their shape is messy. Swarm fast before they lift their head."
+          },
+          {
+            "label": "Everyone sprints straight back into your own penalty box",
+            "correct": false,
+            "feedback": "That is a low block, useful when protecting a late lead, but it wastes the chance to steal the ball in the danger zone."
+          },
+          {
+            "label": "Only the striker chases while the midfielders catch their breath",
+            "correct": false,
+            "feedback": "A lone presser just gets passed around in triangles and burns out for nothing."
+          }
+        ]
+      }
+    ],
+    "deepCut": {
+      "title": "Why the best playmaker is a turnover",
+      "paragraphs": [
+        "Most fans think winning matches is all about threading impossible passes through a packed wall. Klopp looked at the problem backwards: when is a defence ever most disorganized? Exactly one second after it wins the ball and starts stepping forward.",
+        "If your forwards attack the {{half-space}} lanes the moment possession flips, you do not have to break down ten defenders. You catch five of them facing the wrong way."
+      ]
+    }
+  },
+  {
+    "id": "ch20",
+    "act": 5,
+    "actTitle": "Act V: The Modern Inversion",
+    "label": "Ch 20",
+    "title": "The Triumph of the Pass",
+    "year": "2008-2012",
+    "readMinutes": 5,
+    "hook": "One late-night phone call moved Lionel Messi off the wing, turned Real Madrid into traffic cones in a 6-2 win, and flipped the pyramid upside down.",
+    "formationId": "4-3-3-false9",
+    "unlockFormation": "4-3-3-false9",
+    "badge": {
+      "id": "inverted",
+      "name": "Pyramid Inverted",
+      "note": "Watched Messi and Guardiola flip the pyramid upside down."
+    },
+    "beats": [
+      {
+        "heading": "Forty Years in the Oven",
+        "text": "Barcelona's golden era did not fall out of the sky. Vic Buckingham, Rinus Michels, and Johan Cruyff planted passing discipline and positional freedom at the club decades earlier. When Pep Guardiola took charge in 2008, he had Sergio Busquets anchoring midfield, Xavi setting every beat, and Andrés Iniesta gliding through tiny pockets."
+      },
+      {
+        "heading": "The Phone Call That Flipped Real Madrid",
+        "text": "In May 2009, right before visiting Real Madrid, Guardiola called Lionel Messi into his office and moved him off the right wing. Playing as a {{false-nine}}, Messi dropped into midfield to make it four against three while Madrid's centre-backs stared at an empty patch of grass. Barcelona ran riot and won 6-2 at the Bernabéu."
+      },
+      {
+        "heading": "Wembley Exhibition",
+        "text": "Two years later, in the 2011 Champions League final at Wembley, Manchester United got trapped in the spinning carousel. Barça's {{tiki-taka}} pinned United back while Messi drifted between lines, finishing a ruthless 3-1 win that left Sir Alex Ferguson calling them the best side he had ever faced. Losing the ball simply triggered instant {{counter-pressing}} until it came right back."
+      },
+      {
+        "heading": "Spain's 4-6-0 Crown",
+        "text": "Spain carried the same blueprint onto the international stage, sweeping Euro 2008, the 2010 World Cup, and Euro 2012. In 2012 Vicente del Bosque pushed the idea to its limit by starting Cesc Fàbregas as a roving striker in a 4-6-0. When Italy dared to press high in the final, Spain carved them open 4-0."
+      }
+    ],
+    "replay": {
+      "title": "Messi Drops, Real Madrid Splits",
+      "caption": "Watch how the false nine forces defenders into an impossible lose-lose choice.",
+      "steps": [
+        {
+          "label": "Step 1: High triangle",
+          "ball": [
+            43,
+            34
+          ],
+          "home": [
+            {
+              "id": "dm",
+              "x": 38,
+              "y": 34
+            },
+            {
+              "id": "lcm",
+              "x": 52,
+              "y": 21
+            },
+            {
+              "id": "rcm",
+              "x": 51,
+              "y": 46
+            },
+            {
+              "id": "lw",
+              "x": 70,
+              "y": 12
+            },
+            {
+              "id": "cf",
+              "x": 71,
+              "y": 34
+            },
+            {
+              "id": "rw",
+              "x": 70,
+              "y": 56
+            },
+            {
+              "id": "rb",
+              "x": 44,
+              "y": 58
+            },
+            {
+              "id": "lb",
+              "x": 32,
+              "y": 13
+            },
+            {
+              "id": "lcb",
+              "x": 26,
+              "y": 26
+            },
+            {
+              "id": "rcb",
+              "x": 26,
+              "y": 42
+            }
+          ],
+          "caption": "Xavi and Iniesta hold the middle while Messi starts ahead of Madrid's midfield line, pinning both centre-backs.",
+          "opponent": [
+            {
+              "role": "LCB",
+              "x": 77,
+              "y": 27
+            },
+            {
+              "role": "RCB",
+              "x": 77,
+              "y": 41
+            },
+            {
+              "role": "CM1",
+              "x": 60,
+              "y": 28
+            },
+            {
+              "role": "CM2",
+              "x": 60,
+              "y": 40
+            },
+            {
+              "role": "RB",
+              "x": 75,
+              "y": 12
+            },
+            {
+              "role": "LB",
+              "x": 75,
+              "y": 56
+            }
+          ]
+        },
+        {
+          "label": "Step 2: The drop",
+          "ball": [
+            51,
+            46
+          ],
+          "home": [
+            {
+              "id": "dm",
+              "x": 40,
+              "y": 34
+            },
+            {
+              "id": "lcm",
+              "x": 54,
+              "y": 19
+            },
+            {
+              "id": "rcm",
+              "x": 52,
+              "y": 46
+            },
+            {
+              "id": "lw",
+              "x": 73,
+              "y": 14
+            },
+            {
+              "id": "cf",
+              "x": 58,
+              "y": 34
+            },
+            {
+              "id": "rw",
+              "x": 73,
+              "y": 54
+            },
+            {
+              "id": "rb",
+              "x": 48,
+              "y": 59
+            },
+            {
+              "id": "lb",
+              "x": 33,
+              "y": 13
+            },
+            {
+              "id": "lcb",
+              "x": 28,
+              "y": 26
+            },
+            {
+              "id": "rcb",
+              "x": 28,
+              "y": 42
+            }
+          ],
+          "caption": "Messi jogs backwards into midfield. One centre-back hesitates, afraid to leave the middle empty.",
+          "opponent": [
+            {
+              "role": "LCB",
+              "x": 74,
+              "y": 28
+            },
+            {
+              "role": "RCB",
+              "x": 77,
+              "y": 42
+            },
+            {
+              "role": "CM1",
+              "x": 59,
+              "y": 26
+            },
+            {
+              "role": "CM2",
+              "x": 60,
+              "y": 41
+            },
+            {
+              "role": "RB",
+              "x": 76,
+              "y": 13
+            },
+            {
+              "role": "LB",
+              "x": 76,
+              "y": 55
+            }
+          ]
+        },
+        {
+          "label": "Step 3: The overload",
+          "ball": [
+            58,
+            34
+          ],
+          "home": [
+            {
+              "id": "dm",
+              "x": 42,
+              "y": 34
+            },
+            {
+              "id": "lcm",
+              "x": 57,
+              "y": 19
+            },
+            {
+              "id": "rcm",
+              "x": 55,
+              "y": 47
+            },
+            {
+              "id": "lw",
+              "x": 78,
+              "y": 20
+            },
+            {
+              "id": "cf",
+              "x": 59,
+              "y": 34
+            },
+            {
+              "id": "rw",
+              "x": 78,
+              "y": 48
+            },
+            {
+              "id": "rb",
+              "x": 52,
+              "y": 59
+            },
+            {
+              "id": "lb",
+              "x": 34,
+              "y": 14
+            },
+            {
+              "id": "lcb",
+              "x": 29,
+              "y": 26
+            },
+            {
+              "id": "rcb",
+              "x": 29,
+              "y": 42
+            }
+          ],
+          "caption": "Nobody tracks him tightly, so Messi receives clean on the half-turn with a 4v3 midfield advantage.",
+          "opponent": [
+            {
+              "role": "LCB",
+              "x": 68,
+              "y": 30
+            },
+            {
+              "role": "RCB",
+              "x": 78,
+              "y": 42
+            },
+            {
+              "role": "CM1",
+              "x": 60,
+              "y": 23
+            },
+            {
+              "role": "CM2",
+              "x": 62,
+              "y": 43
+            },
+            {
+              "role": "RB",
+              "x": 77,
+              "y": 14
+            },
+            {
+              "role": "LB",
+              "x": 77,
+              "y": 54
+            }
+          ]
+        },
+        {
+          "label": "Step 4: Kill the gap",
+          "ball": [
+            80,
+            28
+          ],
+          "home": [
+            {
+              "id": "dm",
+              "x": 44,
+              "y": 34
+            },
+            {
+              "id": "lcm",
+              "x": 60,
+              "y": 21
+            },
+            {
+              "id": "rcm",
+              "x": 58,
+              "y": 45
+            },
+            {
+              "id": "lw",
+              "x": 82,
+              "y": 27
+            },
+            {
+              "id": "cf",
+              "x": 65,
+              "y": 34
+            },
+            {
+              "id": "rw",
+              "x": 80,
+              "y": 49
+            },
+            {
+              "id": "rb",
+              "x": 55,
+              "y": 58
+            },
+            {
+              "id": "lb",
+              "x": 36,
+              "y": 15
+            },
+            {
+              "id": "lcb",
+              "x": 31,
+              "y": 26
+            },
+            {
+              "id": "rcb",
+              "x": 31,
+              "y": 42
+            }
+          ],
+          "caption": "The centre-back finally steps out too late, and the winger sprints into the vacated lane behind him.",
+          "opponent": [
+            {
+              "role": "LCB",
+              "x": 67,
+              "y": 33
+            },
+            {
+              "role": "RCB",
+              "x": 80,
+              "y": 44
+            },
+            {
+              "role": "CM1",
+              "x": 62,
+              "y": 24
+            },
+            {
+              "role": "CM2",
+              "x": 63,
+              "y": 43
+            },
+            {
+              "role": "RB",
+              "x": 79,
+              "y": 17
+            },
+            {
+              "role": "LB",
+              "x": 79,
+              "y": 53
+            }
+          ]
+        }
+      ],
+      "formationId": "4-3-3-false9"
+    },
+    "puzzles": [
+      {
+        "prompt": "You are a centre-back marking Lionel Messi as a false nine. He drops fifteen yards toward midfield. What is the trap?",
+        "id": "ch20-p1",
+        "options": [
+          {
+            "label": "Follow him and you leave a massive hole for wingers to run into. Stay back and he turns free in space.",
+            "correct": true,
+            "feedback": "Nailed it. That lose-lose dilemma is the entire genius of the false nine."
+          },
+          {
+            "label": "Ask your goalkeeper to sprint out and mark him instead",
+            "correct": false,
+            "feedback": "Even the boldest sweeper-keeper cannot patrol the centre circle while guarding an open net."
+          },
+          {
+            "label": "Switch to a 2-3-5 and ignore midfield completely",
+            "correct": false,
+            "feedback": "Giving Xavi, Iniesta, and Busquets an empty midfield turns the match into a training drill."
+          }
+        ]
+      }
+    ],
+    "deepCut": {
+      "title": "The hidden engine: Sergio Busquets",
+      "paragraphs": [
+        "Match clips always zoomed in on Messi's dribbles, Xavi's pirouettes, and Iniesta's velvet touch. Yet Guardiola's system ran smoothly because Sergio Busquets rarely took more than two touches before steering play into the cleanest lane.",
+        "When Barcelona attacked, Busquets slipped calmly between the centre-backs so full-backs could fly up the flanks like extra wingers. Keeping the ball was never just pretty art. It was a shield that denied opponents oxygen."
+      ]
+    }
+  },
+  {
+    "id": "epilogue",
+    "act": 5,
+    "actTitle": "Act V: The Modern Inversion",
+    "label": "Epilogue",
+    "title": "The Pyramid Upside Down",
+    "year": "1863-2013",
+    "readMinutes": 4,
+    "hook": "One hundred and fifty years after eight forwards kicked off in a mob, football flipped the triangle completely onto its nose.",
+    "formationId": "4-3-3-false9",
+    "badge": {
+      "id": "historian",
+      "name": "Tactics Historian",
+      "note": "Finished all 22 episodes from 1863 to 2013."
+    },
+    "beats": [
+      {
+        "heading": "From 1-1-8 to 4-6-0",
+        "text": "Back in 1863, teams lined up like drunk mobs charging straight at goal with one lonely defender begging for mercy. A century and a half later, champions lifted trophies with six midfielders and no traditional striker at all. The classic {{pyramid}} had literally turned upside down."
+      },
+      {
+        "heading": "Space Creators Versus Space Killers",
+        "text": "Every single twist in this story grew out of the same tug-of-war. One clever coach discovers a new pocket of grass, whether through the {{offside}} law, a withdrawn centre-forward, or {{total-football}}. A rival soon figures out how to slam that door shut with a deeper line, a tighter mark, or fiercer pressing."
+      },
+      {
+        "heading": "What Came Next in Munich",
+        "text": "Even Barcelona's peak did not stay frozen forever. In the 2012-13 Champions League semifinal, Jupp Heynckes's Bayern Munich hammered Barça 7-0 over two legs. Bayern did not kill {{tiki-taka}} with bunker defence. They absorbed its possession habits, added bigger athletes, pressed like wolves, and sprinted vertically the moment they stole the ball."
+      },
+      {
+        "heading": "No Final Whistle for Ideas",
+        "text": "Today, scouts track every sprint on laptops, video clips cross oceans in seconds, and no team arrives at Wembley as a total mystery like Hungary did in 1953. Yet football still keeps recycling old tricks in shinier boots. Tomorrow's revolution is probably just yesterday's ghost wearing fresh GPS hardware and a roving sweeper-keeper at the back."
+      }
+    ],
+    "puzzles": [
+      {
+        "prompt": "If football tactics always move in cycles, what usually defeats a dominant possession team?",
+        "id": "epilogue-p1",
+        "options": [
+          {
+            "label": "A faster, more vertical pressing evolution that keeps the ball smartly and punishes tired legs",
+            "correct": true,
+            "feedback": "Exactly. Heynckes's Bayern beat Barcelona by evolving the style with greater physical power and sharper vertical breaks."
+          },
+          {
+            "label": "Going back to 1-1-8 with eight dribblers and hoping for the best",
+            "correct": false,
+            "feedback": "Fun to picture, disastrous against modern passing triangles."
+          },
+          {
+            "label": "Banning passes shorter than twenty metres",
+            "correct": false,
+            "feedback": "Rules nudge evolution, but coaches solve dominant styles on the grass, not by outlawing short passes."
+          }
+        ]
+      }
+    ],
+    "deepCut": {
+      "title": "Why the game never truly ends",
+      "paragraphs": [
+        "In 2007, Roberto Mancini joked that nothing tactically new was left in football, only better fitness. Six years later, teams were winning Europe without a classic number 9 and pressing in coordinated waves from the opening kick.",
+        "As long as eleven humans chase one ball across a giant patch of grass, space will stay scarce and imaginations will keep finding cracks. Every time somebody announces football is solved, a coach somewhere is already sharpening the next surprise."
+      ]
+    }
+  }
+]);

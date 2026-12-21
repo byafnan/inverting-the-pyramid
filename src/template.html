@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inverting the Pyramid</title>
+  <meta name="description" content="An interactive tactical history of football formations, from the 1-1-8 rush to the false nine.">
+  <style>/*__STYLES__*/</style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-left">
+      <button type="button" class="icon-btn icon-btn-square mobile-only" id="btn-menu" aria-label="Open contents" aria-controls="sidebar" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+      </button>
+      <button type="button" class="brand-btn" id="btn-home" aria-label="Return to cover">
+        <svg class="brand-mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><line x1="12" y1="4" x2="12" y2="20"/><circle cx="12" cy="12" r="3"/></svg>
+        <span>Inverting the Pyramid</span>
+      </button>
+    </div>
+
+    <div class="header-right">
+      <button type="button" class="icon-btn icon-btn-adaptive" id="btn-cabinet" aria-label="Open formation cabinet">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+        <span class="btn-label-desktop">Cabinet</span>
+      </button>
+      <button type="button" class="icon-btn icon-btn-square" id="btn-theme" aria-label="Switch to dark theme">
+        <svg id="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        <svg id="icon-sun" class="view-hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><line x1="12" y1="2" x2="12" y2="5"/><line x1="12" y1="19" x2="12" y2="22"/><line x1="4.9" y1="4.9" x2="7" y2="7"/><line x1="17" y1="17" x2="19.1" y2="19.1"/><line x1="2" y1="12" x2="5" y2="12"/><line x1="19" y1="12" x2="22" y2="12"/><line x1="4.9" y1="19.1" x2="7" y2="17"/><line x1="17" y1="7" x2="19.1" y2="4.9"/></svg>
+      </button>
+      <button type="button" class="icon-btn icon-btn-square" id="btn-reset" aria-label="Reset progress">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><polyline points="3 3 3 8 8 8"/></svg>
+      </button>
+    </div>
+
+    <div class="progress-track" aria-hidden="true">
+      <div class="progress-fill" id="progress-fill"></div>
+    </div>
+  </header>
+
+  <div class="drawer-backdrop" id="drawer-backdrop"></div>
+
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="Contents">
+      <div class="sidebar-head">
+        <div>
+          <strong style="font-family: var(--font-serif); font-size: 1rem;">Contents</strong>
+          <div class="sidebar-stats" id="sidebar-stats">0 / 0 read</div>
+        </div>
+        <button type="button" class="icon-btn icon-btn-square mobile-close" id="btn-close-drawer" aria-label="Close contents">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <nav class="sidebar-nav" id="sidebar-nav"></nav>
+    </aside>
+
+    <main class="main-stage" id="main-stage">
+      <!-- Home / Cover -->
+      <section class="home-wrap" id="view-home">
+        <div class="hero">
+          <div>
+            <h1 class="hero-title">Inverting the Pyramid</h1>
+            <p class="hero-deck">How eleven players stopped chasing one ball in a pack, built the classic 2-3-5, and spent the next 150 years flipping it upside down.</p>
+            <div class="hero-actions">
+              <button type="button" class="btn-primary" id="btn-start">Start reading</button>
+              <button type="button" class="btn-secondary view-hidden" id="btn-continue">Continue reading</button>
+            </div>
+            <div class="hero-stats" id="hero-stats"></div>
+          </div>
+          <div class="hero-board-wrap">
+            <div id="hero-pitch"></div>
+            <div class="hero-era-bar" id="hero-era-bar" aria-label="Preview historical formations"></div>
+          </div>
+        </div>
+
+        <div class="contents-section">
+          <h2 class="section-heading">Chapters</h2>
+          <div class="acts-list" id="home-acts-list"></div>
+        </div>
+      </section>
+
+      <!-- Episode view -->
+      <article class="episode-layout view-hidden" id="view-episode">
+        <div class="episode-board-col">
+          <div class="mobile-board-bar">
+            <span style="font-family: var(--font-mono); font-size: 0.78rem; color: var(--ink-muted);">Tactical Board</span>
+            <button type="button" class="mobile-board-toggle" id="btn-toggle-board" aria-expanded="true">Hide board</button>
+          </div>
+          <div class="episode-board-box" id="episode-board-box">
+            <div id="episode-pitch"></div>
+          </div>
+          <div class="replay-strip view-hidden" id="replay-strip">
+            <div class="replay-head">
+              <h3 class="replay-title" id="replay-title"></h3>
+              <span class="replay-counter" id="replay-counter"></span>
+            </div>
+            <p class="replay-step-label" id="replay-step-label"></p>
+            <p class="replay-caption" id="replay-caption"></p>
+            <div class="replay-controls">
+              <button type="button" class="replay-btn" id="replay-prev" aria-label="Previous step">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+                Prev
+              </button>
+              <button type="button" class="replay-btn" id="replay-play" aria-label="Play replay">
+                <svg id="replay-icon-play" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+                <svg id="replay-icon-pause" class="view-hidden" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>
+                <span id="replay-play-label">Play</span>
+              </button>
+              <button type="button" class="replay-btn" id="replay-next" aria-label="Next step">
+                Next
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="episode-prose-col">
+          <div class="ep-meta-line" id="ep-meta"></div>
+          <h1 class="ep-title" id="ep-title"></h1>
+          <p class="ep-hook" id="ep-hook"></p>
+          <div class="beats-list" id="ep-beats"></div>
+          <div class="puzzles-section view-hidden" id="ep-puzzles-wrap">
+            <h2 class="puzzles-heading">Be the Manager</h2>
+            <div id="ep-puzzles"></div>
+          </div>
+          <details class="deep-cut view-hidden" id="ep-deep-cut">
+            <summary id="ep-deep-cut-title">Coach's Deep Cut</summary>
+            <div class="deep-cut-body" id="ep-deep-cut-body"></div>
+          </details>
+          <div class="ep-badge-note view-hidden" id="ep-badge-note"></div>
+          <nav class="episode-nav" aria-label="Episode navigation">
+            <button type="button" class="btn-secondary" id="btn-prev-ep">Previous</button>
+            <button type="button" class="btn-primary" id="btn-complete-next">Mark complete &amp; next</button>
+          </nav>
+        </div>
+      </article>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <p>Inspired by Jonathan Wilson's <em>Inverting the Pyramid</em> (2013 revised US edition). An original interactive study edition.</p>
+    <p>Progress is saved locally in your browser.</p>
+  </footer>
+
+  <!-- Formation Cabinet Modal -->
+  <div class="modal-backdrop hidden" id="modal-cabinet" role="dialog" aria-modal="true" aria-labelledby="cabinet-title">
+    <div class="modal-panel">
+      <div class="modal-head">
+        <h2 class="modal-title" id="cabinet-title">Formation Cabinet</h2>
+        <button type="button" class="icon-btn icon-btn-square" data-close-modal="modal-cabinet" aria-label="Close formation cabinet">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <div class="cabinet-detail hidden" id="cabinet-detail">
+          <div id="cabinet-pitch"></div>
+          <div id="cabinet-info"></div>
+        </div>
+        <div class="cabinet-grid" id="cabinet-grid"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Reset Everything Confirmation Modal -->
+  <div class="modal-backdrop hidden" id="modal-reset" role="dialog" aria-modal="true" aria-labelledby="reset-title">
+    <div class="modal-panel modal-panel-sm">
+      <div class="modal-head">
+        <h2 class="modal-title" id="reset-title">Reset all progress?</h2>
+        <button type="button" class="icon-btn icon-btn-square" data-close-modal="modal-reset" aria-label="Cancel reset">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <p style="margin: 0; color: var(--ink-soft); font-size: 0.94rem; line-height: 1.5;">This will clear your completed chapters, solved puzzles, unlocked formations, and badges from this browser.</p>
+        <div class="modal-actions">
+          <button type="button" class="btn-secondary" data-close-modal="modal-reset">Keep reading</button>
+          <button type="button" class="btn-danger" id="btn-confirm-reset">Erase progress</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Glossary Popover -->
+  <div class="glossary-popover hidden" id="glossary-popover" role="dialog" aria-live="polite" aria-label="Glossary term">
+    <div class="gp-head">
+      <h3 class="gp-term" id="gp-term"></h3>
+      <button type="button" class="gp-close" id="gp-close" aria-label="Close definition">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <p class="gp-short" id="gp-short"></p>
+    <p class="gp-detail" id="gp-detail"></p>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>/*__SCRIPTS__*/</script>
+</body>
+</html>
