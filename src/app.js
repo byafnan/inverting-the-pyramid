@@ -141,7 +141,7 @@
       var btn = document.createElement("button");
       btn.type = "button";
       btn.className = "era-pill" + (idx === heroIndex ? " active" : "");
-      btn.textContent = f.code;
+      btn.textContent = id === "total-football" ? "74 Total" : (id === "4-3-3-false9" ? "False 9" : f.code);
       btn.title = f.name + " (" + f.era + ")";
       btn.addEventListener("click", function () {
         heroIndex = idx;
@@ -438,7 +438,10 @@
           : "";
         html += '<h2 class="beat-heading"><span>' + escapeHtml(beat.heading) + "</span>" + chip + "</h2>";
       }
-      html += '<p class="beat-text">' + renderGlossaryText(beat.text || "") + "</p>";
+      html += '<p class="beat-text">' + renderGlossaryText(beat.text || beat.body || "") + "</p>";
+      if (beat.callout) {
+        html += '<div class="beat-callout">' + escapeHtml(beat.callout) + "</div>";
+      }
       item.innerHTML = html;
 
       if (hasBoardAction) {

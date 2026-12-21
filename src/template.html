@@ -44,8 +44,8 @@
     <aside class="sidebar" id="sidebar" aria-label="Contents">
       <div class="sidebar-head">
         <div>
-          <strong style="font-family: var(--font-serif); font-size: 1rem;">Contents</strong>
-          <div class="sidebar-stats" id="sidebar-stats">0 / 0 read</div>
+          <strong class="sidebar-brand-label">Contents</strong>
+          <div class="sidebar-stats" id="sidebar-stats">0 / 22 played</div>
         </div>
         <button type="button" class="icon-btn icon-btn-square mobile-close" id="btn-close-drawer" aria-label="Close contents">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
@@ -62,8 +62,8 @@
             <h1 class="hero-title">Inverting the Pyramid</h1>
             <p class="hero-deck">How eleven players stopped chasing one ball in a pack, built the classic 2-3-5, and spent the next 150 years flipping it upside down.</p>
             <div class="hero-actions">
-              <button type="button" class="btn-primary" id="btn-start">Start reading</button>
-              <button type="button" class="btn-secondary view-hidden" id="btn-continue">Continue reading</button>
+              <button type="button" class="btn-primary" id="btn-start">Kick off</button>
+              <button type="button" class="btn-secondary view-hidden" id="btn-continue">Jump back in</button>
             </div>
             <div class="hero-stats" id="hero-stats"></div>
           </div>
@@ -88,6 +88,13 @@
           </div>
           <div class="episode-board-box" id="episode-board-box">
             <div id="episode-pitch"></div>
+            <div class="pb-legend" aria-label="Pitch key">
+              <span class="pb-legend-item"><span class="lg-dot lg-home"></span>Home</span>
+              <span class="pb-legend-item"><span class="lg-dot lg-away"></span>Opponent</span>
+              <span class="pb-legend-item"><span class="lg-line lg-pass"></span>Pass</span>
+              <span class="pb-legend-item"><span class="lg-line lg-run"></span>Run</span>
+              <span class="pb-legend-item"><span class="lg-line lg-press"></span>Press</span>
+            </div>
           </div>
           <div class="replay-strip view-hidden" id="replay-strip">
             <div class="replay-head">
@@ -130,7 +137,7 @@
           <div class="ep-badge-note view-hidden" id="ep-badge-note"></div>
           <nav class="episode-nav" aria-label="Episode navigation">
             <button type="button" class="btn-secondary" id="btn-prev-ep">Previous</button>
-            <button type="button" class="btn-primary" id="btn-complete-next">Mark complete &amp; next</button>
+            <button type="button" class="btn-primary" id="btn-complete-next">Lock it in &amp; next</button>
           </nav>
         </div>
       </article>
@@ -181,7 +188,7 @@
   </div>
 
   <!-- Glossary Popover -->
-  <div class="glossary-popover hidden" id="glossary-popover" role="dialog" aria-live="polite" aria-label="Glossary term">
+  <div class="glossary-popover hidden" id="glossary-popover" role="dialog" aria-label="Glossary term">
     <div class="gp-head">
       <h3 class="gp-term" id="gp-term"></h3>
       <button type="button" class="gp-close" id="gp-close" aria-label="Close definition">

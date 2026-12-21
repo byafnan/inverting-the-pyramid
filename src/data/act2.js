@@ -351,7 +351,8 @@ window.EPISODES = (window.EPISODES || []).concat([
       },
       {
         "heading": "Wembley Falls Silent",
-        "text": "On November 25, 1953, Hungary walked onto Wembley Stadium against England, unbeaten at home to continental teams. Inside the first minute, Hidegkuti smashed a volley into the roof of the net. England's centre-half Harry Johnston spent the entire afternoon trapped in a nightmare, unsure whether to follow Hidegkuti deep or guard the empty box."
+        "text": "On November 25, 1953, Hungary walked onto Wembley Stadium against England, unbeaten at home to continental teams. Inside the first minute, Hidegkuti smashed a volley into the roof of the net. England's centre-half Harry Johnston spent the entire afternoon trapped in a nightmare, unsure whether to follow Hidegkuti deep or guard the empty box.",
+        "callout": "ENGLAND 3 - 6 HUNGARY  |  WEMBLEY 1953"
       },
       {
         "heading": "Puskas Drags It Back",
@@ -720,7 +721,8 @@ window.EPISODES = (window.EPISODES || []).concat([
       },
       {
         "heading": "Zagallo Does the Dirty Work",
-        "text": "A 4-2-4 looks suicidal if four forwards refuse to defend. Brazil solved that riddle with left-winger Mario Zagallo, who sprinted back into midfield whenever the ball was lost, turning the team into a sturdy 4-3-3 or 4-4-2 without sacrificing flair. On the other side, Garrincha tortured full-backs with wicked feints while a seventeen-year-old Pele announced himself to the world."
+        "text": "A 4-2-4 looks suicidal if four forwards refuse to defend. Brazil solved that riddle with left-winger Mario Zagallo, who sprinted back into midfield whenever the ball was lost, turning the team into a sturdy 4-3-3 or 4-4-2 without sacrificing flair. On the other side, Garrincha tortured full-backs with wicked feints while a seventeen-year-old Pele announced himself to the world.",
+        "callout": "BRAZIL 5 - 2 SWEDEN  |  STOCKHOLM 1958"
       },
       {
         "heading": "Samba With a Blueprint",

@@ -1,57 +1,57 @@
 import fs from "node:fs";
 import path from "node:path";
 import vm from "node:vm";
-import { fileURLToPath } from "node:url";
 
-const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const src = path.join(root, "src");
+const ROOT = process.cwd();
+const template = fs.readFileSync(path.join(ROOT, "src/template.html"), "utf8");
+const rawCss = fs.readFileSync(path.join(ROOT, "src/styles.css"), "utf8");
 
-function readText(filePath) {
-  return fs.readFileSync(filePath, "utf8");
+// Embed local Latin variable WOFF2 fonts as data URIs for crisp offline rendering
+function fontFaceRule(family, fileName, weightRange) {
+  const full = path.join(ROOT, "src/fonts", fileName);
+  if (!fs.existsSync(full)) return "";
+  const b64 = fs.readFileSync(full).toString("base64");
+  return `@font-face{font-family:"${family}";font-style:normal;font-weight:${weightRange};font-display:swap;src:url(data:font/woff2;base64,${b64}) format("woff2");}`;
 }
 
-function validateJs(code, label) {
-  new vm.Script(code, { filename: label });
-}
+const embeddedFonts = [
+  fontFaceRule("Archivo", "archivo-latin.woff2", "100 900"),
+  fontFaceRule("JetBrains Mono", "jetbrains-mono-latin.woff2", "100 800")
+].filter(Boolean).join("\n");
 
-const template = readText(path.join(src, "template.html"));
-const styles = readText(path.join(src, "styles.css"));
+const css = embeddedFonts + "\n" + rawCss;
 
-const jsFiles = [
-  "data/formations.js",
-  "data/glossary.js",
-  "data/act1.js",
-  "data/act2.js",
-  "data/act3.js",
-  "data/act4.js",
-  "data/act5.js",
-  "pitch.js",
-  "app.js"
+const jsOrder = [
+  "src/data/formations.js",
+  "src/data/glossary.js",
+  "src/data/act1.js",
+  "src/data/act2.js",
+  "src/data/act3.js",
+  "src/data/act4.js",
+  "src/data/act5.js",
+  "src/pitch.js",
+  "src/app.js"
 ];
 
-const chunks = ["window.EPISODES = window.EPISODES || [];"];
-let loadedCount = 0;
-
-for (const rel of jsFiles) {
-  const full = path.join(src, rel);
+const chunks = [];
+for (const rel of jsOrder) {
+  const full = path.join(ROOT, rel);
   if (!fs.existsSync(full)) {
-    if (rel.startsWith("data/act")) {
-      continue;
-    }
-    throw new Error(`Missing required source file: ${rel}`);
+    throw new Error(`Missing JS module: ${rel}`);
   }
-  const code = readText(full);
-  validateJs(code, rel);
+  const code = fs.readFileSync(full, "utf8");
+  new vm.Script(code, { filename: rel });
   chunks.push(`/* --- ${rel} --- */\n${code}`);
-  loadedCount++;
 }
 
-const bundle = chunks.join("\n\n").replace(/<\/script>/gi, "<\\/script>");
+const bundleJs = chunks.join("\n\n");
+new vm.Script(bundleJs, { filename: "bundle.js" });
+
 const output = template
-  .replace("/*__STYLES__*/", styles)
-  .replace("/*__SCRIPTS__*/", bundle);
+  .replace("/*__STYLES__*/", () => css)
+  .replace("/*__SCRIPTS__*/", () => bundleJs);
 
-const outPath = path.join(root, "index.html");
+const outPath = path.join(ROOT, "index.html");
 fs.writeFileSync(outPath, output, "utf8");
-
-console.log(`Built index.html (${Math.round(Buffer.byteLength(output, "utf8") / 1024)} KB, ${loadedCount} JS modules)`);
+const kb = Math.round(Buffer.byteLength(output, "utf8") / 1024);
+console.log(`Built index.html (${kb} KB, ${jsOrder.length} JS modules, fonts embedded)`);

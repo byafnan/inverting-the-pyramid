@@ -82,7 +82,8 @@ window.EPISODES = (window.EPISODES || []).concat([
       },
       {
         "heading": "Heads Down and Charge",
-        "text": "Early English gentlemen worshipped individual bravery. Passing felt cowardly, defending felt beneath them, and the standard shape looked like a lopsided 1-2-7 or 1-1-8 rush. Seven or eight forwards chased one dribbler while one lonely {{full-back}} stood near goal hoping the ball bounced kindly."
+        "text": "Early English gentlemen worshipped individual bravery. Passing felt cowardly, defending felt beneath them, and the standard shape looked like a lopsided 1-2-7 or 1-1-8 rush. Seven or eight forwards chased one dribbler while one lonely {{full-back}} stood near goal hoping the ball bounced kindly.",
+        "callout": "SCOTLAND 0 - 0 ENGLAND  |  GLASGOW 1872"
       },
       {
         "heading": "Scotland Starts Sharing",

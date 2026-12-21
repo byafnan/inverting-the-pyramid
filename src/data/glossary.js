@@ -1,8 +1,38 @@
 window.GLOSSARY = {
   "offside": {
     term: "Offside",
-    short: "A rule stopping strikers from camping by the enemy goal waiting for long kicks.",
-    detail: "Before 1925, an attacker needed three defenders between him and the goal line to stay onside. In 1925 the rule changed to two defenders (usually the keeper plus one outfield player), unleashing goals and forcing teams to reinvent defence."
+    short: "An attacker cannot stand ahead of the ball and the last two opponents when a pass is played.",
+    detail: "Before 1925, an attacker needed three defenders (usually the keeper plus two backs) between him and the goal line. In 1925 the law dropped to two defenders, unleashing goals and forcing teams to invent the third back."
+  },
+  "offside-trap": {
+    term: "Offside trap",
+    short: "Defenders step forward together at the moment of a pass to leave attackers offside.",
+    detail: "Made famous by Newcastle's Bill McCracken in the 1920s, Ajax in the 1970s, and Sacchi's AC Milan in the late 1980s. One late defender breaks the whole line."
+  },
+  "wing-back": {
+    term: "Wing-back",
+    short: "A wide defender who covers the entire touchline alone in a back-three system.",
+    detail: "When a team plays three centre-backs, wing-backs push high into midfield and attack without a classic winger ahead of them, then race back to form a back five out of possession."
+  },
+  "through-ball": {
+    term: "Through-ball",
+    short: "A pass slipped between defenders into open grass for a teammate running onto goal.",
+    detail: "Timing matters more than power. If the runner leaves too early he is offside. If the pass is too firm it runs straight to the keeper."
+  },
+  "low-block": {
+    term: "Low block",
+    short: "Defending deep near your own penalty area in tight horizontal lines.",
+    detail: "Teams use a low block to shrink space behind the defenders, force opponents to cross from wide, and spring forward on fast counterattacks."
+  },
+  "switch-of-play": {
+    term: "Switch of play",
+    short: "A fast pass from one side of the pitch to the far wing.",
+    detail: "Switching play quickly beats compact defences and back-three teams because it hits the open space behind an advanced wing-back before the block can slide across."
+  },
+  "half-turn": {
+    term: "Half-turn",
+    short: "Receiving a pass sideways so you can see both behind you and ahead toward goal.",
+    detail: "Players who receive on the half-turn escape pressing defenders with a single touch instead of passing straight back to where the ball came from."
   },
   "full-back": {
     term: "Full-back",

@@ -4,58 +4,298 @@ window.EPISODES = (window.EPISODES || []).concat([
     "act": 5,
     "actTitle": "Act V: The Modern Inversion",
     "label": "Ch 17",
-    "title": "The Coach Who Wasn't a Horse",
-    "year": "1987-2004",
+    "title": "The Coach Who Wasnt a Horse",
+    "year": "1987-1991",
     "readMinutes": 4,
-    "hook": "A shoe salesman walked into AC Milan's dressing room, tossed out Italy's favourite sweeper, and rewrote who gets to coach football.",
-    "formationId": "4-2-3-1",
-    "unlockFormation": "4-2-3-1",
+    "hook": "When critics sneered that a former shoe salesman had never played top-flight football, Arrigo Sacchi smiled: a jockey does not have to be a horse first.",
+    "formationId": "4-4-2-press",
+    "unlockFormation": "4-4-2-press",
+    "badge": {
+      "id": "sacchi-block",
+      "name": "25-Metre Block",
+      "note": "Squeezed the pitch with Arrigo Sacchis AC Milan."
+    },
     "beats": [
       {
-        "heading": "The Jockey Rule",
-        "text": "Arrigo Sacchi was never a star player. Before AC Milan hired him in 1987, he sold shoes for his father's factory and learned the game by watching Holland from his sofa. When critics asked how an amateur could boss world-class defenders, he dropped one of football's best one-liners: a jockey does not need to have been born a horse."
+        "heading": "The 25-Metre Cage",
+        "text": "Sacchi threw out Italys comfort blanket: the free {{libero}}. He demanded all ten outfield players stay inside a 25-metre strip from striker to defender, sliding up and down the pitch as one synchronized unit.",
+        "formationId": "4-4-2-press"
       },
       {
-        "heading": "Killing the Sweeper at Home",
-        "text": "Italy loved its {{libero}} and tight {{man-marking}}, so Sacchi's radical {{zonal-marking}} back four looked reckless at first. Instead of shadowing shirts, his Milan squeezed all ten outfielders into a compact 25-metre block and moved like a single organism. In April 1989 they demolished Real Madrid 5-0 in the European Cup semifinal, then hammered Steaua Bucharest 4-0 in the final. In training, Sacchi famously pitted five defenders against ten attackers to prove shape beats raw talent."
+        "heading": "Five Defenders Beat Ten Attackers",
+        "text": "To win over skeptical stars, Sacchi ran a famous shadow drill: five organized defenders against ten attackers with zero restrictions. Whenever the ten tried to break through, the five shifted together and won the ball back in seconds.",
+        "formationId": "4-4-2-press"
       },
       {
-        "heading": "Clipboards Replace Playing Careers",
-        "text": "Once Sacchi proved an outsider could conquer Europe, the dressing-room door swung open for thinkers who never lived on stadium posters. José Mourinho worked as Bobby Robson's translator before winning titles of his own, and André Villas-Boas started as a teenager mailing tactical memos. Carlos Queiroz pushed coaching science further from Portugal to Manchester United."
+        "heading": "Baresis Raised Arm",
+        "text": "Franco Baresi commanded the highest {{offside-trap}} in Europe. One raised arm from the captain sent Maldini, Costacurta, and Tassotti sprinting forward together, stranding opposing strikers ten yards offside.",
+        "callout": "AC MILAN 5 - 0 REAL MADRID  |  SAN SIRO 1989",
+        "formationId": "4-4-2-press"
       },
       {
-        "heading": "Broccoli, Laptops, and Two Holders",
-        "text": "Arsène Wenger arrived in England in 1996 and quietly banned the post-match pints and heavy fry-ups. He brought in stretching routines, nutrition plans, and wide scouting networks that turned Arsenal into athletes who passed with speed. Meanwhile Rafael Benítez popularized the {{double-pivot}}, parking two disciplined midfielders in front of the centre-backs so four attackers could hunt ahead without leaving the house unlocked."
+        "heading": "The Modern Blueprint",
+        "text": "In April 1989 Milan humiliated Real Madrid 5-0 at San Siro and repeated the feat against Steaua Bucharest 4-0 in the final. Sacchis blend of {{zonal-marking}} and collective {{pressing}} reshaped coaching across the entire world."
       }
     ],
+    "replay": {
+      "title": "Milan 5, Real Madrid 0 (1989)",
+      "caption": "Watch Baresis high line squeeze Real Madrid inside a tiny box before winning the ball.",
+      "formationId": "4-4-2-press",
+      "steps": [
+        {
+          "label": "1. Milan steps high",
+          "caption": "All three lines sit near halfway, leaving less than 25 metres from Gullit back to Baresi.",
+          "ball": [
+            68,
+            34
+          ],
+          "opponent": [
+            {
+              "role": "CB",
+              "x": 70,
+              "y": 24
+            },
+            {
+              "role": "CM",
+              "x": 64,
+              "y": 36
+            },
+            {
+              "role": "ST",
+              "x": 46,
+              "y": 30
+            }
+          ],
+          "arrows": [
+            {
+              "from": [
+                63,
+                26
+              ],
+              "to": [
+                69,
+                25
+              ],
+              "kind": "press"
+            }
+          ]
+        },
+        {
+          "label": "2. Funnel to the sideline",
+          "caption": "Gullit and Van Basten curve their runs to block the switch, pushing play toward the right touchline.",
+          "ball": [
+            66,
+            14
+          ],
+          "home": [
+            {
+              "id": "lcf",
+              "x": 64,
+              "y": 18
+            },
+            {
+              "id": "lm",
+              "x": 56,
+              "y": 12
+            },
+            {
+              "id": "lcm",
+              "x": 53,
+              "y": 26
+            },
+            {
+              "id": "lcb",
+              "x": 40,
+              "y": 26
+            }
+          ],
+          "opponent": [
+            {
+              "role": "RB",
+              "x": 66,
+              "y": 13
+            },
+            {
+              "role": "CM",
+              "x": 60,
+              "y": 28
+            },
+            {
+              "role": "ST",
+              "x": 42,
+              "y": 30
+            }
+          ],
+          "arrows": [
+            {
+              "from": [
+                56,
+                12
+              ],
+              "to": [
+                65,
+                13
+              ],
+              "kind": "press"
+            }
+          ]
+        },
+        {
+          "label": "3. The trap closes",
+          "caption": "The back four holds level near halfway so Real Madrids striker cannot drop into open grass.",
+          "ball": [
+            61,
+            15
+          ],
+          "home": [
+            {
+              "id": "lm",
+              "x": 59,
+              "y": 14
+            },
+            {
+              "id": "lcf",
+              "x": 63,
+              "y": 18
+            },
+            {
+              "id": "lcm",
+              "x": 55,
+              "y": 25
+            },
+            {
+              "id": "lb",
+              "x": 42,
+              "y": 14
+            },
+            {
+              "id": "lcb",
+              "x": 42,
+              "y": 26
+            },
+            {
+              "id": "rcb",
+              "x": 42,
+              "y": 40
+            }
+          ],
+          "opponent": [
+            {
+              "role": "RB",
+              "x": 63,
+              "y": 14
+            },
+            {
+              "role": "CM",
+              "x": 58,
+              "y": 29
+            },
+            {
+              "role": "ST",
+              "x": 40,
+              "y": 30
+            }
+          ],
+          "arrows": [
+            {
+              "from": [
+                59,
+                14
+              ],
+              "to": [
+                72,
+                28
+              ],
+              "kind": "pass"
+            },
+            {
+              "from": [
+                63,
+                18
+              ],
+              "to": [
+                78,
+                32
+              ],
+              "kind": "run"
+            }
+          ]
+        },
+        {
+          "label": "4. Instant vertical strike",
+          "caption": "One crisp ball releases Van Basten into the huge space behind Real Madrids pushed-up defence.",
+          "ball": [
+            82,
+            34
+          ],
+          "home": [
+            {
+              "id": "rcf",
+              "x": 82,
+              "y": 34
+            },
+            {
+              "id": "lcf",
+              "x": 69,
+              "y": 22
+            }
+          ],
+          "opponent": [
+            {
+              "role": "CB",
+              "x": 74,
+              "y": 32
+            },
+            {
+              "role": "GK",
+              "x": 92,
+              "y": 34
+            }
+          ],
+          "arrows": [
+            {
+              "from": [
+                80,
+                34
+              ],
+              "to": [
+                95,
+                34
+              ],
+              "kind": "pass"
+            }
+          ]
+        }
+      ]
+    },
     "puzzles": [
       {
-        "prompt": "Your new manager never played professional football, and the veteran strikers are openly laughing in training. Which proof wins them over fastest?",
         "id": "ch17-p1",
+        "prompt": "How did Sacchi prove to superstar players that collective shape beats pure individual talent?",
         "options": [
           {
-            "label": "Show a 5-versus-10 drill where five organized defenders beat ten improvising stars",
+            "label": "He ran a 5-versus-10 drill where five disciplined defenders consistently stopped ten attackers",
             "correct": true,
-            "feedback": "Spot on. Sacchi literally ran that drill with Baresi, Maldini, Costacurta, Tassotti, and Galli holding out for 15 minutes against ten attackers."
+            "feedback": "Spot on. That single training session ended every argument in the Milan dressing room."
           },
           {
-            "label": "Give everyone extra running laps until the jokes stop",
+            "label": "He banned every player from crossing the halfway line for a month",
             "correct": false,
-            "feedback": "Fitness matters, but punishment breeds resentment. Players trust ideas they can see working on the grass."
+            "feedback": "Sacchi wanted aggressive high pressing, never passive parking."
           },
           {
-            "label": "Let the oldest players pick their own defensive matchups",
+            "label": "He told Baresi to chase the opponent striker all over the pitch",
             "correct": false,
-            "feedback": "That hands control straight back to old habits and defeats the whole point of a modern system."
+            "feedback": "Sacchi hated man-marking because it tore the compact block apart."
           }
         ]
       }
     ],
     "deepCut": {
-      "title": "Why Sacchi hated lazy genius",
+      "title": "The Cost of Perfection",
       "paragraphs": [
-        "Sacchi grew up idolizing Honvéd, Real Madrid, Brazil, and Rinus Michels's 1974 Holland. What amazed him on television was never just the guy dribbling the ball. It was how the other nine outfielders shifted together when nobody was looking at them.",
-        "He believed Italy had grown culturally cautious, convinced that weaker diets and defensive history meant sitting deep was the only smart move. By winning back-to-back European Cups with high {{pressing}} and fearless movement, he broke the spell. Even teams that hated running suddenly had to learn how to work as a unit."
+        "Sacchis pressing demanded astonishing mental concentration every single second. Even in training he moved players around with zero ball on the pitch so spacing became automatic.",
+        "By 1991 fatigue caught up with Milan, yet the blueprint lived on through Fabio Capello, Carlo Ancelotti, and every modern pressing coach."
       ]
     }
   },
@@ -149,11 +389,11 @@ window.EPISODES = (window.EPISODES || []).concat([
     "readMinutes": 5,
     "hook": "Lose the ball, swarm the passer within five seconds. Welcome to modern counter-pressing, strikerless Roma, and Juanma Lillo.",
     "formationId": "4-2-3-1-press",
-    "unlockFormation": "4-2-3-1-press",
+    "unlockFormation": "4-2-3-1",
     "beats": [
       {
         "heading": "Bielsa's Man-Oriented Storm",
-        "text": "Marcelo Bielsa insisted football needed both structure and madness. Totally mechanized teams froze when the script broke, he warned, while teams built only on soloists collapsed on quiet nights. His sides chased opponents like hornets across the whole pitch, blending relentless {{pressing}} with blistering vertical attacks."
+        "text": "Marcelo Bielsa insisted football needed both structure and madness. Totally mechanized teams froze when the script broke, he warned, while teams built only on soloists collapsed on quiet nights. His sides chased opponents like hornets across the whole pitch, blending relentless {{pressing}} with blistering vertical attacks. In Spain, Juanma Lillo first championed the {{double-pivot}} 4-2-3-1 at Salamanca, arguing teams should press in order to play."
       },
       {
         "heading": "Position Over Chaos",
@@ -161,7 +401,7 @@ window.EPISODES = (window.EPISODES || []).concat([
       },
       {
         "heading": "Spalletti's Vanishing Striker",
-        "text": "In 2006-07, Roma coach Luciano Spalletti ran out of fit centre-forwards and accidentally revived an old ghost. He put Francesco Totti up front as a {{false-nine}}, letting the Italian icon drop deep while wingers sliced through the empty middle. With no fixed striker to kick, defenders stared at each other in confusion."
+        "text": "In 2006-07, Roma coach Luciano Spalletti ran out of fit centre-forwards and accidentally revived an old ghost. He put Francesco Totti up front as a {{false-nine}}, letting the Italian icon drop deep while wingers sliced through the empty middle. With no fixed striker to kick, defenders stared at each other in confusion. Back in 1994, Brazil coach Carlos Alberto Parreira had predicted football might eventually reach a strikerless 4-6-0."
       },
       {
         "heading": "Klopp's Heavy-Metal Trap",
@@ -257,6 +497,19 @@ window.EPISODES = (window.EPISODES || []).concat([
               "x": 50,
               "y": 9
             }
+          ],
+          "arrows": [
+            {
+              "from": [
+                64,
+                12
+              ],
+              "to": [
+                56,
+                18
+              ],
+              "kind": "press"
+            }
           ]
         },
         {
@@ -343,6 +596,19 @@ window.EPISODES = (window.EPISODES || []).concat([
               "role": "FB",
               "x": 51,
               "y": 10
+            }
+          ],
+          "arrows": [
+            {
+              "from": [
+                52,
+                11
+              ],
+              "to": [
+                44,
+                17
+              ],
+              "kind": "press"
             }
           ]
         },
@@ -431,6 +697,19 @@ window.EPISODES = (window.EPISODES || []).concat([
               "x": 50,
               "y": 9
             }
+          ],
+          "arrows": [
+            {
+              "from": [
+                51,
+                13
+              ],
+              "to": [
+                61,
+                13
+              ],
+              "kind": "pass"
+            }
           ]
         },
         {
@@ -518,6 +797,19 @@ window.EPISODES = (window.EPISODES || []).concat([
               "x": 56,
               "y": 13
             }
+          ],
+          "arrows": [
+            {
+              "from": [
+                77,
+                29
+              ],
+              "to": [
+                87,
+                29
+              ],
+              "kind": "pass"
+            }
           ]
         }
       ],
@@ -577,11 +869,13 @@ window.EPISODES = (window.EPISODES || []).concat([
       },
       {
         "heading": "The Phone Call That Flipped Real Madrid",
-        "text": "In May 2009, right before visiting Real Madrid, Guardiola called Lionel Messi into his office and moved him off the right wing. Playing as a {{false-nine}}, Messi dropped into midfield to make it four against three while Madrid's centre-backs stared at an empty patch of grass. Barcelona ran riot and won 6-2 at the Bernabéu."
+        "text": "In May 2009, right before visiting Real Madrid, Guardiola called Lionel Messi into his office and moved him off the right wing. Playing as a {{false-nine}}, Messi dropped into midfield to make it four against three while Madrid's centre-backs stared at an empty patch of grass. Barcelona ran riot and won 6-2 at the Bernabéu.",
+        "callout": "REAL MADRID 2 - 6 BARCELONA  |  MADRID 2009"
       },
       {
         "heading": "Wembley Exhibition",
-        "text": "Two years later, in the 2011 Champions League final at Wembley, Manchester United got trapped in the spinning carousel. Barça's {{tiki-taka}} pinned United back while Messi drifted between lines, finishing a ruthless 3-1 win that left Sir Alex Ferguson calling them the best side he had ever faced. Losing the ball simply triggered instant {{counter-pressing}} until it came right back."
+        "text": "Two years later, in the 2011 Champions League final at Wembley, Manchester United got trapped in the spinning carousel. Barça's {{tiki-taka}} pinned United back while Messi drifted between lines, finishing a ruthless 3-1 win that left Sir Alex Ferguson calling them the best side he had ever faced. Losing the ball simply triggered instant {{counter-pressing}} until it came right back.",
+        "callout": "BARCELONA 3 - 1 MAN UNITED  |  WEMBLEY 2011"
       },
       {
         "heading": "Spain's 4-6-0 Crown",
@@ -682,6 +976,19 @@ window.EPISODES = (window.EPISODES || []).concat([
               "x": 75,
               "y": 56
             }
+          ],
+          "arrows": [
+            {
+              "from": [
+                43,
+                34
+              ],
+              "to": [
+                55,
+                34
+              ],
+              "kind": "pass"
+            }
           ]
         },
         {
@@ -773,6 +1080,19 @@ window.EPISODES = (window.EPISODES || []).concat([
               "role": "LB",
               "x": 76,
               "y": 55
+            }
+          ],
+          "arrows": [
+            {
+              "from": [
+                74,
+                34
+              ],
+              "to": [
+                58,
+                34
+              ],
+              "kind": "run"
             }
           ]
         },
@@ -866,6 +1186,19 @@ window.EPISODES = (window.EPISODES || []).concat([
               "x": 77,
               "y": 54
             }
+          ],
+          "arrows": [
+            {
+              "from": [
+                58,
+                34
+              ],
+              "to": [
+                70,
+                34
+              ],
+              "kind": "pass"
+            }
           ]
         },
         {
@@ -957,6 +1290,19 @@ window.EPISODES = (window.EPISODES || []).concat([
               "role": "LB",
               "x": 79,
               "y": 53
+            }
+          ],
+          "arrows": [
+            {
+              "from": [
+                80,
+                28
+              ],
+              "to": [
+                92,
+                28
+              ],
+              "kind": "pass"
             }
           ]
         }

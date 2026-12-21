@@ -18,19 +18,20 @@ window.EPISODES = (window.EPISODES || []).concat([
     "beats": [
       {
         "heading": "Make the Pitch Big, Then Tiny",
-        "body": "Rinus Michels arrived at Ajax with a radical obsession: space rules football. When your team has the ball, spread wide and stretch the grass until opponents lose track of markers. The instant you lose it, shrink the field together so rivals drown in zero time."
+        "text": "Rinus Michels arrived at Ajax with a radical obsession: space rules football. When your team has the ball, spread wide and stretch the grass until opponents lose track of markers. The instant you lose it, shrink the field together so rivals drown in zero time."
       },
       {
         "heading": "Cruyff Runs the Clock",
-        "body": "Johan Cruyff wore number 14 and refused to stay inside one box on a chalkboard. He dropped into midfield, drifted left, or charged straight through the middle while teammates rotated smoothly into whatever lane he vacated. That constant cover made {{total-football}} dizzying to defend."
+        "text": "Johan Cruyff wore number 14 and refused to stay inside one box on a chalkboard. He dropped into midfield, drifted left, or charged straight through the middle while teammates rotated smoothly into whatever lane he vacated. That constant cover made {{total-football}} dizzying to defend."
       },
       {
         "heading": "Hunting with the Offside Line",
-        "body": "Fluid swapping only worked because the Dutch hunted in packs. Their defenders pushed aggressively toward halfway, springing a brave {{offside}} trap to compress space into a narrow belt. Extreme {{pressing}} left defenders exhausted, yet Ajax lifted three straight European Cups from 1971 to 1973."
+        "text": "Fluid swapping only worked because the Dutch hunted in packs. Their defenders pushed aggressively toward halfway, springing a brave {{offside}} trap to compress space into a narrow belt. Extreme {{pressing}} left defenders exhausted, yet Ajax lifted three straight European Cups from 1971 to 1973.",
+        "callout": "NETHERLANDS 2 - 0 BRAZIL  |  DORTMUND 1974"
       },
       {
         "heading": "Hearts Broken in Munich",
-        "body": "At the 1974 World Cup, the Netherlands mesmerized the globe with orange shirts buzzing around the ball like hornets. They won a penalty against West Germany in the final before their opponents even touched the ball. Yet arrogance and fatigue let West Germany claw back to win 2-1, proving even genius fades when pressing drops."
+        "text": "At the 1974 World Cup, the Netherlands mesmerized the globe with orange shirts buzzing around the ball like hornets. They won a penalty against West Germany in the final before their opponents even touched the ball. Yet arrogance and fatigue let West Germany claw back to win 2-1, proving even genius fades when pressing drops."
       }
     ],
     "replay": {
@@ -497,19 +498,19 @@ window.EPISODES = (window.EPISODES || []).concat([
     "beats": [
       {
         "heading": "Maslov Invents the Modern Block",
-        "body": "Before Ajax conquered Europe, Viktor Maslov quietly transformed Dynamo Kyiv in the mid-1960s. Tired of wasted wingers standing idle, he pulled both wide men back into a flat four-man midfield. That early 4-4-2 paired {{zonal-marking}} with coordinated {{pressing}}, killing off old man-marking habits."
+        "text": "Before Ajax conquered Europe, Viktor Maslov quietly transformed Dynamo Kyiv in the mid-1960s. Tired of wasted wingers standing idle, he pulled both wide men back into a flat four-man midfield. That early 4-4-2 paired {{zonal-marking}} with coordinated {{pressing}}, killing off old man-marking habits."
       },
       {
         "heading": "The Scientist Who Won the League",
-        "body": "Valeriy Lobanovskyi played under Maslov as a clever winger, yet even when Dynamo lifted their first Soviet title in 1961 he felt uneasy. Winning by luck bored him. As a coach alongside Oleh Bazylevych, he wanted a repeatable system where every pass and run followed clear science."
+        "text": "Valeriy Lobanovskyi played under Maslov as a clever winger, yet even when Dynamo lifted their first Soviet title in 1961 he felt uneasy. Winning by luck bored him. As a coach alongside Oleh Bazylevych, he wanted a repeatable system where every pass and run followed clear science."
       },
       {
         "heading": "Enter the Bioenergetics Lab",
-        "body": "Lobanovskyi teamed up with scientist Anatoliy Zelentsov to measure sprint recovery, player compatibility, and pitch pressure zones. They mapped exactly how far apart teammates should stand so pressing traps stayed unbreakable. Instead of trusting vague gut feelings, Kyiv tracked real error rates after every match."
+        "text": "Lobanovskyi teamed up with scientist Anatoliy Zelentsov to measure sprint recovery, player compatibility, and pitch pressure zones. They mapped exactly how far apart teammates should stand so pressing traps stayed unbreakable. Instead of trusting vague gut feelings, Kyiv tracked real error rates after every match."
       },
       {
         "heading": "Dynamo Kyiv Shocks Europe",
-        "body": "On May 14, 1975, Dynamo Kyiv dismantled Ferencváros 3-0 in Basel to lift the European Cup Winners' Cup. Oleg Blokhin terrified defenders with electric breaks launched straight from collective steals. Football had entered an era where lab coats mattered almost as much as silky boots."
+        "text": "On May 14, 1975, Dynamo Kyiv dismantled Ferencváros 3-0 in Basel to lift the European Cup Winners' Cup. Oleg Blokhin terrified defenders with electric breaks launched straight from collective steals. Football had entered an era where lab coats mattered almost as much as silky boots."
       }
     ],
     "puzzles": [
@@ -549,491 +550,303 @@ window.EPISODES = (window.EPISODES || []).concat([
     "actTitle": "Act IV: Space, Pressing and Systems",
     "label": "Ch 14",
     "title": "Fly Me to the Moon",
-    "year": "1987-1991",
-    "readMinutes": 5,
-    "hook": "A former shoe salesman told critics you do not need to be a horse to be a jockey, then squeezed AC Milan into a 25-metre cage that flattened Real Madrid.",
-    "formationId": "4-4-2-press",
-    "unlockFormation": "4-4-2-press",
+    "year": "1969-1970",
+    "readMinutes": 4,
+    "hook": "Five number 10s, NASA fitness drills, and the greatest team goal in World Cup history under the blazing Mexican sun.",
+    "formationId": "4-3-3",
     "badge": {
-      "id": "sacchi-block",
-      "name": "25-Metre Block",
-      "note": "Squeezed the pitch with Sacchi's Milan."
+      "id": "mexico-70",
+      "name": "Mexico 70",
+      "note": "Replayed Carlos Albertos thunderbolt for Brazil in 1970."
     },
     "beats": [
       {
-        "heading": "The Coach Who Never Played Pro",
-        "body": "When Silvio Berlusconi hired Arrigo Sacchi to manage AC Milan in 1987, Italian pundits laughed at the outsider who had sold shoes instead of playing Serie A. Sacchi brushed off the mockery with a famous wink: a jockey never had to be a horse first. He planned to kill Italy's sleepy {{libero}} habit with collective energy."
+        "heading": "NASA Meets Samba",
+        "text": "Brazil feared Mexico Citys thin altitude and brutal heat ahead of the 1970 World Cup. Coaches copied NASA-style fitness testing to make sure the players could outrun Europe in the final twenty minutes.",
+        "formationId": "4-3-3"
       },
       {
-        "heading": "Shadow Play Without a Ball",
-        "body": "Sacchi drilled players for hours on an empty pitch with no football in sight. He shouted where an imaginary ball sat, and all ten outfielders shifted together like puppets tied by invisible string. His iron rule was simple: never leave more than 25 metres between your deepest defender and your highest striker."
+        "heading": "One Manager Fired, Five Creators Started",
+        "text": "After blunt coach Joao Saldanha was dismissed, Mario Zagallo stepped in with a bold problem: how do you fit Pele, Tostao, Gerson, Rivellino, and Jairzinho into one team without getting overrun? He tucked Rivellino left, kept Clodoaldo anchored in midfield, and moved midfielder Wilson Piazza back as a calm defender.",
+        "formationId": "4-3-3"
       },
       {
-        "heading": "Baresi Raises His Arm",
-        "body": "Franco Baresi stood in the heart of that flat back four beside Paolo Maldini, Alessandro Costacurta, and Mauro Tassotti. The second the ball rolled backward, Baresi raised one arm and the whole wall surged forward together to catch strikers {{offside}}. Strict {{zonal-marking}} let Milan defend spaces instead of chasing shadows."
+        "heading": "Beauty With Steel",
+        "text": "Tostao dropped deep to drag Italian markers out of place like a {{false-nine}}, freeing Pele and Jairzinho to attack the empty gap. Behind them, Gerson sprayed long {{through-ball}} passes from left to right with surgical calm.",
+        "callout": "BRAZIL 4 - 1 ITALY  |  MEXICO CITY 1970",
+        "formationId": "4-2-4"
       },
       {
-        "heading": "San Siro's Five-Goal Earthquake",
-        "body": "On April 19, 1989, Milan demolished Real Madrid 5-0 at San Siro in the European Cup semifinal. Ruud Gullit and Marco van Basten led a ferocious {{counter-pressing}} pack that choked Madrid before they crossed halfway. Weeks later Milan hammered Steaua Bucharest 4-0, crowning Sacchi's compact block as the new gold standard."
+        "heading": "The Captain Arrives Last",
+        "text": "With four minutes left in the final against Italy, Brazil strung together eight unhurried passes before Pele rolled the ball blindly to his right. Captain Carlos Alberto sprinted onto it from {{full-back}} and blasted home the cleanest {{overlap}} finish the sport has ever seen."
       }
     ],
     "replay": {
-      "title": "Sacchi's 25-Metre Pressing Trap",
+      "title": "Carlos Albertos Goal (1970 Final)",
+      "caption": "Watch Brazil lure Italy left, switch centrally through Pele, and unleash the right-back.",
+      "formationId": "4-3-3",
       "steps": [
         {
-          "label": "1. Narrow horizontal shape",
-          "caption": "All ten outfielders squeeze inside a tight 25-metre band as the ball drifts to the opponent full-back.",
+          "label": "1. Clodoaldo dances clear",
+          "caption": "Midfielder Clodoaldo wriggles past four Italian defenders near halfway, pulling yellow eyes toward the left side.",
           "ball": [
-            64,
-            12
+            44,
+            24
           ],
           "home": [
             {
-              "id": "gk",
-              "x": 14,
-              "y": 34
-            },
-            {
-              "id": "lb",
-              "x": 38,
-              "y": 14
-            },
-            {
-              "id": "lcb",
-              "x": 36,
-              "y": 27
-            },
-            {
-              "id": "rcb",
-              "x": 36,
-              "y": 40
-            },
-            {
-              "id": "rb",
-              "x": 38,
-              "y": 52
-            },
-            {
-              "id": "lm",
-              "x": 50,
-              "y": 14
-            },
-            {
-              "id": "lcm",
-              "x": 49,
-              "y": 28
-            },
-            {
-              "id": "rcm",
-              "x": 49,
-              "y": 40
-            },
-            {
-              "id": "rm",
-              "x": 50,
-              "y": 51
-            },
-            {
-              "id": "lcf",
-              "x": 60,
+              "id": "dm",
+              "x": 44,
               "y": 24
             },
             {
-              "id": "rcf",
-              "x": 61,
-              "y": 39
-            }
-          ],
-          "arrows": [
+              "id": "lcm",
+              "x": 52,
+              "y": 18
+            },
             {
-              "from": [
-                50,
-                14
-              ],
-              "to": [
-                61,
-                13
-              ],
-              "kind": "press"
+              "id": "rb",
+              "x": 46,
+              "y": 54
             }
           ],
           "opponent": [
             {
-              "role": "A1",
-              "x": 64,
-              "y": 12
-            },
-            {
-              "role": "A2",
-              "x": 52,
+              "role": "CM",
+              "x": 48,
               "y": 22
             },
             {
-              "role": "A3",
-              "x": 74,
-              "y": 28
+              "role": "RW",
+              "x": 49,
+              "y": 30
             },
             {
-              "role": "A4",
-              "x": 45,
-              "y": 38
-            }
-          ]
-        },
-        {
-          "label": "2. Shut the escape lane",
-          "caption": "Gullit arcs his run to block the pass inside while Donadoni sprints up the flank to pin the ball-carrier.",
-          "ball": [
-            64,
-            12
-          ],
-          "home": [
-            {
-              "id": "gk",
-              "x": 15,
-              "y": 34
-            },
-            {
-              "id": "lb",
-              "x": 41,
-              "y": 13
-            },
-            {
-              "id": "lcb",
-              "x": 39,
-              "y": 26
-            },
-            {
-              "id": "rcb",
-              "x": 39,
-              "y": 39
-            },
-            {
-              "id": "rb",
-              "x": 41,
-              "y": 50
-            },
-            {
-              "id": "lm",
-              "x": 60,
-              "y": 12
-            },
-            {
-              "id": "lcm",
-              "x": 52,
-              "y": 24
-            },
-            {
-              "id": "rcm",
-              "x": 52,
-              "y": 37
-            },
-            {
-              "id": "rm",
-              "x": 52,
-              "y": 48
-            },
-            {
-              "id": "lcf",
-              "x": 62,
-              "y": 21
-            },
-            {
-              "id": "rcf",
-              "x": 62,
-              "y": 35
+              "role": "LB",
+              "x": 70,
+              "y": 16
             }
           ],
           "arrows": [
             {
               "from": [
-                62,
-                21
-              ],
-              "to": [
-                66,
-                24
-              ],
-              "kind": "press"
-            },
-            {
-              "from": [
-                52,
+                44,
                 24
               ],
               "to": [
                 56,
-                19
+                15
               ],
-              "kind": "run"
-            }
-          ],
-          "opponent": [
-            {
-              "role": "A1",
-              "x": 64,
-              "y": 12
-            },
-            {
-              "role": "A2",
-              "x": 51,
-              "y": 22
-            },
-            {
-              "role": "A3",
-              "x": 73,
-              "y": 27
-            },
-            {
-              "role": "A4",
-              "x": 47,
-              "y": 37
+              "kind": "pass"
             }
           ]
         },
         {
-          "label": "3. Baresi calls the step up",
-          "caption": "Baresi lifts his arm, and every defender surges five yards higher in unison, stranding Real's forward offside.",
+          "label": "2. Jairzinho cuts inside",
+          "caption": "Rivellino feeds Jairzinho, who drags Italys left-back inward and opens the whole right touchline.",
           "ball": [
-            67,
-            16
+            65,
+            22
           ],
           "home": [
             {
-              "id": "gk",
-              "x": 19,
-              "y": 34
-            },
-            {
-              "id": "lb",
-              "x": 46,
-              "y": 13
-            },
-            {
-              "id": "lcb",
-              "x": 45,
-              "y": 25
-            },
-            {
-              "id": "rcb",
-              "x": 45,
-              "y": 38
-            },
-            {
-              "id": "rb",
-              "x": 46,
-              "y": 48
-            },
-            {
-              "id": "lm",
-              "x": 63,
+              "id": "lw",
+              "x": 60,
               "y": 14
             },
             {
-              "id": "lcm",
-              "x": 57,
+              "id": "st",
+              "x": 68,
+              "y": 34
+            },
+            {
+              "id": "rw",
+              "x": 65,
               "y": 22
             },
             {
-              "id": "rcm",
-              "x": 56,
-              "y": 35
-            },
-            {
-              "id": "rm",
-              "x": 57,
-              "y": 46
-            },
-            {
-              "id": "lcf",
-              "x": 65,
-              "y": 20
-            },
-            {
-              "id": "rcf",
-              "x": 67,
-              "y": 33
-            }
-          ],
-          "arrows": [
-            {
-              "from": [
-                39,
-                26
-              ],
-              "to": [
-                45,
-                25
-              ],
-              "kind": "run"
-            },
-            {
-              "from": [
-                39,
-                39
-              ],
-              "to": [
-                45,
-                38
-              ],
-              "kind": "run"
+              "id": "rb",
+              "x": 58,
+              "y": 54
             }
           ],
           "opponent": [
             {
-              "role": "A1",
-              "x": 67,
-              "y": 16
-            },
-            {
-              "role": "A2",
-              "x": 52,
+              "role": "LB",
+              "x": 68,
               "y": 23
             },
             {
-              "role": "A3",
+              "role": "CB",
               "x": 75,
-              "y": 26
+              "y": 32
             },
             {
-              "role": "A4",
-              "x": 42,
-              "y": 36
-            }
-          ]
-        },
-        {
-          "label": "4. Steal and spring Van Basten",
-          "caption": "Ancelotti snatches the rushed pass inside and slides Van Basten straight through the gaping space ahead.",
-          "ball": [
-            78,
-            31
-          ],
-          "home": [
-            {
-              "id": "gk",
-              "x": 20,
-              "y": 34
-            },
-            {
-              "id": "lb",
-              "x": 47,
-              "y": 13
-            },
-            {
-              "id": "lcb",
-              "x": 46,
-              "y": 25
-            },
-            {
-              "id": "rcb",
-              "x": 46,
+              "role": "CM",
+              "x": 64,
               "y": 38
-            },
-            {
-              "id": "rb",
-              "x": 47,
-              "y": 48
-            },
-            {
-              "id": "lm",
-              "x": 66,
-              "y": 15
-            },
-            {
-              "id": "lcm",
-              "x": 59,
-              "y": 21
-            },
-            {
-              "id": "rcm",
-              "x": 58,
-              "y": 35
-            },
-            {
-              "id": "rm",
-              "x": 60,
-              "y": 47
-            },
-            {
-              "id": "lcf",
-              "x": 71,
-              "y": 22
-            },
-            {
-              "id": "rcf",
-              "x": 79,
-              "y": 31
             }
           ],
           "arrows": [
             {
               "from": [
-                59,
-                21
+                65,
+                22
               ],
               "to": [
-                79,
+                70,
+                32
+              ],
+              "kind": "pass"
+            },
+            {
+              "from": [
+                58,
+                54
+              ],
+              "to": [
+                78,
+                50
+              ],
+              "kind": "run"
+            }
+          ]
+        },
+        {
+          "label": "3. Pele pauses and rolls right",
+          "caption": "Pele receives in the middle, slows the clock for one heartbeat, and rolls a weighted ball into empty grass.",
+          "ball": [
+            73,
+            35
+          ],
+          "home": [
+            {
+              "id": "st",
+              "x": 72,
+              "y": 34
+            },
+            {
+              "id": "rw",
+              "x": 70,
+              "y": 25
+            },
+            {
+              "id": "rb",
+              "x": 70,
+              "y": 50
+            }
+          ],
+          "opponent": [
+            {
+              "role": "LB",
+              "x": 72,
+              "y": 24
+            },
+            {
+              "role": "CB",
+              "x": 78,
+              "y": 34
+            },
+            {
+              "role": "CM",
+              "x": 68,
+              "y": 40
+            }
+          ],
+          "arrows": [
+            {
+              "from": [
+                72,
+                34
+              ],
+              "to": [
+                83,
+                46
+              ],
+              "kind": "pass"
+            }
+          ]
+        },
+        {
+          "label": "4. The thunderbolt",
+          "caption": "Carlos Alberto hits it first time across the keeper from the right edge of the box to seal a 4-1 victory.",
+          "ball": [
+            94,
+            32
+          ],
+          "home": [
+            {
+              "id": "st",
+              "x": 69,
+              "y": 29
+            },
+            {
+              "id": "rw",
+              "x": 75,
+              "y": 46
+            },
+            {
+              "id": "rb",
+              "x": 85,
+              "y": 53
+            }
+          ],
+          "opponent": [
+            {
+              "role": "CB",
+              "x": 79,
+              "y": 34
+            },
+            {
+              "role": "GK",
+              "x": 92,
+              "y": 36
+            }
+          ],
+          "arrows": [
+            {
+              "from": [
+                83,
+                46
+              ],
+              "to": [
+                96,
                 31
               ],
               "kind": "pass"
             }
-          ],
-          "opponent": [
-            {
-              "role": "A1",
-              "x": 65,
-              "y": 16
-            },
-            {
-              "role": "A2",
-              "x": 54,
-              "y": 24
-            },
-            {
-              "role": "A3",
-              "x": 74,
-              "y": 25
-            },
-            {
-              "role": "A4",
-              "x": 44,
-              "y": 36
-            }
           ]
         }
-      ],
-      "formationId": "4-4-2-press",
-      "caption": "Baresi raises his arm to step up the line, Donadoni and Ancelotti close the touchline, and Milan wins possession high."
+      ]
     },
     "puzzles": [
       {
         "id": "ch14-p1",
-        "prompt": "What happens to Sacchi's high 25-metre line if one lazy midfielder stops pressing the passer?",
+        "prompt": "You have five brilliant attacking creators and only eleven shirts. How did Zagallo keep Brazil 1970 balanced?",
         "options": [
           {
-            "label": "The passer gets time to lift his head and drop a deadly ball behind Baresi.",
+            "label": "Keep a disciplined anchor in midfield, drop one forward deep, and ask wide players to tuck in without the ball",
             "correct": true,
-            "feedback": "Correct. A high offside line collapses the instant opponents get unhurried time on the ball."
+            "feedback": "Exactly. Clodoaldo and Piazza gave the foundation so Pele, Tostao, Gerson, Rivellino, and Jairzinho could shine together."
           },
           {
-            "label": "The referee automatically blows the whistle for a free kick.",
+            "label": "Play all five creators in a straight line inside the opponent penalty box",
             "correct": false,
-            "feedback": "No whistle saves a half-hearted press."
+            "feedback": "Zero midfield cover would have left Brazil wide open to Italian counterattacks."
           },
           {
-            "label": "Nothing changes because four defenders can easily outrun every winger.",
+            "label": "Leave two creators on the bench for the entire tournament",
             "correct": false,
-            "feedback": "Even Maldini needed pressure in front of him so balls did not fly over his head freely."
+            "feedback": "Brazil found a structure that used their talent instead of hiding it."
           }
         ]
       }
     ],
     "deepCut": {
-      "title": "The Mental Exhaustion Price",
+      "title": "Why 1970 Was the Last Innocence",
       "paragraphs": [
-        "Sacchi's shadow-play drills turned Milan into a hypnotic machine, yet living inside his intensity drained players dry. Marco van Basten and Ruud Gullit eventually chafed under the rigid repetition.",
-        "Still, Milan buried the old Italian stereotype forever. Even modern pressing teams borrow Sacchi's 25-metre rule to choke opponents before they breathe."
+        "Brazil won all six matches in Mexico, playing at a tempo that modern pressing systems would rarely allow again.",
+        "Four years later, Dutch Total Football showed that pressing teams could shrink the time Brazil enjoyed on the ball in 1970."
       ]
     }
   },
@@ -1050,19 +863,19 @@ window.EPISODES = (window.EPISODES || []).concat([
     "beats": [
       {
         "heading": "Six Men in a Windowless Room",
-        "body": "After Crvena Zvezda knocked Liverpool out of Europe 4-2 on aggregate in November 1973, Bill Shankly, Joe Fagan, and Bob Paisley huddled inside Anfield's shabby boot room. Over cups of tea and crates of beer, they agreed English rushing failed abroad. Liverpool shifted toward calmer passing, patient control, and smart {{zonal-marking}}."
+        "text": "After Crvena Zvezda knocked Liverpool out of Europe 4-2 on aggregate in November 1973, Bill Shankly, Joe Fagan, and Bob Paisley huddled inside Anfield's shabby boot room. Over cups of tea and crates of beer, they agreed English rushing failed abroad. Liverpool shifted toward calmer passing, patient control, and smart {{zonal-marking}}."
       },
       {
         "heading": "Revie, Clough, and British Glory",
-        "body": "The seventies and early eighties belonged to English clubs in Europe. Don Revie built a ferocious Leeds United side that fought for every inch, while Brian Clough guided humble Nottingham Forest to back-to-back European Cups using clean simplicity and sharp counters. For a golden blink, England sat on top of the continent."
+        "text": "The seventies and early eighties belonged to English clubs in Europe. Don Revie built a ferocious Leeds United side that fought for every inch, while Brian Clough guided humble Nottingham Forest to back-to-back European Cups using clean simplicity and sharp counters. For a golden blink, England sat on top of the continent."
       },
       {
         "heading": "Charles Hughes and the POMO Gospel",
-        "body": "Then dogma stormed through the FA door. Technical director Charles Hughes resurrected Charles Reep's old pass counts and preached POMO, the Position of Maximum Opportunity. Coaching badges suddenly pushed long diagonal balls into the box instead of nurturing calm touch under pressure."
+        "text": "Then dogma stormed through the FA door. Technical director Charles Hughes resurrected Charles Reep's old pass counts and preached POMO, the Position of Maximum Opportunity. Coaching badges suddenly pushed long diagonal balls into the box instead of nurturing calm touch under pressure."
       },
       {
         "heading": "Left Behind Before the Premier League",
-        "body": "While Milan mastered compact {{pressing}} and Spain groomed agile midfielders, English youth academies drilled chasing flick-ons in the mud. Heysel banned English clubs from Europe for five years, hiding how far behind their tactical thinking had fallen until the Premier League opened its doors to foreign coaches."
+        "text": "While Milan mastered compact {{pressing}} and Spain groomed agile midfielders, English youth academies drilled chasing flick-ons in the mud. Heysel banned English clubs from Europe for five years, hiding how far behind their tactical thinking had fallen until the Premier League opened its doors to foreign coaches."
       }
     ],
     "puzzles": [
@@ -1110,19 +923,19 @@ window.EPISODES = (window.EPISODES || []).concat([
     "beats": [
       {
         "heading": "One Spare Defender Beats Two Strikers",
-        "body": "Most top teams in the eighties attacked with two central strikers. Playing a flat back four meant two centre-backs spent all day locked in risky even duels. Adding a third central defender restored a spare {{libero}} to mop up loose balls while two markers wrestled the forwards."
+        "text": "Most top teams in the eighties attacked with two central strikers. Playing a flat back four meant two centre-backs spent all day locked in risky even duels. Adding a third central defender restored a spare {{libero}} to mop up loose balls while two markers wrestled the forwards."
       },
       {
         "heading": "Bilardo's Cage Around Maradona",
-        "body": "Argentina coach Carlos Bilardo, raised under Estudiantes hard man Osvaldo Zubeldia, unveiled a pragmatic 3-5-2 in Mexico 1986. He packed midfield with gritty runners so wing-backs handled wide chores, freeing Diego Maradona from tracking back. Maradona exploded with genius, dragging Argentina past West Germany 3-2 in the final."
+        "text": "Argentina coach Carlos Bilardo, raised under Estudiantes hard man Osvaldo Zubeldia, unveiled a pragmatic 3-5-2 in Mexico 1986. He packed midfield with gritty runners so wing-backs handled wide chores, freeing Diego Maradona from tracking back. Maradona exploded with genius, dragging Argentina past West Germany 3-2 in the final."
       },
       {
         "heading": "Beckenbauer Finishes the Job",
-        "body": "Four years later in Italy, Franz Beckenbauer used the exact same 3-5-2 blueprint to win the 1990 World Cup. Stefan Reuter and Andreas Brehme bombed up and down the touchlines as tireless wing-backs while Lothar Matthäus drove through the middle. West Germany beat Argentina 1-0, locking the back three into world fashion."
+        "text": "Four years later in Italy, Franz Beckenbauer used the exact same 3-5-2 blueprint to win the 1990 World Cup. Stefan Reuter and Andreas Brehme bombed up and down the touchlines as tireless wing-backs while Lothar Matthäus drove through the middle. West Germany beat Argentina 1-0, locking the back three into world fashion."
       },
       {
         "heading": "England Tries the Shape at Euro 96",
-        "body": "By the mid-nineties, even cautious England flirted with change. At Euro 96, Terry Venables shifted effortlessly between a back four and a fluid back three to free Paul Gascoigne and Alan Shearer. Football had spun another full circle, reviving the spare back just to solve modern two-striker puzzles."
+        "text": "By the mid-nineties, even cautious England flirted with change. At Euro 96, Terry Venables shifted effortlessly between a back four and a fluid back three to free Paul Gascoigne and Alan Shearer. Football had spun another full circle, reviving the spare back just to solve modern two-striker puzzles."
       }
     ],
     "puzzles": [

@@ -10,7 +10,7 @@ It runs completely offline from one self-contained `index.html` file and works s
 - **Interactive SVG tactics board** that smoothly morphs formations (`1-1-8` through `4-3-3` false nine), shows passing and pressing arrows, and explains every player role on tap.
 - **Step-by-step match replays** for classic tactical shifts including Hungary 6-3 England, Grande Inter's Catenaccio, Total Football, Sacchi's Milan, and Guardiola's false nine.
 - **26 "Be the Manager" puzzles** with instant plain-English feedback.
-- **3 reading layers**: witty main story beats, tap-to-peek glossary tooltips (20 terms), and expandable Coach's Deep Cut notes.
+- **3 reading layers**: witty main story beats, tap-to-peek glossary tooltips (26 terms), and expandable Coach's Deep Cut notes.
 - **Formation Cabinet, badges, light/dark mode, and Reset progress** stored locally in your browser via `localStorage` (`itp_state_v1`).
 
 ## How to open locally
@@ -36,7 +36,7 @@ node tests/verify.mjs
 - `src/pitch.js` : SVG pitch engine, smooth formation morphing, arrows, and player inspection
 - `src/app.js` : navigation, local progress state, glossary popovers, replays, puzzles, and theme toggle
 - `src/data/formations.js` : 17 tactical shapes with coordinates and role duties
-- `src/data/glossary.js` : 20 beginner-friendly football terms
+- `src/data/glossary.js` : 26 beginner-friendly football terms
 - `src/data/act1.js` to `act5.js` : all 22 episodes
 - `scripts/build.mjs` : zero-dependency bundler
 - `tests/verify.mjs` : automated validation suite
