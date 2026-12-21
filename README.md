@@ -1,5 +1,9 @@
 # Inverting the Pyramid: Interactive Tactics Book
 
+[![CI](https://github.com/byafnan/inverting-the-pyramid/actions/workflows/ci.yml/badge.svg)](https://github.com/byafnan/inverting-the-pyramid/actions/workflows/ci.yml)
+
+Live site: [https://byafnan.github.io/inverting-the-pyramid/](https://byafnan.github.io/inverting-the-pyramid/)
+
 A playful, visual-first interactive companion inspired by Jonathan Wilson's *Inverting the Pyramid* (2013 revised US edition). All 22 episodes (Prologue, Chapters 1 to 20, and Epilogue) are rewritten in short, plain-English story beats paired with an animated SVG tactics board.
 
 It runs completely offline from one self-contained `index.html` file and works smoothly on desktop, tablet, and phone.
