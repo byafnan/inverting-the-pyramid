@@ -15,6 +15,7 @@ function fontFaceRule(family, fileName, weightRange) {
 }
 
 const embeddedFonts = [
+  fontFaceRule("Barlow Condensed", "barlow-condensed-700-latin.woff2", "700"),
   fontFaceRule("Archivo", "archivo-latin.woff2", "100 900"),
   fontFaceRule("JetBrains Mono", "jetbrains-mono-latin.woff2", "100 800")
 ].filter(Boolean).join("\n");

@@ -114,17 +114,17 @@ window.EPISODES = (window.EPISODES || []).concat([
       },
       {
         "heading": "Pulling the Wingers Back",
-        "text": "Maslov pulled his wingers deeper to build footballs first true 4-4-2. Four defenders stayed tight across the back while four midfielders hunted the ball together in packs. That collective {{pressing}} smothered slower teams before they could cross halfway.",
+        "text": "Maslov pulled his wingers deeper to build football's first true 4-4-2. Four defenders stayed tight across the back while four midfielders hunted the ball together in packs. That collective {{pressing}} smothered slower teams before they could cross halfway.",
         "callout": "DYNAMO KYIV  |  SOVIET CHAMPIONS 1966, 1967, 1968",
         "formationId": "4-4-2-press"
       },
       {
         "heading": "Ahead of His Time",
-        "text": "Western Europe barely saw Dynamo Kyiv play, so credit went elsewhere for years. Yet every modern pressing block owes its blueprint to Maslovs mid-1960s Dynamo sides, where midfielders worked as a single moving net."
+        "text": "Western Europe barely saw Dynamo Kyiv play, so credit went elsewhere for years. Yet every modern pressing block owes its blueprint to Maslov's mid-1960s Dynamo sides, where midfielders worked as a single moving net."
       }
     ],
     "replay": {
-      "title": "Maslovs Zonal Pressing Net",
+      "title": "Maslov's Zonal Pressing Net",
       "caption": "Four midfielders slide together toward the ball and choke every forward lane.",
       "formationId": "4-4-2-press",
       "steps": [
@@ -326,7 +326,7 @@ window.EPISODES = (window.EPISODES || []).concat([
       "title": "Why Western Books Missed Maslov",
       "paragraphs": [
         "Cold War borders kept Soviet league matches off Western television screens, so Maslov received far less fame than Italian or Dutch coaches.",
-        "Valeriy Lobanovskyi later built his famous Dynamo Kyiv pressing machine directly on Maslovs zonal ideas from the 1960s."
+        "Valeriy Lobanovskyi later built his famous Dynamo Kyiv pressing machine directly on Maslov's zonal ideas from the 1960s."
       ]
     }
   },
@@ -747,7 +747,7 @@ window.EPISODES = (window.EPISODES || []).concat([
       },
       {
         "heading": "Brazil Turns 4-2-4 into 4-3-3",
-        "text": "Brazil kept the trophy in Chile in 1962 without throwing away its soul. When Pelé went down injured early, Amarildo stepped in and scored decisive goals. Even bigger was Mario Zagallo dropping deeper off the left wing to reinforce midfield, quietly turning Brazil's 4-2-4 into a balanced 4-3-3."
+        "text": "Brazil kept the trophy in Chile in 1962 without throwing away its soul. When Pelé went down injured early, Amarildo stepped in and scored decisive goals. Even bigger was Mário Zagallo dropping deeper off the left wing to reinforce midfield, quietly turning Brazil's 4-2-4 into a balanced 4-3-3."
       },
       {
         "heading": "Estudiantes and the Dark Arts",
@@ -755,13 +755,13 @@ window.EPISODES = (window.EPISODES || []).concat([
       },
       {
         "heading": "Five Number 10s in Mexico",
-        "text": "Brazil answered the bruisers with genius at the 1970 World Cup in Mexico. Manager Mario Zagallo squeezed Pelé, Tostão, Gérson, Rivellino, and Jairzinho into the same attack, each moving like a classic {{number-ten}}. Carlos Alberto's roaring {{overlap}} in the 4-1 final win over Italy showed skill could still flatten steel."
+        "text": "Brazil answered the bruisers with genius at the 1970 World Cup in Mexico. Manager Mário Zagallo squeezed Pelé, Tostão, Gérson, Rivellino, and Jairzinho into the same attack, each moving like a classic {{number-ten}}. Carlos Alberto's roaring {{overlap}} in the 4-1 final win over Italy showed skill could still flatten steel."
       }
     ],
     "puzzles": [
       {
         "id": "ch11-p1",
-        "prompt": "In 1962 Brazil dropped Mario Zagallo deeper off the left wing. What did that tweak fix?",
+        "prompt": "In 1962 Brazil dropped Mário Zagallo deeper off the left wing. What did that tweak fix?",
         "options": [
           {
             "label": "It added an extra midfielder without losing attacking balance when Garrincha stayed high.",

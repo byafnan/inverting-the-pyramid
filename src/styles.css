@@ -1791,3 +1791,471 @@ button {
     padding: 0;
   }
 }
+
+/* ==========================================================================
+   TUNNEL & SCOREBOARD WORLD (Full Commitment)
+   Dark default: Floodlit stadium slate, machined steel, amber matrix.
+   Light mode: Daylight concrete stadium programme.
+   ========================================================================== */
+
+:root {
+  --font-display: "Barlow Condensed", "Archivo", system-ui, sans-serif;
+  --font-body: "Archivo", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+[data-theme="dark"] {
+  --bg: #0b0f12;
+  --surface: #131a1f;
+  --surface-alt: #1a232a;
+  --surface-sunk: #0f1519;
+  --ink: #f3f6f4;
+  --ink-soft: #c9d5db;
+  --ink-muted: #93a7b2;
+  --rule: #24313a;
+  --rule-strong: #374854;
+
+  --accent: #f5b301;
+  --accent-hover: #ffc524;
+  --accent-ink: #0b0f12;
+  --accent-soft: rgba(245, 179, 1, 0.14);
+
+  --signal: #f5b301;
+  --signal-ink: #0b0f12;
+  --amber: #f5b301;
+  --amber-soft: rgba(245, 179, 1, 0.14);
+  --crimson: #c23931;
+  --crimson-soft: rgba(217, 63, 54, 0.18);
+
+  --turf-a: #0e6a3d;
+  --turf-b: #127a47;
+  --turf-line: rgba(243, 246, 244, 0.72);
+  --turf-frame: #094629;
+
+  --focus-ring: #f5b301;
+}
+
+[data-theme="light"] {
+  --bg: #edf1f2;
+  --surface: #ffffff;
+  --surface-alt: #e1e7ea;
+  --surface-sunk: #d5dde1;
+  --ink: #0b1216;
+  --ink-soft: #2e3f49;
+  --ink-muted: #4b606c;
+  --rule: #cfd9de;
+  --rule-strong: #9fb0b9;
+
+  --accent: #0b1216;
+  --accent-hover: #1c2930;
+  --accent-ink: #f5b301;
+  --accent-soft: rgba(11, 18, 22, 0.08);
+
+  --signal: #f5b301;
+  --signal-ink: #0b1216;
+  --amber: #946200;
+  --amber-soft: rgba(245, 179, 1, 0.18);
+  --crimson: #b82924;
+  --crimson-soft: rgba(184, 41, 36, 0.10);
+
+  --turf-a: #0f6c40;
+  --turf-b: #147c4a;
+  --turf-line: rgba(255, 255, 255, 0.78);
+  --turf-frame: #0a4d2c;
+
+  --focus-ring: #0b1216;
+}
+
+/* Sharp architectural stadium geometry */
+.site-header {
+  background: var(--surface);
+  border-bottom: 1px solid var(--rule-strong);
+}
+
+.brand-btn span {
+  font-family: var(--font-display);
+  font-size: 1.28rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.brand-mark {
+  color: var(--amber);
+}
+
+/* Live amber matrix scoreboard ticker */
+.tunnel-ticker {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px 18px;
+  padding: 11px 18px;
+  margin-bottom: 28px;
+  background: var(--surface);
+  border: 1px solid var(--rule-strong);
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--amber);
+  font-variant-numeric: tabular-nums;
+}
+
+[data-theme="light"] .tunnel-ticker {
+  background: #0b1216;
+  color: #f5b301;
+  border-color: #0b1216;
+}
+
+/* Monumental stadium signage hero */
+.home-wrap {
+  max-width: 1260px;
+}
+
+.hero {
+  gap: 38px;
+  padding-bottom: 32px;
+  border-bottom: 0;
+}
+
+.hero-title {
+  font-family: var(--font-display);
+  font-size: clamp(3.4rem, 7vw, 5.8rem);
+  font-weight: 700;
+  line-height: 0.88;
+  letter-spacing: -0.015em;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+
+.hero-deck {
+  font-size: 1.05rem;
+  line-height: 1.52;
+  max-width: 44ch;
+}
+
+.btn-primary,
+.btn-secondary,
+.btn-danger,
+.icon-btn,
+.icon-btn-square,
+.era-pill,
+.replay-btn,
+.puzzle-opt,
+.cab-card,
+.pb-code,
+.pb-toggle-btn,
+.beat-callout {
+  border-radius: 3px;
+}
+
+.btn-primary {
+  font-family: var(--font-display);
+  font-size: 1.18rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 0 28px;
+  min-height: 50px;
+}
+
+.pb-stage {
+  border-radius: 4px;
+  border: 3px solid var(--rule-strong);
+}
+
+.pb-gk .pb-disc {
+  fill: #f5b301;
+  stroke: #0b0f12;
+}
+
+.pb-ring {
+  stroke: #f5b301;
+}
+
+.era-pill {
+  background: var(--surface);
+  border-color: var(--rule-strong);
+}
+
+.era-pill.active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--accent-ink);
+}
+
+/* 5-Act edge-to-edge scoreboard strip */
+.act-scoreboard {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 1px;
+  margin: 4px 0 38px;
+  background: var(--rule-strong);
+  border: 1px solid var(--rule-strong);
+}
+
+.act-tile {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+  padding: 16px 15px;
+  background: var(--surface);
+  border: 0;
+  text-align: left;
+  transition: background 0.14s var(--ease);
+}
+
+.act-tile:hover {
+  background: var(--surface-alt);
+}
+
+.act-tile b {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--amber);
+  font-variant-numeric: tabular-nums;
+}
+
+.act-tile span {
+  font-family: var(--font-display);
+  font-size: 1.12rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: var(--ink);
+  line-height: 1.05;
+}
+
+/* Condensed signage headings across episodes & programme */
+.section-heading,
+.act-block-title,
+.ep-title,
+.beat-heading,
+.puzzles-heading,
+.modal-title {
+  font-family: var(--font-display);
+  text-transform: uppercase;
+  letter-spacing: 0.01em;
+}
+
+.section-heading {
+  font-size: 1.9rem;
+  line-height: 1;
+}
+
+.ep-title {
+  font-size: clamp(2.3rem, 4.4vw, 3.6rem);
+  line-height: 0.96;
+}
+
+.ep-meta-line {
+  color: var(--amber);
+  letter-spacing: 0.05em;
+}
+
+.act-block {
+  border-top: 2px solid var(--amber);
+}
+
+.ep-row-label,
+.nav-item.active .nav-label,
+.replay-counter,
+.cab-code {
+  color: var(--amber);
+}
+
+.beat-callout {
+  background: #0b0f12;
+  color: #f5b301;
+  border: 1px solid #f5b301;
+  letter-spacing: 0.06em;
+}
+
+.beat-callout::before,
+[data-theme="dark"] .beat-callout::before {
+  background: #f5b301;
+}
+
+.glossary-term {
+  border-bottom-color: var(--amber);
+  background: var(--amber-soft);
+}
+
+.glossary-term:hover {
+  background: #f5b301;
+  color: #0b0f12;
+  border-bottom-color: #0b0f12;
+}
+
+.puzzle-card,
+.replay-strip,
+.deep-cut,
+.modal-panel,
+.glossary-popover {
+  border-radius: 4px;
+  border-color: var(--rule-strong);
+}
+
+.pb-caption strong {
+  color: var(--amber);
+}
+
+.progress-fill {
+  background: #f5b301;
+}
+
+/* Collapse desktop sidebar on Home view so Tunnel & Scoreboard owns full viewport */
+@media (min-width: 960px) {
+  .app-shell:has(#view-home:not(.view-hidden)) {
+    grid-template-columns: 1fr;
+  }
+  .app-shell:has(#view-home:not(.view-hidden)) .sidebar {
+    display: none;
+  }
+}
+
+@media (max-width: 900px) {
+  .act-scoreboard {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .act-tile:last-child {
+    grid-column: span 2;
+  }
+}
+
+@media (max-width: 600px) {
+  .tunnel-ticker {
+    font-size: 0.72rem;
+    padding: 9px 12px;
+  }
+  .brand-btn span {
+    font-size: 1rem;
+    letter-spacing: 0.03em;
+  }
+  .hero-title {
+    font-size: 3.2rem;
+  }
+}
+
+/* Keep entire hero + 5-Act scoreboard strip cleanly inside 1440x900 fold */
+@media (min-width: 1121px) {
+  .main-stage {
+    padding: 20px 36px 48px;
+  }
+  .tunnel-ticker {
+    margin-bottom: 18px;
+    padding: 9px 16px;
+  }
+  .hero {
+    gap: 32px;
+    padding-bottom: 20px;
+  }
+  .hero-title {
+    font-size: clamp(3.2rem, 6vw, 4.9rem);
+    margin-bottom: 14px;
+  }
+  .hero-deck {
+    margin-bottom: 18px;
+  }
+  .hero-actions {
+    margin-bottom: 16px;
+  }
+  .hero-stats {
+    padding-top: 12px;
+  }
+  .act-scoreboard {
+    margin: 0 0 32px;
+  }
+  .act-tile {
+    padding: 12px 14px;
+  }
+}
+
+/* === Impeccable Finish Review Fixes === */
+html, body, .sidebar, .modal-panel {
+  scrollbar-width: thin;
+  scrollbar-color: var(--rule-strong) var(--bg);
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--rule-strong);
+  border: 2px solid var(--bg);
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--ink-muted);
+}
+
+/* Keep Labels button inline at right edge of pitch toolbar */
+.pb-toolbar {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: nowrap;
+  gap: 8px;
+}
+
+.pb-toolbar .pb-meta,
+.pb-toolbar .pb-title-group {
+  min-width: 0;
+  flex: 1 1 auto;
+}
+
+.pb-toggle-btn {
+  flex: 0 0 auto;
+  white-space: nowrap;
+}
+
+/* Metadata row sits below H1 cleanly */
+.ep-title {
+  margin-bottom: 10px;
+}
+
+.ep-meta-line {
+  margin-bottom: 14px;
+}
+
+/* Allow 2-line wrap in sidebar so long titles (Ch 8 vs Ch 15) stay distinct */
+.nav-text {
+  align-items: flex-start;
+}
+
+.nav-title {
+  white-space: normal;
+  line-height: 1.28;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* Tighter mobile hero stats row */
+@media (max-width: 480px) {
+  .hero-stats {
+    gap: 8px 14px;
+    font-size: 0.78rem;
+  }
+  .hero-stats strong {
+    font-size: 0.88rem;
+  }
+  .brand-btn span {
+    font-size: 0.92rem;
+    letter-spacing: 0.015em;
+  }
+}

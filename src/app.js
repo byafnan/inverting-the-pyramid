@@ -14,7 +14,7 @@
       solvedPuzzles: {},
       unlockedFormations: DEFAULT_UNLOCKED.slice(),
       unlockedBadges: [],
-      theme: "light",
+      theme: "dark",
       showLabels: true
     };
   }
@@ -206,6 +206,8 @@
     var pct = total > 0 ? Math.round((done / total) * 100) : 0;
     $("progress-fill").style.width = pct + "%";
     $("sidebar-stats").textContent = done + " / " + total + " read \u00b7 " + state.unlockedBadges.length + " badges";
+    var tp = $("ticker-progress");
+    if (tp) tp.textContent = done + " / " + total + " PLAYED";
 
     var totalFormations = Object.keys(formations).length;
     var stats = $("hero-stats");
@@ -271,6 +273,7 @@
     acts.forEach(function (group) {
       var block = document.createElement("div");
       block.className = "act-block";
+      block.setAttribute("data-act-section", String(group.act));
       var h = document.createElement("h3");
       h.className = "act-block-title";
       h.textContent = group.title;
@@ -357,7 +360,15 @@
     $("ep-title").textContent = ep.title;
     $("ep-hook").textContent = ep.hook || "";
 
-    // Initial board state
+    document.querySelectorAll("[data-jump-act]").forEach(function (tile) {
+    tile.addEventListener("click", function () {
+      var actNum = tile.getAttribute("data-jump-act");
+      var target = document.querySelector('[data-act-section="' + actNum + '"]');
+      if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+  });
+
+  // Initial board state
     var initFormation = ep.formationId || "2-3-5";
     episodeBoard.setShowLabels(state.showLabels);
     episodeBoard.setFormation(initFormation, { instant: true });
@@ -873,6 +884,14 @@
         openEpisode(episodes[idx + 1].id);
       }
     }
+  });
+
+  document.querySelectorAll("[data-jump-act]").forEach(function (tile) {
+    tile.addEventListener("click", function () {
+      var actNum = tile.getAttribute("data-jump-act");
+      var target = document.querySelector('[data-act-section="' + actNum + '"]');
+      if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
   });
 
   // Init

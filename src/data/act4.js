@@ -557,38 +557,38 @@ window.EPISODES = (window.EPISODES || []).concat([
     "badge": {
       "id": "mexico-70",
       "name": "Mexico 70",
-      "note": "Replayed Carlos Albertos thunderbolt for Brazil in 1970."
+      "note": "Replayed Carlos Alberto's thunderbolt for Brazil in 1970."
     },
     "beats": [
       {
         "heading": "NASA Meets Samba",
-        "text": "Brazil feared Mexico Citys thin altitude and brutal heat ahead of the 1970 World Cup. Coaches copied NASA-style fitness testing to make sure the players could outrun Europe in the final twenty minutes.",
+        "text": "Brazil feared Mexico City's thin altitude and brutal heat ahead of the 1970 World Cup. Coaches copied NASA-style fitness testing to make sure the players could outrun Europe in the final twenty minutes.",
         "formationId": "4-3-3"
       },
       {
         "heading": "One Manager Fired, Five Creators Started",
-        "text": "After blunt coach Joao Saldanha was dismissed, Mario Zagallo stepped in with a bold problem: how do you fit Pele, Tostao, Gerson, Rivellino, and Jairzinho into one team without getting overrun? He tucked Rivellino left, kept Clodoaldo anchored in midfield, and moved midfielder Wilson Piazza back as a calm defender.",
+        "text": "After blunt coach João Saldanha was dismissed, Mário Zagallo stepped in with a bold problem: how do you fit Pelé, Tostão, Gérson, Rivellino, and Jairzinho into one team without getting overrun? He tucked Rivellino left, kept Clodoaldo anchored in midfield, and moved midfielder Wilson Piazza back as a calm defender.",
         "formationId": "4-3-3"
       },
       {
         "heading": "Beauty With Steel",
-        "text": "Tostao dropped deep to drag Italian markers out of place like a {{false-nine}}, freeing Pele and Jairzinho to attack the empty gap. Behind them, Gerson sprayed long {{through-ball}} passes from left to right with surgical calm.",
+        "text": "Tostão dropped deep to drag Italian markers out of place like a {{false-nine}}, freeing Pelé and Jairzinho to attack the empty gap. Behind them, Gérson sprayed long {{through-ball}} passes from left to right with surgical calm.",
         "callout": "BRAZIL 4 - 1 ITALY  |  MEXICO CITY 1970",
         "formationId": "4-2-4"
       },
       {
         "heading": "The Captain Arrives Last",
-        "text": "With four minutes left in the final against Italy, Brazil strung together eight unhurried passes before Pele rolled the ball blindly to his right. Captain Carlos Alberto sprinted onto it from {{full-back}} and blasted home the cleanest {{overlap}} finish the sport has ever seen."
+        "text": "With four minutes left in the final against Italy, Brazil strung together eight unhurried passes before Pelé rolled the ball blindly to his right. Captain Carlos Alberto sprinted onto it from {{full-back}} and blasted home the cleanest {{overlap}} finish the sport has ever seen."
       }
     ],
     "replay": {
-      "title": "Carlos Albertos Goal (1970 Final)",
-      "caption": "Watch Brazil lure Italy left, switch centrally through Pele, and unleash the right-back.",
+      "title": "Carlos Alberto's Goal (1970 Final)",
+      "caption": "Watch Brazil lure Italy left, switch centrally through Pelé, and unleash the right-back.",
       "formationId": "4-3-3",
       "steps": [
         {
           "label": "1. Clodoaldo dances clear",
-          "caption": "Midfielder Clodoaldo wriggles past four Italian defenders near halfway, pulling yellow eyes toward the left side.",
+          "caption": "Midfielder Clodoaldo wriggles past four Italian defenders near halfway, pulling Italian eyes toward the left side.",
           "ball": [
             44,
             24
@@ -643,7 +643,7 @@ window.EPISODES = (window.EPISODES || []).concat([
         },
         {
           "label": "2. Jairzinho cuts inside",
-          "caption": "Rivellino feeds Jairzinho, who drags Italys left-back inward and opens the whole right touchline.",
+          "caption": "Rivellino feeds Jairzinho, who drags Italy's left-back inward and opens the whole right touchline.",
           "ball": [
             65,
             22
@@ -713,8 +713,8 @@ window.EPISODES = (window.EPISODES || []).concat([
           ]
         },
         {
-          "label": "3. Pele pauses and rolls right",
-          "caption": "Pele receives in the middle, slows the clock for one heartbeat, and rolls a weighted ball into empty grass.",
+          "label": "3. Pelé pauses and rolls right",
+          "caption": "Pelé receives in the middle, slows the clock for one heartbeat, and rolls a weighted ball into empty grass.",
           "ball": [
             73,
             35
@@ -827,7 +827,7 @@ window.EPISODES = (window.EPISODES || []).concat([
           {
             "label": "Keep a disciplined anchor in midfield, drop one forward deep, and ask wide players to tuck in without the ball",
             "correct": true,
-            "feedback": "Exactly. Clodoaldo and Piazza gave the foundation so Pele, Tostao, Gerson, Rivellino, and Jairzinho could shine together."
+            "feedback": "Exactly. Clodoaldo and Piazza gave the foundation so Pelé, Tostão, Gérson, Rivellino, and Jairzinho could shine together."
           },
           {
             "label": "Play all five creators in a straight line inside the opponent penalty box",

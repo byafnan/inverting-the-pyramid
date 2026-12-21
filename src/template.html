@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-theme="light">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -57,12 +57,18 @@
     <main class="main-stage" id="main-stage">
       <!-- Home / Cover -->
       <section class="home-wrap" id="view-home">
+        <div class="tunnel-ticker" aria-label="Book scoreboard">
+          <span>1863 &rarr; 2013</span>
+          <span>22 EPISODES &bull; 17 SHAPES</span>
+          <span id="ticker-progress">0 / 22 PLAYED</span>
+        </div>
+
         <div class="hero">
-          <div>
-            <h1 class="hero-title">Inverting the Pyramid</h1>
-            <p class="hero-deck">How eleven players stopped chasing one ball in a pack, built the classic 2-3-5, and spent the next 150 years flipping it upside down.</p>
+          <div class="hero-copy">
+            <h1 class="hero-title">Inverting<br>the<br>Pyramid</h1>
+            <p class="hero-deck">How eleven players stopped chasing one ball in a pack, built the 2-3-5, and spent 150 years flipping it upside down.</p>
             <div class="hero-actions">
-              <button type="button" class="btn-primary" id="btn-start">Kick off</button>
+              <button type="button" class="btn-primary" id="btn-start">Kick off &rarr;</button>
               <button type="button" class="btn-secondary view-hidden" id="btn-continue">Jump back in</button>
             </div>
             <div class="hero-stats" id="hero-stats"></div>
@@ -73,8 +79,16 @@
           </div>
         </div>
 
+        <div class="act-scoreboard" aria-label="Five tactical acts">
+          <button type="button" class="act-tile" data-jump-act="1"><b>ACT I &bull; 1863-1925</b><span>Birth of Shape</span></button>
+          <button type="button" class="act-tile" data-jump-act="2"><b>ACT II &bull; 1930-1958</b><span>Coffeehouses &amp; Magic</span></button>
+          <button type="button" class="act-tile" data-jump-act="3"><b>ACT III &bull; 1960s</b><span>Pragmatism &amp; Bolt</span></button>
+          <button type="button" class="act-tile" data-jump-act="4"><b>ACT IV &bull; 1970-1990</b><span>Space &amp; Pressing</span></button>
+          <button type="button" class="act-tile" data-jump-act="5"><b>ACT V &bull; 2000-2013</b><span>Modern Inversion</span></button>
+        </div>
+
         <div class="contents-section">
-          <h2 class="section-heading">Chapters</h2>
+          <h2 class="section-heading">Match Programme</h2>
           <div class="acts-list" id="home-acts-list"></div>
         </div>
       </section>
@@ -122,8 +136,8 @@
         </div>
 
         <div class="episode-prose-col">
-          <div class="ep-meta-line" id="ep-meta"></div>
           <h1 class="ep-title" id="ep-title"></h1>
+          <div class="ep-meta-line" id="ep-meta"></div>
           <p class="ep-hook" id="ep-hook"></p>
           <div class="beats-list" id="ep-beats"></div>
           <div class="puzzles-section view-hidden" id="ep-puzzles-wrap">

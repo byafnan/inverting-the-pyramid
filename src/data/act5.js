@@ -4,7 +4,7 @@ window.EPISODES = (window.EPISODES || []).concat([
     "act": 5,
     "actTitle": "Act V: The Modern Inversion",
     "label": "Ch 17",
-    "title": "The Coach Who Wasnt a Horse",
+    "title": "The Coach Who Wasn't a Horse",
     "year": "1987-1991",
     "readMinutes": 4,
     "hook": "When critics sneered that a former shoe salesman had never played top-flight football, Arrigo Sacchi smiled: a jockey does not have to be a horse first.",
@@ -13,12 +13,12 @@ window.EPISODES = (window.EPISODES || []).concat([
     "badge": {
       "id": "sacchi-block",
       "name": "25-Metre Block",
-      "note": "Squeezed the pitch with Arrigo Sacchis AC Milan."
+      "note": "Squeezed the pitch with Arrigo Sacchi's AC Milan."
     },
     "beats": [
       {
         "heading": "The 25-Metre Cage",
-        "text": "Sacchi threw out Italys comfort blanket: the free {{libero}}. He demanded all ten outfield players stay inside a 25-metre strip from striker to defender, sliding up and down the pitch as one synchronized unit.",
+        "text": "Sacchi threw out Italy's comfort blanket: the free {{libero}}. He demanded all ten outfield players stay inside a 25-metre strip from striker to defender, sliding up and down the pitch as one synchronized unit.",
         "formationId": "4-4-2-press"
       },
       {
@@ -27,19 +27,19 @@ window.EPISODES = (window.EPISODES || []).concat([
         "formationId": "4-4-2-press"
       },
       {
-        "heading": "Baresis Raised Arm",
+        "heading": "Baresi's Raised Arm",
         "text": "Franco Baresi commanded the highest {{offside-trap}} in Europe. One raised arm from the captain sent Maldini, Costacurta, and Tassotti sprinting forward together, stranding opposing strikers ten yards offside.",
         "callout": "AC MILAN 5 - 0 REAL MADRID  |  SAN SIRO 1989",
         "formationId": "4-4-2-press"
       },
       {
         "heading": "The Modern Blueprint",
-        "text": "In April 1989 Milan humiliated Real Madrid 5-0 at San Siro and repeated the feat against Steaua Bucharest 4-0 in the final. Sacchis blend of {{zonal-marking}} and collective {{pressing}} reshaped coaching across the entire world."
+        "text": "In April 1989 Milan humiliated Real Madrid 5-0 at San Siro and repeated the feat against Steaua Bucharest 4-0 in the final. Sacchi's blend of {{zonal-marking}} and collective {{pressing}} reshaped coaching across the entire world."
       }
     ],
     "replay": {
       "title": "Milan 5, Real Madrid 0 (1989)",
-      "caption": "Watch Baresis high line squeeze Real Madrid inside a tiny box before winning the ball.",
+      "caption": "Watch Baresi's high line squeeze Real Madrid inside a tiny box before winning the ball.",
       "formationId": "4-4-2-press",
       "steps": [
         {
@@ -142,7 +142,7 @@ window.EPISODES = (window.EPISODES || []).concat([
         },
         {
           "label": "3. The trap closes",
-          "caption": "The back four holds level near halfway so Real Madrids striker cannot drop into open grass.",
+          "caption": "The back four holds level near halfway so Real Madrid's striker cannot drop into open grass.",
           "ball": [
             61,
             15
@@ -223,7 +223,7 @@ window.EPISODES = (window.EPISODES || []).concat([
         },
         {
           "label": "4. Instant vertical strike",
-          "caption": "One crisp ball releases Van Basten into the huge space behind Real Madrids pushed-up defence.",
+          "caption": "One crisp ball releases Van Basten into the huge space behind Real Madrid's pushed-up defence.",
           "ball": [
             82,
             34
@@ -294,7 +294,7 @@ window.EPISODES = (window.EPISODES || []).concat([
     "deepCut": {
       "title": "The Cost of Perfection",
       "paragraphs": [
-        "Sacchis pressing demanded astonishing mental concentration every single second. Even in training he moved players around with zero ball on the pitch so spacing became automatic.",
+        "Sacchi's pressing demanded astonishing mental concentration every single second. Even in training he moved players around with zero ball on the pitch so spacing became automatic.",
         "By 1991 fatigue caught up with Milan, yet the blueprint lived on through Fabio Capello, Carlo Ancelotti, and every modern pressing coach."
       ]
     }
