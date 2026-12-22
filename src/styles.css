@@ -2259,3 +2259,52 @@ html, body, .sidebar, .modal-panel {
     letter-spacing: 0.015em;
   }
 }
+
+/* === Direct Pitch Interaction === */
+.pb-home {
+  touch-action: none;
+  cursor: grab;
+}
+
+.pb-home.pb-dragging {
+  cursor: grabbing;
+  transition: none !important;
+}
+
+.pb-reset-btn {
+  border-color: var(--amber);
+  color: var(--amber);
+}
+
+.compare-bar {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+
+.compare-label {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--ink-muted);
+  margin-right: 2px;
+}
+
+.compare-btn {
+  min-height: 32px;
+  padding: 0 11px;
+  background: var(--surface);
+  border: 1px solid var(--rule-strong);
+  border-radius: 3px;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--ink-soft);
+}
+
+.compare-btn.active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--accent-ink);
+}

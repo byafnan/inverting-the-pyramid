@@ -236,6 +236,42 @@ for (const file of walk(ROOT)) {
 }
 
 console.log(`Checked ${episodes.length} episodes, ${Object.keys(formations).length} formations, ${Object.keys(glossary).length} glossary terms, ${seenPuzzleIds.size} puzzles.`);
+
+// 8. Quality invariants (position-only labels, balanced quizzes, lean interactive beats)
+const FORBIDDEN_PLAYER_LABELS = /\b(Pel[eé]|Messi|Facchetti|Baresi|Maldini|Banks|Krol|Cruyff|Pusk[aá]s|Hidegkuti|Kocsis|Bozsik|Zakari[aá]s|Grosics|Sindelar|Busquets|Iniesta|Xavi|Alves|Puyol|Piqu[eé]|Villa|Pedro|Vald[eé]s|Abidal|Gullit|Van Basten|Rijkaard|Ancelotti|Donadoni|Costacurta|Tassotti|Colombo|Moore|Charlton|Stiles|Hurst|Hunt|Peters|Wilson|Cohen|Ball|Jair|Mazzola|Milani|Corso|Su[aá]rez|Tagnin|Burgnich|Zito|Didi|Zagallo|Vav[aá]|Garrincha|Santos|Haan|Rijsbergen|Suurbier|Jansen|Neeskens|Van Hanegem|Rensenbrink|Rep)\b/i;
+for (const [fid, f] of Object.entries(formations)) {
+  for (const p of f.players || []) {
+    if (FORBIDDEN_PLAYER_LABELS.test(p.label)) {
+      fail(`Formation '${fid}' player '${p.id}' uses a person name as label: '${p.label}'`);
+    }
+  }
+}
+
+const idxDist = {};
+let totalBeats = 0, interBeats = 0, beatWords = 0;
+for (const ep of episodes) {
+  for (const pz of ep.puzzles || []) {
+    const ci = (pz.options || []).findIndex((o) => o.correct === true);
+    if (ci >= 0) idxDist[ci] = (idxDist[ci] || 0) + 1;
+  }
+  for (const b of ep.beats || []) {
+    totalBeats++;
+    beatWords += (b.text || "").split(/\s+/).filter(Boolean).length;
+    if (b.formationId || b.arrows || b.opponent || b.ball) interBeats++;
+  }
+}
+const maxIdxCount = Math.max(0, ...Object.values(idxDist));
+if (seenPuzzleIds.size > 0 && maxIdxCount / seenPuzzleIds.size > 0.45) {
+  fail(`Puzzle correct-answer distribution is skewed: ${JSON.stringify(idxDist)}`);
+}
+if (totalBeats > 0 && beatWords / totalBeats > 34) {
+  fail(`Average words per beat too high: ${(beatWords / totalBeats).toFixed(1)} (target <= 34)`);
+}
+if (totalBeats > 0 && interBeats / totalBeats < 0.7) {
+  fail(`Interactive beat ratio too low: ${interBeats}/${totalBeats} (target >= 70%)`);
+}
+console.log(`Quality: quizzes ${JSON.stringify(idxDist)}, beats ${interBeats}/${totalBeats} interactive, avg ${(beatWords / Math.max(1, totalBeats)).toFixed(1)} words/beat.`);
+
 if (errors.length) {
   console.error(`FAILED with ${errors.length} error(s):`);
   errors.forEach((e) => console.error("  ERR:", e));

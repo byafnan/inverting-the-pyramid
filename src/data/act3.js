@@ -12,23 +12,128 @@ window.EPISODES = (window.EPISODES || []).concat([
     "beats": [
       {
         "heading": "Tea at Five and Long Kicks",
-        "text": "In March 1960, Helenio Herrera stood at Birmingham Airport after his Barcelona side battered Wolves 9-2 on aggregate. He told reporters that English clubs played with huge strength and zero modern method. Wolverhampton Wanderers ruled England with fierce wingers and quick balls forward, yet Europe tore their {{wm}} apart."
+        "text": "In March 1960, Helenio Herrera stood at Birmingham Airport after his Barcelona side battered Wolves 9-2 on aggregate. He told reporters that English clubs played with huge strength and zero modern method.",
+        "formationId": "wm",
+        "arrows": [
+          {
+            "from": [
+              24,
+              34
+            ],
+            "to": [
+              46,
+              34
+            ],
+            "kind": "pass"
+          }
+        ],
+        "ball": [
+          46,
+          34
+        ]
       },
       {
         "heading": "The Accountant with a Clipboard",
-        "text": "Stan Cullis, the Wolves manager, was actually hungry for ideas. He teamed up with Charles Reep, a former RAF wing commander who charted every pass in matches using frantic shorthand. Reep claimed that only two goals in nine came from moves with more than three received passes, so he concluded that keeping the ball slowed you down. Reep missed one catch: most three-pass goals started from a quick turnover high up the pitch, not blind long balls launched from defence."
+        "text": "Stan Cullis, the Wolves manager, was actually hungry for ideas. He teamed up with Charles Reep, a former RAF wing commander who charted every pass in matches using frantic shorthand.",
+        "formationId": "wm",
+        "arrows": [
+          {
+            "from": [
+              46,
+              34
+            ],
+            "to": [
+              68,
+              16
+            ],
+            "kind": "pass"
+          },
+          {
+            "from": [
+              68,
+              16
+            ],
+            "to": [
+              80,
+              26
+            ],
+            "kind": "run"
+          }
+        ],
+        "ball": [
+          68,
+          16
+        ]
       },
       {
         "heading": "Push and Run",
-        "text": "Not everyone in England worshipped the long kick. Arthur Rowe rebuilt Tottenham Hotspur around quick give-and-go passing called push and run, dragging defenders out of line while {{half-back}} players stepped forward to support. Bill Nicholson and Vic Buckingham took those lessons even further, with Buckingham carrying them straight to Ajax."
+        "text": "Not everyone in England worshipped the long kick. Arthur Rowe rebuilt Tottenham Hotspur around quick give-and-go passing called push and run, dragging defenders out of line while {{half-back}} players stepped forward to support.",
+        "formationId": "wm",
+        "arrows": [
+          {
+            "from": [
+              46,
+              34
+            ],
+            "to": [
+              68,
+              52
+            ],
+            "kind": "pass"
+          },
+          {
+            "from": [
+              68,
+              52
+            ],
+            "to": [
+              82,
+              40
+            ],
+            "kind": "run"
+          }
+        ],
+        "ball": [
+          68,
+          52
+        ]
       },
       {
         "heading": "England Hesitates",
-        "text": "National coach Walter Winterbottom admired continental passing and preached better technique. Still, domestic clubs distrusted slow build-up play, fearing a loose touch near their own box. England kept clinging to brave tackles and direct wingers long after the rest of the world had moved on."
+        "text": "National coach Walter Winterbottom admired continental passing and preached better technique. Still, domestic clubs distrusted slow build-up play, fearing a loose touch near their own box.",
+        "formationId": "wm",
+        "arrows": [
+          {
+            "from": [
+              64,
+              24
+            ],
+            "to": [
+              72,
+              34
+            ],
+            "kind": "press"
+          },
+          {
+            "from": [
+              64,
+              44
+            ],
+            "to": [
+              72,
+              34
+            ],
+            "kind": "press"
+          }
+        ],
+        "ball": [
+          72,
+          34
+        ]
       },
       {
         "heading": "Alf Ramsey and the Wingless Wonders",
-        "text": "Alf Ramsey proved English pragmatism could win the biggest prize. At Ipswich in 1962 he used a skewed 4-2-4, letting right winger Roy Stephenson stay wide while Jimmy Leadbetter tucked deep on the left. Four years later with England he scrapped wingers completely, winning the 1966 World Cup with a compact midfield diamond.",
+        "text": "Alf Ramsey proved English pragmatism could win the biggest prize. At Ipswich in 1962 he used a skewed 4-2-4, letting right winger Roy Stephenson stay wide while Jimmy Leadbetter tucked deep on the left.",
         "callout": "ENGLAND 4 - 2 WEST GERMANY  |  WEMBLEY 1966",
         "formationId": "4-4-2-diamond"
       }
@@ -104,7 +209,7 @@ window.EPISODES = (window.EPISODES || []).concat([
     "beats": [
       {
         "heading": "Speed Becomes a Fetish",
-        "text": "By the 1960s, writer Willy Meisl noticed football had changed forever: speed ruled everything. Teams no longer had three seconds to admire a pass. Players needed sharper fitness, quicker reactions, and tighter shapes to survive.",
+        "text": "By the 1960s, writer Willy Meisl noticed football had changed forever: speed ruled everything. Teams no longer had three seconds to admire a pass.",
         "formationId": "4-3-3"
       },
       {
@@ -114,13 +219,42 @@ window.EPISODES = (window.EPISODES || []).concat([
       },
       {
         "heading": "Pulling the Wingers Back",
-        "text": "Maslov pulled his wingers deeper to build football's first true 4-4-2. Four defenders stayed tight across the back while four midfielders hunted the ball together in packs. That collective {{pressing}} smothered slower teams before they could cross halfway.",
+        "text": "Maslov pulled his wingers deeper to build football's first true 4-4-2. Four defenders stayed tight across the back while four midfielders hunted the ball together in packs.",
         "callout": "DYNAMO KYIV  |  SOVIET CHAMPIONS 1966, 1967, 1968",
         "formationId": "4-4-2-press"
       },
       {
         "heading": "Ahead of His Time",
-        "text": "Western Europe barely saw Dynamo Kyiv play, so credit went elsewhere for years. Yet every modern pressing block owes its blueprint to Maslov's mid-1960s Dynamo sides, where midfielders worked as a single moving net."
+        "text": "Western Europe barely saw Dynamo Kyiv play, so credit went elsewhere for years. Yet every modern pressing block owes its blueprint to Maslov's mid-1960s Dynamo sides, where midfielders worked as a single moving net.",
+        "formationId": "4-4-2-press",
+        "arrows": [
+          {
+            "from": [
+              64,
+              24
+            ],
+            "to": [
+              72,
+              34
+            ],
+            "kind": "press"
+          },
+          {
+            "from": [
+              64,
+              44
+            ],
+            "to": [
+              72,
+              34
+            ],
+            "kind": "press"
+          }
+        ],
+        "ball": [
+          72,
+          34
+        ]
       }
     ],
     "replay": {
@@ -305,9 +439,9 @@ window.EPISODES = (window.EPISODES || []).concat([
         "prompt": "An opponent keeps pulling your best defender out of position by dragging him into midfield. What Maslov idea fixes this?",
         "options": [
           {
-            "label": "Switch to zonal marking so each defender protects a patch of grass and hands runners off",
-            "correct": true,
-            "feedback": "Spot on. Defending space instead of chasing one shirt keeps your back line intact."
+            "label": "Take off a midfielder and add a second goalkeeper",
+            "correct": false,
+            "feedback": "Football laws only allow one keeper, so you would just play short-handed."
           },
           {
             "label": "Tell your defender to follow the striker all the way to the corner flag",
@@ -315,9 +449,9 @@ window.EPISODES = (window.EPISODES || []).concat([
             "feedback": "That opens a massive empty lane directly in front of your goal."
           },
           {
-            "label": "Take off a midfielder and add a second goalkeeper",
-            "correct": false,
-            "feedback": "Football laws only allow one keeper, so you would just play short-handed."
+            "label": "Switch to zonal marking so each defender protects a patch of grass and hands runners off",
+            "correct": true,
+            "feedback": "Spot on. Defending space instead of chasing one shirt keeps your back line intact."
           }
         ]
       }
@@ -328,7 +462,8 @@ window.EPISODES = (window.EPISODES || []).concat([
         "Cold War borders kept Soviet league matches off Western television screens, so Maslov received far less fame than Italian or Dutch coaches.",
         "Valeriy Lobanovskyi later built his famous Dynamo Kyiv pressing machine directly on Maslov's zonal ideas from the 1960s."
       ]
-    }
+    },
+    "compareFormationId": "4-3-3"
   },
   {
     "id": "ch10",
@@ -344,20 +479,125 @@ window.EPISODES = (window.EPISODES || []).concat([
     "beats": [
       {
         "heading": "From Swiss Bolt to Italian Armor",
-        "text": "Karl Rappan first built the Swiss verrou, a stubborn back line with a spare defender protecting against slips. Nereo Rocco brought that bolt to Italy with humble Triestina, then Padova, and later AC Milan. Rocco preached simple survival first: keep men behind the ball and hit the opponent the moment they get greedy."
+        "text": "Karl Rappan first built the Swiss verrou, a stubborn back line with a spare defender protecting against slips. Nereo Rocco brought that bolt to Italy with humble Triestina, then Padova, and later AC Milan.",
+        "formationId": "4-3-3",
+        "arrows": [
+          {
+            "from": [
+              24,
+              34
+            ],
+            "to": [
+              46,
+              34
+            ],
+            "kind": "pass"
+          }
+        ],
+        "ball": [
+          46,
+          34
+        ]
       },
       {
         "heading": "Grande Inter Sharpens the Knife",
-        "text": "Helenio Herrera took {{catenaccio}} to Inter Milan and added venom. Four defenders used strict {{man-marking}} on their targets while Armando Picchi swept freely behind them as the {{libero}}. Herrera was obsessed with speed after winning possession, turning defense into a coiled spring."
+        "text": "Helenio Herrera took {{catenaccio}} to Inter Milan and added venom. Four defenders used strict {{man-marking}} on their targets while Armando Picchi swept freely behind them as the {{libero}}.",
+        "formationId": "catenaccio",
+        "arrows": [
+          {
+            "from": [
+              46,
+              34
+            ],
+            "to": [
+              68,
+              16
+            ],
+            "kind": "pass"
+          },
+          {
+            "from": [
+              68,
+              16
+            ],
+            "to": [
+              80,
+              26
+            ],
+            "kind": "run"
+          }
+        ],
+        "ball": [
+          68,
+          16
+        ]
       },
       {
         "heading": "Facchetti Changes the Rules",
-        "text": "Herrera did not leave all eleven players chained to the penalty box. Left-back Giacinto Facchetti, a converted forward with huge strides, surged down the touchline like an extra winger whenever Inter broke out. Luis Suarez stood deeper and fired long diagonal passes that unleashed Facchetti, Jair, and Sandro Mazzola before rivals could blink."
+        "text": "Herrera did not leave all eleven players chained to the penalty box. Left-back Giacinto Facchetti, a converted forward with huge strides, surged down the touchline like an extra winger whenever Inter broke out.",
+        "formationId": "catenaccio",
+        "arrows": [
+          {
+            "from": [
+              46,
+              34
+            ],
+            "to": [
+              68,
+              52
+            ],
+            "kind": "pass"
+          },
+          {
+            "from": [
+              68,
+              52
+            ],
+            "to": [
+              82,
+              40
+            ],
+            "kind": "run"
+          }
+        ],
+        "ball": [
+          68,
+          52
+        ]
       },
       {
         "heading": "Lisbon 1967 Breaks the Spell",
-        "text": "Inter won back-to-back European Cups in 1964 and 1965, making Europe fear the bolt. Then in May 1967, Jock Stein's fearless Celtic refused to sit back in Lisbon. Celtic attacked with relentless waves of overlapping full-backs, wearing Inter down to win 2-1 and shatter the myth that the bolt could never crack.",
-        "callout": "CELTIC 2 - 1 INTER  |  LISBON 1967"
+        "text": "Inter won back-to-back European Cups in 1964 and 1965, making Europe fear the bolt. Then in May 1967, Jock Stein's fearless Celtic refused to sit back in Lisbon.",
+        "callout": "CELTIC 2 - 1 INTER  |  LISBON 1967",
+        "formationId": "catenaccio",
+        "arrows": [
+          {
+            "from": [
+              64,
+              24
+            ],
+            "to": [
+              72,
+              34
+            ],
+            "kind": "press"
+          },
+          {
+            "from": [
+              64,
+              44
+            ],
+            "to": [
+              72,
+              34
+            ],
+            "kind": "press"
+          }
+        ],
+        "ball": [
+          72,
+          34
+        ]
       }
     ],
     "replay": {
@@ -704,14 +944,14 @@ window.EPISODES = (window.EPISODES || []).concat([
         "prompt": "What happens if an Inter side sits deep in catenaccio without a passer like Luis Suarez?",
         "options": [
           {
-            "label": "They win even more comfortably by keeping all ten outfielders inside the box.",
-            "correct": false,
-            "feedback": "Defending nonstop invites waves of shots and eventually someone cracks."
-          },
-          {
             "label": "Clearances bounce straight back, leaving the defense trapped under relentless pressure.",
             "correct": true,
             "feedback": "Right. Herrera's bolt only terrified Europe because Inter counterattacked with lethal accuracy."
+          },
+          {
+            "label": "They win even more comfortably by keeping all ten outfielders inside the box.",
+            "correct": false,
+            "feedback": "Defending nonstop invites waves of shots and eventually someone cracks."
           },
           {
             "label": "The libero automatically scores headers from every corner kick.",
@@ -727,7 +967,8 @@ window.EPISODES = (window.EPISODES || []).concat([
         "After Celtic beat Inter in Lisbon, Liverpool manager Bill Shankly famously told Jock Stein the victory made him immortal. Rumor even held that Shankly urged Celtic coaches to needle Herrera at the post-match banquet.",
         "Herrera always grumbled that weaker Italian sides gave catenaccio a dirty name by parking ten nervous players in front of goal without ever learning how to break out fast."
       ]
-    }
+    },
+    "compareFormationId": "4-3-3"
   },
   {
     "id": "ch11",
@@ -743,19 +984,124 @@ window.EPISODES = (window.EPISODES || []).concat([
     "beats": [
       {
         "heading": "The Night Romance Died",
-        "text": "On June 15, 1958, Czechoslovakia hammered Argentina 6-1 in Helsingborg. Argentina's carefree attacking gospel, la nuestra, crashed headlong into organized European fitness and speed. Overnight, South American coaches stopped trusting pretty passes alone and demanded tactical armor."
+        "text": "On June 15, 1958, Czechoslovakia hammered Argentina 6-1 in Helsingborg. Argentina's carefree attacking gospel, la nuestra, crashed headlong into organized European fitness and speed.",
+        "formationId": "4-2-4",
+        "arrows": [
+          {
+            "from": [
+              24,
+              34
+            ],
+            "to": [
+              46,
+              34
+            ],
+            "kind": "pass"
+          }
+        ],
+        "ball": [
+          46,
+          34
+        ]
       },
       {
         "heading": "Brazil Turns 4-2-4 into 4-3-3",
-        "text": "Brazil kept the trophy in Chile in 1962 without throwing away its soul. When Pelé went down injured early, Amarildo stepped in and scored decisive goals. Even bigger was Mário Zagallo dropping deeper off the left wing to reinforce midfield, quietly turning Brazil's 4-2-4 into a balanced 4-3-3."
+        "text": "Brazil kept the trophy in Chile in 1962 without throwing away its soul. When Pelé went down injured early, Amarildo stepped in and scored decisive goals.",
+        "formationId": "4-3-3",
+        "arrows": [
+          {
+            "from": [
+              46,
+              34
+            ],
+            "to": [
+              68,
+              16
+            ],
+            "kind": "pass"
+          },
+          {
+            "from": [
+              68,
+              16
+            ],
+            "to": [
+              80,
+              26
+            ],
+            "kind": "run"
+          }
+        ],
+        "ball": [
+          68,
+          16
+        ]
       },
       {
         "heading": "Estudiantes and the Dark Arts",
-        "text": "In Argentina, Osvaldo Zubeldia led Estudiantes de la Plata down a cold, ruthless road. His team practiced set-piece tricks, relentless {{man-marking}}, offside traps, and cynical fouls designed to freeze creative rivals. They won three straight Copa Libertadores titles from 1968 to 1970, turning 1966's brutal physical backlash into a winning formula."
+        "text": "In Argentina, Osvaldo Zubeldia led Estudiantes de la Plata down a cold, ruthless road. His team practiced set-piece tricks, relentless {{man-marking}}, offside traps, and cynical fouls designed to freeze creative rivals.",
+        "formationId": "4-3-3",
+        "arrows": [
+          {
+            "from": [
+              46,
+              34
+            ],
+            "to": [
+              68,
+              52
+            ],
+            "kind": "pass"
+          },
+          {
+            "from": [
+              68,
+              52
+            ],
+            "to": [
+              82,
+              40
+            ],
+            "kind": "run"
+          }
+        ],
+        "ball": [
+          68,
+          52
+        ]
       },
       {
         "heading": "Five Number 10s in Mexico",
-        "text": "Brazil answered the bruisers with genius at the 1970 World Cup in Mexico. Manager Mário Zagallo squeezed Pelé, Tostão, Gérson, Rivellino, and Jairzinho into the same attack, each moving like a classic {{number-ten}}. Carlos Alberto's roaring {{overlap}} in the 4-1 final win over Italy showed skill could still flatten steel."
+        "text": "Brazil answered the bruisers with genius at the 1970 World Cup in Mexico. Manager Mário Zagallo squeezed Pelé, Tostão, Gérson, Rivellino, and Jairzinho into the same attack, each moving like a classic {{number-ten}}.",
+        "formationId": "4-3-3",
+        "arrows": [
+          {
+            "from": [
+              64,
+              24
+            ],
+            "to": [
+              72,
+              34
+            ],
+            "kind": "press"
+          },
+          {
+            "from": [
+              64,
+              44
+            ],
+            "to": [
+              72,
+              34
+            ],
+            "kind": "press"
+          }
+        ],
+        "ball": [
+          72,
+          34
+        ]
       }
     ],
     "puzzles": [
@@ -764,14 +1110,14 @@ window.EPISODES = (window.EPISODES || []).concat([
         "prompt": "In 1962 Brazil dropped Mário Zagallo deeper off the left wing. What did that tweak fix?",
         "options": [
           {
-            "label": "It added an extra midfielder without losing attacking balance when Garrincha stayed high.",
-            "correct": true,
-            "feedback": "Correct. A two-man midfield got stretched easily, so Zagallo's tracking created a rock-solid 4-3-3 spine."
-          },
-          {
             "label": "It let Brazil remove their goalkeeper during corner kicks.",
             "correct": false,
             "feedback": "Even Brazil kept Gilmar firmly in goal."
+          },
+          {
+            "label": "It added an extra midfielder without losing attacking balance when Garrincha stayed high.",
+            "correct": true,
+            "feedback": "Correct. A two-man midfield got stretched easily, so Zagallo's tracking created a rock-solid 4-3-3 spine."
           },
           {
             "label": "It copied catenaccio by placing a permanent sweeper behind both centre-backs.",
@@ -787,6 +1133,7 @@ window.EPISODES = (window.EPISODES || []).concat([
         "The 1966 World Cup in England shocked viewers because gifted attackers like Pelé were kicked relentlessly off the grass. Referees handed out few cards, letting physical bullies tilt matches.",
         "Estudiantes pushed that cynicism even further in the late sixties, rattling European champions in brutal Intercontinental Cup ties. That ugliness made Brazil's radiant 1970 team feel like sunlight breaking through a storm."
       ]
-    }
+    },
+    "compareFormationId": "4-2-4"
   }
 ]);

@@ -18,19 +18,124 @@ window.EPISODES = (window.EPISODES || []).concat([
     "beats": [
       {
         "heading": "A Bar Fight Over Diamonds",
-        "text": "After England beat Switzerland 3-0 at Euro 2004, a table of journalists in Lisbon argued over whether Sven-Goran Eriksson should have played a flat midfield four or a diamond. One English reporter shrugged and insisted formations do not matter because the players are still the same eleven men. An Argentinian writer had to pull the narrator's arm down before the wine glasses started flying."
+        "text": "After England beat Switzerland 3-0 at Euro 2004, a table of journalists in Lisbon argued over whether Sven-Goran Eriksson should have played a flat midfield four or a diamond.",
+        "formationId": "1-1-8",
+        "arrows": [
+          {
+            "from": [
+              24,
+              34
+            ],
+            "to": [
+              46,
+              34
+            ],
+            "kind": "pass"
+          }
+        ],
+        "ball": [
+          46,
+          34
+        ]
       },
       {
         "heading": "Why Geometry Changes Everything",
-        "text": "Put the same eleven athletes in a different shape and you change who gets the ball, who has space to run, and who gets stranded. A team with five forwards attacks in waves yet begs for a counterattack. A team with a lone striker trades raw firepower for control over the middle."
+        "text": "Put the same eleven athletes in a different shape and you change who gets the ball, who has space to run, and who gets stranded.",
+        "formationId": "2-3-5",
+        "arrows": [
+          {
+            "from": [
+              46,
+              34
+            ],
+            "to": [
+              68,
+              16
+            ],
+            "kind": "pass"
+          },
+          {
+            "from": [
+              68,
+              16
+            ],
+            "to": [
+              80,
+              26
+            ],
+            "kind": "run"
+          }
+        ],
+        "ball": [
+          68,
+          16
+        ]
       },
       {
         "heading": "Flipping the Triangle",
-        "text": "In the 1880s, football settled on {{pyramid}}, with five attackers stretching the top line and only two defenders behind them. Over the next century, coaches kept pulling players backward to patch new holes. Step by step, the wide base shrank while midfield swelled until the entire triangle stood on its head."
+        "text": "In the 1880s, football settled on {{pyramid}}, with five attackers stretching the top line and only two defenders behind them. Over the next century, coaches kept pulling players backward to patch new holes.",
+        "formationId": "2-3-5",
+        "arrows": [
+          {
+            "from": [
+              46,
+              34
+            ],
+            "to": [
+              68,
+              52
+            ],
+            "kind": "pass"
+          },
+          {
+            "from": [
+              68,
+              52
+            ],
+            "to": [
+              82,
+              40
+            ],
+            "kind": "run"
+          }
+        ],
+        "ball": [
+          68,
+          52
+        ]
       },
       {
         "heading": "No Final Answer",
-        "text": "Tactics never march in a straight line toward perfection. Every bright idea creates a flaw that the next clever coach exploits. What looks like a revolution on Saturday often starts as an old trick dragged out of the attic with faster shoes."
+        "text": "Tactics never march in a straight line toward perfection. Every bright idea creates a flaw that the next clever coach exploits.",
+        "formationId": "2-3-5",
+        "arrows": [
+          {
+            "from": [
+              64,
+              24
+            ],
+            "to": [
+              72,
+              34
+            ],
+            "kind": "press"
+          },
+          {
+            "from": [
+              64,
+              44
+            ],
+            "to": [
+              72,
+              34
+            ],
+            "kind": "press"
+          }
+        ],
+        "ball": [
+          72,
+          34
+        ]
       }
     ],
     "puzzles": [
@@ -62,7 +167,8 @@ window.EPISODES = (window.EPISODES || []).concat([
         "For decades, British football treated tactics like a suspicious foreign habit. Grit, speed, and hard tackles felt honest, while drawing arrows on a chalkboard looked like overthinking.",
         "That mindset took a brutal hit on November 25, 1953, when Hungary marched into Wembley and won 6-3. Suddenly the shape on the grass stopped being boring homework and turned into a matter of survival."
       ]
-    }
+    },
+    "compareFormationId": "1-1-8"
   },
   {
     "id": "ch01",
@@ -78,24 +184,147 @@ window.EPISODES = (window.EPISODES || []).concat([
     "beats": [
       {
         "heading": "Shin-Kicking Rules the Streets",
-        "text": "Before 1863, football meant mob games where whole villages kicked a bladder across muddy fields with almost no rules. When representatives met at the Freemasons' Tavern in London on December 8, 1863, they split with rugby over carrying the ball and banning hacking, which was polite Victorian slang for kicking opponents in the shins."
+        "text": "Before 1863, football meant mob games where whole villages kicked a bladder across muddy fields with almost no rules. When representatives met at the Freemasons' Tavern in London on December 8, 1863, they split with rugby over carrying the ball and banning hacking, which was polite Victorian slang for kicking opponents in the shins.",
+        "formationId": "1-1-8",
+        "arrows": [
+          {
+            "from": [
+              24,
+              34
+            ],
+            "to": [
+              46,
+              34
+            ],
+            "kind": "pass"
+          }
+        ],
+        "ball": [
+          46,
+          34
+        ]
       },
       {
         "heading": "Heads Down and Charge",
-        "text": "Early English gentlemen worshipped individual bravery. Passing felt cowardly, defending felt beneath them, and the standard shape looked like a lopsided 1-2-7 or 1-1-8 rush. Seven or eight forwards chased one dribbler while one lonely {{full-back}} stood near goal hoping the ball bounced kindly.",
-        "callout": "SCOTLAND 0 - 0 ENGLAND  |  GLASGOW 1872"
+        "text": "Early English gentlemen worshipped individual bravery. Passing felt cowardly, defending felt beneath them, and the standard shape looked like a lopsided 1-2-7 or 1-1-8 rush.",
+        "callout": "SCOTLAND 0 - 0 ENGLAND  |  GLASGOW 1872",
+        "formationId": "2-3-5",
+        "arrows": [
+          {
+            "from": [
+              46,
+              34
+            ],
+            "to": [
+              68,
+              16
+            ],
+            "kind": "pass"
+          },
+          {
+            "from": [
+              68,
+              16
+            ],
+            "to": [
+              80,
+              26
+            ],
+            "kind": "run"
+          }
+        ],
+        "ball": [
+          68,
+          16
+        ]
       },
       {
         "heading": "Scotland Starts Sharing",
-        "text": "On November 30, 1872, England met Scotland at Hamilton Crescent in Partick for the first international match. England brought heavy dribblers and a 1-2-7 pack, while Scotland fielded an all-Queen's Park team shaped roughly like a 2-2-6. The match finished 0-0, yet Scottish short passing and tidy triangles cracked English arrogance wide open."
+        "text": "On November 30, 1872, England met Scotland at Hamilton Crescent in Partick for the first international match.",
+        "formationId": "2-3-5",
+        "arrows": [
+          {
+            "from": [
+              46,
+              34
+            ],
+            "to": [
+              68,
+              52
+            ],
+            "kind": "pass"
+          },
+          {
+            "from": [
+              68,
+              52
+            ],
+            "to": [
+              82,
+              40
+            ],
+            "kind": "run"
+          }
+        ],
+        "ball": [
+          68,
+          52
+        ]
       },
       {
         "heading": "The Birth of the Pyramid",
-        "text": "Passing caught on fast, spreading first to the Royal Engineers and across Britain. Teams realized that moving the ball quicker than a defender could run beat brute force every time. By 1883, Dumbarton won the Scottish Cup with a balanced {{pyramid}}, and Preston North End later made it English football's gold standard."
+        "text": "Passing caught on fast, spreading first to the Royal Engineers and across Britain. Teams realized that moving the ball quicker than a defender could run beat brute force every time.",
+        "formationId": "2-3-5",
+        "arrows": [
+          {
+            "from": [
+              64,
+              24
+            ],
+            "to": [
+              72,
+              34
+            ],
+            "kind": "press"
+          },
+          {
+            "from": [
+              64,
+              44
+            ],
+            "to": [
+              72,
+              34
+            ],
+            "kind": "press"
+          }
+        ],
+        "ball": [
+          72,
+          34
+        ]
       },
       {
         "heading": "The First Real Playmaker",
-        "text": "Pulling one forward back into the {{half-back}} line gave the 2-3-5 its beating heart: the centre-half. He broke up rival attacks, kept his shape, and sprayed passes out to all five forwards. For forty years, almost every club on Earth copied that exact blueprint."
+        "text": "Pulling one forward back into the {{half-back}} line gave the 2-3-5 its beating heart: the centre-half. He broke up rival attacks, kept his shape, and sprayed passes out to all five forwards.",
+        "formationId": "2-3-5",
+        "arrows": [
+          {
+            "from": [
+              24,
+              34
+            ],
+            "to": [
+              46,
+              34
+            ],
+            "kind": "pass"
+          }
+        ],
+        "ball": [
+          46,
+          34
+        ]
       }
     ],
     "replay": {
@@ -315,14 +544,14 @@ window.EPISODES = (window.EPISODES || []).concat([
         "prompt": "Why did Scotland's 2-2-6 give England's dribbling pack such headaches in 1872?",
         "options": [
           {
-            "label": "The ball moves faster than a tired sprinter, and short passes pulled defenders out of position.",
-            "correct": true,
-            "feedback": "Exactly right. Teamwork beat head-down charging and forced England to rethink the game."
-          },
-          {
             "label": "Scottish referees let them use their hands inside the penalty box.",
             "correct": false,
             "feedback": "Both sides followed the same laws. Passing triangles did all the damage."
+          },
+          {
+            "label": "The ball moves faster than a tired sprinter, and short passes pulled defenders out of position.",
+            "correct": true,
+            "feedback": "Exactly right. Teamwork beat head-down charging and forced England to rethink the game."
           },
           {
             "label": "England forgot to bring a goalkeeper to Partick.",
@@ -339,7 +568,8 @@ window.EPISODES = (window.EPISODES || []).concat([
         "The Football Association started with a strict rugby-style offside rule where almost any forward pass was banned. In 1866, the law softened so an attacker only needed three opponents ahead of him.",
         "Scottish clubs adopted that rule cleanly and turned it into a gift for combination play. Once players trusted their teammates to be in the right lane, the lonely dribbler stopped being the only hero on the field."
       ]
-    }
+    },
+    "compareFormationId": "1-1-8"
   },
   {
     "id": "ch02",
@@ -355,19 +585,124 @@ window.EPISODES = (window.EPISODES || []).concat([
     "beats": [
       {
         "heading": "Football Rides the Trade Routes",
-        "text": "Wherever British banks, railways, and merchant ships landed in the late 1800s, a leather ball bounced off the gangplank. By 1890, tens of thousands of Britons lived around Buenos Aires, Montevideo, and Sao Paulo. They built factories and docks, and in their spare time they gave South America its new obsession."
+        "text": "Wherever British banks, railways, and merchant ships landed in the late 1800s, a leather ball bounced off the gangplank. By 1890, tens of thousands of Britons lived around Buenos Aires, Montevideo, and Sao Paulo.",
+        "formationId": "1-2-7",
+        "arrows": [
+          {
+            "from": [
+              24,
+              34
+            ],
+            "to": [
+              46,
+              34
+            ],
+            "kind": "pass"
+          }
+        ],
+        "ball": [
+          46,
+          34
+        ]
       },
       {
         "heading": "The Rise of La Nuestra",
-        "text": "Scottish teacher Alexander Watson Hutton helped organize Argentine football, and his old-boys team Alumni crushed early opponents with British discipline. Soon local players shaped a style of their own called la nuestra, meaning our way. Less booming kick-and-rush, more feints, close control, and silky ground passing."
+        "text": "Scottish teacher Alexander Watson Hutton helped organize Argentine football, and his old-boys team Alumni crushed early opponents with British discipline. Soon local players shaped a style of their own called la nuestra, meaning our way.",
+        "formationId": "2-2-6",
+        "arrows": [
+          {
+            "from": [
+              46,
+              34
+            ],
+            "to": [
+              68,
+              16
+            ],
+            "kind": "pass"
+          },
+          {
+            "from": [
+              68,
+              16
+            ],
+            "to": [
+              80,
+              26
+            ],
+            "kind": "run"
+          }
+        ],
+        "ball": [
+          68,
+          16
+        ]
       },
       {
         "heading": "Uruguay Shocks Paris",
-        "text": "Europe had barely heard of South American football when Uruguay sailed to the 1924 Paris Olympics. Critics expected rough, naive amateurs. Instead, Uruguay glided past every opponent with crisp movement and beat Switzerland 3-0 in the final, proving art and efficiency could share the same pitch."
+        "text": "Europe had barely heard of South American football when Uruguay sailed to the 1924 Paris Olympics. Critics expected rough, naive amateurs.",
+        "formationId": "2-2-6",
+        "arrows": [
+          {
+            "from": [
+              46,
+              34
+            ],
+            "to": [
+              68,
+              52
+            ],
+            "kind": "pass"
+          },
+          {
+            "from": [
+              68,
+              52
+            ],
+            "to": [
+              82,
+              40
+            ],
+            "kind": "run"
+          }
+        ],
+        "ball": [
+          68,
+          52
+        ]
       },
       {
         "heading": "Jimmy Hogan Brings the Gospel to Vienna",
-        "text": "Across the Atlantic in Central Europe, a Burnley-born coach named Jimmy Hogan met Austrian pioneer Hugo Meisl. Hogan preached the Scottish passing game like a missionary: keep the ball down, move for your teammate, and treat every touch with care. Together they lit the fuse for the Danubian school, where technique beat muscle."
+        "text": "Across the Atlantic in Central Europe, a Burnley-born coach named Jimmy Hogan met Austrian pioneer Hugo Meisl.",
+        "formationId": "2-2-6",
+        "arrows": [
+          {
+            "from": [
+              64,
+              24
+            ],
+            "to": [
+              72,
+              34
+            ],
+            "kind": "press"
+          },
+          {
+            "from": [
+              64,
+              44
+            ],
+            "to": [
+              72,
+              34
+            ],
+            "kind": "press"
+          }
+        ],
+        "ball": [
+          72,
+          34
+        ]
       }
     ],
     "puzzles": [
@@ -375,9 +710,9 @@ window.EPISODES = (window.EPISODES || []).concat([
         "prompt": "What made Uruguay's 1924 Olympic winners so startling to European writers?",
         "options": [
           {
-            "label": "They played fast, inventive short-passing football instead of predictable long-ball charges.",
-            "correct": true,
-            "feedback": "Correct. Writers who expected clumsy outsiders suddenly watched a masterclass in rhythm and space."
+            "label": "They used a back four and high pressing sixty years ahead of schedule.",
+            "correct": false,
+            "feedback": "They still used a variation of the classic {{pyramid}}, only far more fluid and skilful."
           },
           {
             "label": "They parked nine defenders inside the penalty box for ninety minutes.",
@@ -385,9 +720,9 @@ window.EPISODES = (window.EPISODES || []).concat([
             "feedback": "Quite the opposite. Uruguay attacked with joyful confidence and outscored opponents cleanly."
           },
           {
-            "label": "They used a back four and high pressing sixty years ahead of schedule.",
-            "correct": false,
-            "feedback": "They still used a variation of the classic {{pyramid}}, only far more fluid and skilful."
+            "label": "They played fast, inventive short-passing football instead of predictable long-ball charges.",
+            "correct": true,
+            "feedback": "Correct. Writers who expected clumsy outsiders suddenly watched a masterclass in rhythm and space."
           }
         ],
         "id": "ch02-p1"
@@ -399,7 +734,8 @@ window.EPISODES = (window.EPISODES || []).concat([
         "England never really appreciated Jimmy Hogan, yet Austria, Hungary, and Switzerland practically worshipped him. When he arrived in Vienna, he turned simple passing drills into a language players could improvise.",
         "Years later, Hungarian coach Gusztav Sebes credited Hogan with teaching his country everything it knew about football. Sometimes the teacher leaves home just to watch his students shock the world."
       ]
-    }
+    },
+    "compareFormationId": "1-2-7"
   },
   {
     "id": "ch03",
@@ -420,23 +756,146 @@ window.EPISODES = (window.EPISODES || []).concat([
     "beats": [
       {
         "heading": "Bill McCracken Breaks the Game",
-        "text": "Before 1925, an attacker needed three defenders between himself and the goal line to stay onside. Newcastle United full-backs Bill McCracken and Frank Hudspeth weaponized that {{offside}} rule with a ruthless trap, squeezing matches into a tiny strip around halfway. When Newcastle drew 0-0 at Bury in February 1925, fans had finally seen enough boredom."
+        "text": "Before 1925, an attacker needed three defenders between himself and the goal line to stay onside.",
+        "formationId": "2-3-5",
+        "arrows": [
+          {
+            "from": [
+              24,
+              34
+            ],
+            "to": [
+              46,
+              34
+            ],
+            "kind": "pass"
+          }
+        ],
+        "ball": [
+          46,
+          34
+        ]
       },
       {
         "heading": "Goals Flood the Scoreboard",
-        "text": "Lawmakers slashed the requirement from three defenders down to two. Overnight, strikers had acres of open grass behind the old two-back line, and goals shot through the roof. Defences that had worked since Queen Victoria's era suddenly leaked like paper umbrellas."
+        "text": "Lawmakers slashed the requirement from three defenders down to two. Overnight, strikers had acres of open grass behind the old two-back line, and goals shot through the roof.",
+        "formationId": "wm",
+        "arrows": [
+          {
+            "from": [
+              46,
+              34
+            ],
+            "to": [
+              68,
+              16
+            ],
+            "kind": "pass"
+          },
+          {
+            "from": [
+              68,
+              16
+            ],
+            "to": [
+              80,
+              26
+            ],
+            "kind": "run"
+          }
+        ],
+        "ball": [
+          68,
+          16
+        ]
       },
       {
         "heading": "A Crisis in the Dressing Room",
-        "text": "Arsenal lost 7-0 to Newcastle in October 1925, and star inside-right Charlie Buchan threatened to retire on the spot. Instead, he sat down with manager Herbert Chapman and proposed a radical patch: stop trying to trap strikers high up the pitch and drop the centre-half permanently into defence."
+        "text": "Arsenal lost 7-0 to Newcastle in October 1925, and star inside-right Charlie Buchan threatened to retire on the spot. Instead, he sat down with manager Herbert Chapman and proposed a radical patch: stop trying to trap strikers high up the pitch and drop the centre-half permanently into defence.",
+        "formationId": "wm",
+        "arrows": [
+          {
+            "from": [
+              46,
+              34
+            ],
+            "to": [
+              68,
+              52
+            ],
+            "kind": "pass"
+          },
+          {
+            "from": [
+              68,
+              52
+            ],
+            "to": [
+              82,
+              40
+            ],
+            "kind": "run"
+          }
+        ],
+        "ball": [
+          68,
+          52
+        ]
       },
       {
         "heading": "Enter the W-M",
-        "text": "Pulling that middle {{half-back}} backward created a tight three-man back line with a dedicated stopper shadowing the enemy number nine. Ahead of them, two inside forwards dropped deeper to connect play, forming the famous {{wm}} shape. Chapman added sharp counterattacking pace, strict {{man-marking}} assignments, and Arsenal owned the 1930s."
+        "text": "Pulling that middle {{half-back}} backward created a tight three-man back line with a dedicated stopper shadowing the enemy number nine. Ahead of them, two inside forwards dropped deeper to connect play, forming the famous {{wm}} shape.",
+        "formationId": "wm",
+        "arrows": [
+          {
+            "from": [
+              64,
+              24
+            ],
+            "to": [
+              72,
+              34
+            ],
+            "kind": "press"
+          },
+          {
+            "from": [
+              64,
+              44
+            ],
+            "to": [
+              72,
+              34
+            ],
+            "kind": "press"
+          }
+        ],
+        "ball": [
+          72,
+          34
+        ]
       },
       {
         "heading": "The Accidental Wall",
-        "text": "Chapman never wanted football to turn cautious. He invented the W-M to stop bleeding goals while unleashing quick breaks down the wings. Yet most copycats only stole the rigid defensive part, leaving English football locked inside a plaster cast for twenty years."
+        "text": "Chapman never wanted football to turn cautious. He invented the W-M to stop bleeding goals while unleashing quick breaks down the wings.",
+        "formationId": "wm",
+        "arrows": [
+          {
+            "from": [
+              24,
+              34
+            ],
+            "to": [
+              46,
+              34
+            ],
+            "kind": "pass"
+          }
+        ],
+        "ball": [
+          46,
+          34
+        ]
       }
     ],
     "replay": {
@@ -670,6 +1129,7 @@ window.EPISODES = (window.EPISODES || []).concat([
         "Herbert Chapman had a restless tactical brain. He understood that defending deep only worked if you had fast, clever players ready to spring forward the second possession flipped.",
         "When less imaginative English clubs imitated Arsenal, they copied the cautious box of five defenders without copying the speed and brains ahead of it. Games slowed down, and coaches forgot that systems exist to win matches, not to babysit shirt numbers."
       ]
-    }
+    },
+    "compareFormationId": "2-3-5"
   }
 ]);

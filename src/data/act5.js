@@ -34,7 +34,36 @@ window.EPISODES = (window.EPISODES || []).concat([
       },
       {
         "heading": "The Modern Blueprint",
-        "text": "In April 1989 Milan humiliated Real Madrid 5-0 at San Siro and repeated the feat against Steaua Bucharest 4-0 in the final. Sacchi's blend of {{zonal-marking}} and collective {{pressing}} reshaped coaching across the entire world."
+        "text": "In April 1989 Milan humiliated Real Madrid 5-0 at San Siro and repeated the feat against Steaua Bucharest 4-0 in the final. Sacchi's blend of {{zonal-marking}} and collective {{pressing}} reshaped coaching across the entire world.",
+        "formationId": "4-4-2-press",
+        "arrows": [
+          {
+            "from": [
+              64,
+              24
+            ],
+            "to": [
+              72,
+              34
+            ],
+            "kind": "press"
+          },
+          {
+            "from": [
+              64,
+              44
+            ],
+            "to": [
+              72,
+              34
+            ],
+            "kind": "press"
+          }
+        ],
+        "ball": [
+          72,
+          34
+        ]
       }
     ],
     "replay": {
@@ -274,9 +303,9 @@ window.EPISODES = (window.EPISODES || []).concat([
         "prompt": "How did Sacchi prove to superstar players that collective shape beats pure individual talent?",
         "options": [
           {
-            "label": "He ran a 5-versus-10 drill where five disciplined defenders consistently stopped ten attackers",
-            "correct": true,
-            "feedback": "Spot on. That single training session ended every argument in the Milan dressing room."
+            "label": "He told Baresi to chase the opponent striker all over the pitch",
+            "correct": false,
+            "feedback": "Sacchi hated man-marking because it tore the compact block apart."
           },
           {
             "label": "He banned every player from crossing the halfway line for a month",
@@ -284,9 +313,9 @@ window.EPISODES = (window.EPISODES || []).concat([
             "feedback": "Sacchi wanted aggressive high pressing, never passive parking."
           },
           {
-            "label": "He told Baresi to chase the opponent striker all over the pitch",
-            "correct": false,
-            "feedback": "Sacchi hated man-marking because it tore the compact block apart."
+            "label": "He ran a 5-versus-10 drill where five disciplined defenders consistently stopped ten attackers",
+            "correct": true,
+            "feedback": "Spot on. That single training session ended every argument in the Milan dressing room."
           }
         ]
       }
@@ -297,7 +326,8 @@ window.EPISODES = (window.EPISODES || []).concat([
         "Sacchi's pressing demanded astonishing mental concentration every single second. Even in training he moved players around with zero ball on the pitch so spacing became automatic.",
         "By 1991 fatigue caught up with Milan, yet the blueprint lived on through Fabio Capello, Carlo Ancelotti, and every modern pressing coach."
       ]
-    }
+    },
+    "compareFormationId": "catenaccio"
   },
   {
     "id": "ch18",
@@ -312,19 +342,124 @@ window.EPISODES = (window.EPISODES || []).concat([
     "beats": [
       {
         "heading": "Van Gaal's Disciplined Ajax",
-        "text": "Back in Amsterdam, Louis van Gaal inherited a club nostalgic for the dreamy chaos of the 1970s and turned it into a strict machine. His 1990s Ajax kept the ball through drilled passing rectangles and turned a centre-back into a deep playmaker. Jari Litmanen, his {{number-ten}}, had to sprint back and harass opponents the second possession slipped away."
+        "text": "Back in Amsterdam, Louis van Gaal inherited a club nostalgic for the dreamy chaos of the 1970s and turned it into a strict machine.",
+        "formationId": "4-4-2-press",
+        "arrows": [
+          {
+            "from": [
+              24,
+              34
+            ],
+            "to": [
+              46,
+              34
+            ],
+            "kind": "pass"
+          }
+        ],
+        "ball": [
+          46,
+          34
+        ]
       },
       {
         "heading": "No Free Rides for Artists",
-        "text": "That shift spelled trouble for the slow, luxury playmaker who stood with hands on hips waiting for teammates to win the ball. Pressing systems crushed anyone who refused to track back or defend space. Coaches began preferring runners who could press like midfielders and cut inside like {{inverted-winger}} threats, leaving the touchline open for an {{overlap}}."
+        "text": "That shift spelled trouble for the slow, luxury playmaker who stood with hands on hips waiting for teammates to win the ball. Pressing systems crushed anyone who refused to track back or defend space.",
+        "formationId": "4-2-3-1",
+        "arrows": [
+          {
+            "from": [
+              46,
+              34
+            ],
+            "to": [
+              68,
+              16
+            ],
+            "kind": "pass"
+          },
+          {
+            "from": [
+              68,
+              16
+            ],
+            "to": [
+              80,
+              26
+            ],
+            "kind": "run"
+          }
+        ],
+        "ball": [
+          68,
+          16
+        ]
       },
       {
         "heading": "Mourinho's Steel and Speed",
-        "text": "José Mourinho took modern pragmatism to the bank with Porto and Chelsea in the mid-2000s. His sides stayed compact, choked central lanes with fierce discipline, and struck like coiled springs the moment a pass went astray. Rather than hoarding the ball for show, Mourinho cared about controlling dangerous space and punishing tiny mistakes."
+        "text": "José Mourinho took modern pragmatism to the bank with Porto and Chelsea in the mid-2000s. His sides stayed compact, choked central lanes with fierce discipline, and struck like coiled springs the moment a pass went astray.",
+        "formationId": "4-2-3-1",
+        "arrows": [
+          {
+            "from": [
+              46,
+              34
+            ],
+            "to": [
+              68,
+              52
+            ],
+            "kind": "pass"
+          },
+          {
+            "from": [
+              68,
+              52
+            ],
+            "to": [
+              82,
+              40
+            ],
+            "kind": "run"
+          }
+        ],
+        "ball": [
+          68,
+          52
+        ]
       },
       {
         "heading": "The Old Lock Works One More Time",
-        "text": "At Euro 2004, Otto Rehhagel reminded Europe that forgotten ideas still bite when nobody prepares for them. His Greece side shocked France 1-0 in the quarterfinal and lifted the trophy using a classic {{libero}}, three tight markers, and ruthless set pieces. Opponents built to crack modern zones simply ran out of patience against a wall from 1974."
+        "text": "At Euro 2004, Otto Rehhagel reminded Europe that forgotten ideas still bite when nobody prepares for them.",
+        "formationId": "4-2-3-1",
+        "arrows": [
+          {
+            "from": [
+              64,
+              24
+            ],
+            "to": [
+              72,
+              34
+            ],
+            "kind": "press"
+          },
+          {
+            "from": [
+              64,
+              44
+            ],
+            "to": [
+              72,
+              34
+            ],
+            "kind": "press"
+          }
+        ],
+        "ball": [
+          72,
+          34
+        ]
       }
     ],
     "puzzles": [
@@ -354,14 +489,14 @@ window.EPISODES = (window.EPISODES || []).concat([
         "id": "ch18-p2",
         "options": [
           {
-            "label": "Tighter midfields squeezed their pocket, and teams could no longer afford a passenger without the ball",
-            "correct": true,
-            "feedback": "Bingo. Double pivots crowded the space behind strikers while pressing systems punished any player who skipped defensive duties."
-          },
-          {
             "label": "Referees banned players from wearing the number 10 shirt in European competitions",
             "correct": false,
             "feedback": "Shirt numbers were never banned. It was the space around the role that vanished."
+          },
+          {
+            "label": "Tighter midfields squeezed their pocket, and teams could no longer afford a passenger without the ball",
+            "correct": true,
+            "feedback": "Bingo. Double pivots crowded the space behind strikers while pressing systems punished any player who skipped defensive duties."
           },
           {
             "label": "Goalkeepers grew too tall for through-balls to work anymore",
@@ -377,7 +512,8 @@ window.EPISODES = (window.EPISODES || []).concat([
         "Every other finalist in Portugal used a zonal back four. Otto Rehhagel looked at his modest squad and refused to serve up a watered-down copy of France or the Netherlands. Instead, he dusted off strict {{man-marking}} behind a spare sweeper and packed midfield with tireless runners.",
         "Because young stars like Thierry Henry had spent years learning to drift past passive zones, getting shadowed tightly all night felt deeply annoying. Greece controlled the scoreboard without controlling the ball, proving tactics never move in one neat straight line."
       ]
-    }
+    },
+    "compareFormationId": "4-4-2-press"
   },
   {
     "id": "ch19",
@@ -393,19 +529,124 @@ window.EPISODES = (window.EPISODES || []).concat([
     "beats": [
       {
         "heading": "Bielsa's Man-Oriented Storm",
-        "text": "Marcelo Bielsa insisted football needed both structure and madness. Totally mechanized teams froze when the script broke, he warned, while teams built only on soloists collapsed on quiet nights. His sides chased opponents like hornets across the whole pitch, blending relentless {{pressing}} with blistering vertical attacks. In Spain, Juanma Lillo first championed the {{double-pivot}} 4-2-3-1 at Salamanca, arguing teams should press in order to play."
+        "text": "Marcelo Bielsa insisted football needed both structure and madness. Totally mechanized teams froze when the script broke, he warned, while teams built only on soloists collapsed on quiet nights.",
+        "formationId": "4-2-3-1",
+        "arrows": [
+          {
+            "from": [
+              24,
+              34
+            ],
+            "to": [
+              46,
+              34
+            ],
+            "kind": "pass"
+          }
+        ],
+        "ball": [
+          46,
+          34
+        ]
       },
       {
         "heading": "Position Over Chaos",
-        "text": "Louis van Gaal answered the same question with colder geometry. At Ajax, Barcelona, and later Bayern Munich, his positional play told every player which slice of grass to occupy so passing lanes always stayed open. Move too early and you kill your teammate's space, so patience and discipline ruled everything."
+        "text": "Louis van Gaal answered the same question with colder geometry. At Ajax, Barcelona, and later Bayern Munich, his positional play told every player which slice of grass to occupy so passing lanes always stayed open.",
+        "formationId": "4-2-3-1-press",
+        "arrows": [
+          {
+            "from": [
+              46,
+              34
+            ],
+            "to": [
+              68,
+              16
+            ],
+            "kind": "pass"
+          },
+          {
+            "from": [
+              68,
+              16
+            ],
+            "to": [
+              80,
+              26
+            ],
+            "kind": "run"
+          }
+        ],
+        "ball": [
+          68,
+          16
+        ]
       },
       {
         "heading": "Spalletti's Vanishing Striker",
-        "text": "In 2006-07, Roma coach Luciano Spalletti ran out of fit centre-forwards and accidentally revived an old ghost. He put Francesco Totti up front as a {{false-nine}}, letting the Italian icon drop deep while wingers sliced through the empty middle. With no fixed striker to kick, defenders stared at each other in confusion. Back in 1994, Brazil coach Carlos Alberto Parreira had predicted football might eventually reach a strikerless 4-6-0."
+        "text": "In 2006-07, Roma coach Luciano Spalletti ran out of fit centre-forwards and accidentally revived an old ghost.",
+        "formationId": "4-2-3-1-press",
+        "arrows": [
+          {
+            "from": [
+              46,
+              34
+            ],
+            "to": [
+              68,
+              52
+            ],
+            "kind": "pass"
+          },
+          {
+            "from": [
+              68,
+              52
+            ],
+            "to": [
+              82,
+              40
+            ],
+            "kind": "run"
+          }
+        ],
+        "ball": [
+          68,
+          52
+        ]
       },
       {
         "heading": "Klopp's Heavy-Metal Trap",
-        "text": "Jürgen Klopp took {{counter-pressing}} to a thrilling extreme at Borussia Dortmund. Rather than admiring long spells of sideways passing, Klopp argued that winning the ball back high up the pitch creates better chances than any playmaker could dream up. Lose it, swarm it within five seconds, then race straight for goal before the opponent blinks."
+        "text": "Jürgen Klopp took {{counter-pressing}} to a thrilling extreme at Borussia Dortmund.",
+        "formationId": "4-2-3-1-press",
+        "arrows": [
+          {
+            "from": [
+              64,
+              24
+            ],
+            "to": [
+              72,
+              34
+            ],
+            "kind": "press"
+          },
+          {
+            "from": [
+              64,
+              44
+            ],
+            "to": [
+              72,
+              34
+            ],
+            "kind": "press"
+          }
+        ],
+        "ball": [
+          72,
+          34
+        ]
       }
     ],
     "replay": {
@@ -821,9 +1062,9 @@ window.EPISODES = (window.EPISODES || []).concat([
         "id": "ch19-p1",
         "options": [
           {
-            "label": "Three nearest teammates immediately jump the ball and block the short exit passes",
-            "correct": true,
-            "feedback": "Correct. The moment an opponent wins possession, their eyes are down and their shape is messy. Swarm fast before they lift their head."
+            "label": "Only the striker chases while the midfielders catch their breath",
+            "correct": false,
+            "feedback": "A lone presser just gets passed around in triangles and burns out for nothing."
           },
           {
             "label": "Everyone sprints straight back into your own penalty box",
@@ -831,9 +1072,9 @@ window.EPISODES = (window.EPISODES || []).concat([
             "feedback": "That is a low block, useful when protecting a late lead, but it wastes the chance to steal the ball in the danger zone."
           },
           {
-            "label": "Only the striker chases while the midfielders catch their breath",
-            "correct": false,
-            "feedback": "A lone presser just gets passed around in triangles and burns out for nothing."
+            "label": "Three nearest teammates immediately jump the ball and block the short exit passes",
+            "correct": true,
+            "feedback": "Correct. The moment an opponent wins possession, their eyes are down and their shape is messy. Swarm fast before they lift their head."
           }
         ]
       }
@@ -844,7 +1085,8 @@ window.EPISODES = (window.EPISODES || []).concat([
         "Most fans think winning matches is all about threading impossible passes through a packed wall. Klopp looked at the problem backwards: when is a defence ever most disorganized? Exactly one second after it wins the ball and starts stepping forward.",
         "If your forwards attack the {{half-space}} lanes the moment possession flips, you do not have to break down ten defenders. You catch five of them facing the wrong way."
       ]
-    }
+    },
+    "compareFormationId": "4-2-3-1"
   },
   {
     "id": "ch20",
@@ -865,21 +1107,126 @@ window.EPISODES = (window.EPISODES || []).concat([
     "beats": [
       {
         "heading": "Forty Years in the Oven",
-        "text": "Barcelona's golden era did not fall out of the sky. Vic Buckingham, Rinus Michels, and Johan Cruyff planted passing discipline and positional freedom at the club decades earlier. When Pep Guardiola took charge in 2008, he had Sergio Busquets anchoring midfield, Xavi setting every beat, and Andrés Iniesta gliding through tiny pockets."
+        "text": "Barcelona's golden era did not fall out of the sky. Vic Buckingham, Rinus Michels, and Johan Cruyff planted passing discipline and positional freedom at the club decades earlier.",
+        "formationId": "4-3-3",
+        "arrows": [
+          {
+            "from": [
+              24,
+              34
+            ],
+            "to": [
+              46,
+              34
+            ],
+            "kind": "pass"
+          }
+        ],
+        "ball": [
+          46,
+          34
+        ]
       },
       {
         "heading": "The Phone Call That Flipped Real Madrid",
-        "text": "In May 2009, right before visiting Real Madrid, Guardiola called Lionel Messi into his office and moved him off the right wing. Playing as a {{false-nine}}, Messi dropped into midfield to make it four against three while Madrid's centre-backs stared at an empty patch of grass. Barcelona ran riot and won 6-2 at the Bernabéu.",
-        "callout": "REAL MADRID 2 - 6 BARCELONA  |  MADRID 2009"
+        "text": "In May 2009, right before visiting Real Madrid, Guardiola called Lionel Messi into his office and moved him off the right wing.",
+        "callout": "REAL MADRID 2 - 6 BARCELONA  |  MADRID 2009",
+        "formationId": "4-3-3-false9",
+        "arrows": [
+          {
+            "from": [
+              46,
+              34
+            ],
+            "to": [
+              68,
+              16
+            ],
+            "kind": "pass"
+          },
+          {
+            "from": [
+              68,
+              16
+            ],
+            "to": [
+              80,
+              26
+            ],
+            "kind": "run"
+          }
+        ],
+        "ball": [
+          68,
+          16
+        ]
       },
       {
         "heading": "Wembley Exhibition",
-        "text": "Two years later, in the 2011 Champions League final at Wembley, Manchester United got trapped in the spinning carousel. Barça's {{tiki-taka}} pinned United back while Messi drifted between lines, finishing a ruthless 3-1 win that left Sir Alex Ferguson calling them the best side he had ever faced. Losing the ball simply triggered instant {{counter-pressing}} until it came right back.",
-        "callout": "BARCELONA 3 - 1 MAN UNITED  |  WEMBLEY 2011"
+        "text": "Two years later, in the 2011 Champions League final at Wembley, Manchester United got trapped in the spinning carousel.",
+        "callout": "BARCELONA 3 - 1 MAN UNITED  |  WEMBLEY 2011",
+        "formationId": "4-3-3-false9",
+        "arrows": [
+          {
+            "from": [
+              46,
+              34
+            ],
+            "to": [
+              68,
+              52
+            ],
+            "kind": "pass"
+          },
+          {
+            "from": [
+              68,
+              52
+            ],
+            "to": [
+              82,
+              40
+            ],
+            "kind": "run"
+          }
+        ],
+        "ball": [
+          68,
+          52
+        ]
       },
       {
         "heading": "Spain's 4-6-0 Crown",
-        "text": "Spain carried the same blueprint onto the international stage, sweeping Euro 2008, the 2010 World Cup, and Euro 2012. In 2012 Vicente del Bosque pushed the idea to its limit by starting Cesc Fàbregas as a roving striker in a 4-6-0. When Italy dared to press high in the final, Spain carved them open 4-0."
+        "text": "Spain carried the same blueprint onto the international stage, sweeping Euro 2008, the 2010 World Cup, and Euro 2012.",
+        "formationId": "4-3-3-false9",
+        "arrows": [
+          {
+            "from": [
+              64,
+              24
+            ],
+            "to": [
+              72,
+              34
+            ],
+            "kind": "press"
+          },
+          {
+            "from": [
+              64,
+              44
+            ],
+            "to": [
+              72,
+              34
+            ],
+            "kind": "press"
+          }
+        ],
+        "ball": [
+          72,
+          34
+        ]
       }
     ],
     "replay": {
@@ -1338,7 +1685,8 @@ window.EPISODES = (window.EPISODES || []).concat([
         "Match clips always zoomed in on Messi's dribbles, Xavi's pirouettes, and Iniesta's velvet touch. Yet Guardiola's system ran smoothly because Sergio Busquets rarely took more than two touches before steering play into the cleanest lane.",
         "When Barcelona attacked, Busquets slipped calmly between the centre-backs so full-backs could fly up the flanks like extra wingers. Keeping the ball was never just pretty art. It was a shield that denied opponents oxygen."
       ]
-    }
+    },
+    "compareFormationId": "4-3-3"
   },
   {
     "id": "epilogue",
@@ -1358,19 +1706,124 @@ window.EPISODES = (window.EPISODES || []).concat([
     "beats": [
       {
         "heading": "From 1-1-8 to 4-6-0",
-        "text": "Back in 1863, teams lined up like drunk mobs charging straight at goal with one lonely defender begging for mercy. A century and a half later, champions lifted trophies with six midfielders and no traditional striker at all. The classic {{pyramid}} had literally turned upside down."
+        "text": "Back in 1863, teams lined up like drunk mobs charging straight at goal with one lonely defender begging for mercy.",
+        "formationId": "1-1-8",
+        "arrows": [
+          {
+            "from": [
+              24,
+              34
+            ],
+            "to": [
+              46,
+              34
+            ],
+            "kind": "pass"
+          }
+        ],
+        "ball": [
+          46,
+          34
+        ]
       },
       {
         "heading": "Space Creators Versus Space Killers",
-        "text": "Every single twist in this story grew out of the same tug-of-war. One clever coach discovers a new pocket of grass, whether through the {{offside}} law, a withdrawn centre-forward, or {{total-football}}. A rival soon figures out how to slam that door shut with a deeper line, a tighter mark, or fiercer pressing."
+        "text": "Every single twist in this story grew out of the same tug-of-war. One clever coach discovers a new pocket of grass, whether through the {{offside}} law, a withdrawn centre-forward, or {{total-football}}.",
+        "formationId": "4-3-3-false9",
+        "arrows": [
+          {
+            "from": [
+              46,
+              34
+            ],
+            "to": [
+              68,
+              16
+            ],
+            "kind": "pass"
+          },
+          {
+            "from": [
+              68,
+              16
+            ],
+            "to": [
+              80,
+              26
+            ],
+            "kind": "run"
+          }
+        ],
+        "ball": [
+          68,
+          16
+        ]
       },
       {
         "heading": "What Came Next in Munich",
-        "text": "Even Barcelona's peak did not stay frozen forever. In the 2012-13 Champions League semifinal, Jupp Heynckes's Bayern Munich hammered Barça 7-0 over two legs. Bayern did not kill {{tiki-taka}} with bunker defence. They absorbed its possession habits, added bigger athletes, pressed like wolves, and sprinted vertically the moment they stole the ball."
+        "text": "Even Barcelona's peak did not stay frozen forever. In the 2012-13 Champions League semifinal, Jupp Heynckes's Bayern Munich hammered Barça 7-0 over two legs.",
+        "formationId": "4-3-3-false9",
+        "arrows": [
+          {
+            "from": [
+              46,
+              34
+            ],
+            "to": [
+              68,
+              52
+            ],
+            "kind": "pass"
+          },
+          {
+            "from": [
+              68,
+              52
+            ],
+            "to": [
+              82,
+              40
+            ],
+            "kind": "run"
+          }
+        ],
+        "ball": [
+          68,
+          52
+        ]
       },
       {
         "heading": "No Final Whistle for Ideas",
-        "text": "Today, scouts track every sprint on laptops, video clips cross oceans in seconds, and no team arrives at Wembley as a total mystery like Hungary did in 1953. Yet football still keeps recycling old tricks in shinier boots. Tomorrow's revolution is probably just yesterday's ghost wearing fresh GPS hardware and a roving sweeper-keeper at the back."
+        "text": "Today, scouts track every sprint on laptops, video clips cross oceans in seconds, and no team arrives at Wembley as a total mystery like Hungary did in 1953.",
+        "formationId": "4-3-3-false9",
+        "arrows": [
+          {
+            "from": [
+              64,
+              24
+            ],
+            "to": [
+              72,
+              34
+            ],
+            "kind": "press"
+          },
+          {
+            "from": [
+              64,
+              44
+            ],
+            "to": [
+              72,
+              34
+            ],
+            "kind": "press"
+          }
+        ],
+        "ball": [
+          72,
+          34
+        ]
       }
     ],
     "puzzles": [
@@ -1379,14 +1832,14 @@ window.EPISODES = (window.EPISODES || []).concat([
         "id": "epilogue-p1",
         "options": [
           {
-            "label": "A faster, more vertical pressing evolution that keeps the ball smartly and punishes tired legs",
-            "correct": true,
-            "feedback": "Exactly. Heynckes's Bayern beat Barcelona by evolving the style with greater physical power and sharper vertical breaks."
-          },
-          {
             "label": "Going back to 1-1-8 with eight dribblers and hoping for the best",
             "correct": false,
             "feedback": "Fun to picture, disastrous against modern passing triangles."
+          },
+          {
+            "label": "A faster, more vertical pressing evolution that keeps the ball smartly and punishes tired legs",
+            "correct": true,
+            "feedback": "Exactly. Heynckes's Bayern beat Barcelona by evolving the style with greater physical power and sharper vertical breaks."
           },
           {
             "label": "Banning passes shorter than twenty metres",
@@ -1402,6 +1855,7 @@ window.EPISODES = (window.EPISODES || []).concat([
         "In 2007, Roberto Mancini joked that nothing tactically new was left in football, only better fitness. Six years later, teams were winning Europe without a classic number 9 and pressing in coordinated waves from the opening kick.",
         "As long as eleven humans chase one ball across a giant patch of grass, space will stay scarce and imaginations will keep finding cracks. Every time somebody announces football is solved, a coach somewhere is already sharpening the next surprise."
       ]
-    }
+    },
+    "compareFormationId": "1-1-8"
   }
 ]);

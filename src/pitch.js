@@ -189,12 +189,21 @@
 
       var actions = document.createElement("div");
       actions.className = "pb-toolbar-actions";
+      var self = this;
+      this.resetShapeBtn = document.createElement("button");
+      this.resetShapeBtn.type = "button";
+      this.resetShapeBtn.className = "pb-toggle-btn pb-reset-btn view-hidden";
+      this.resetShapeBtn.textContent = "Reset shape";
+      this.resetShapeBtn.addEventListener("click", function () {
+        self.resetCustomPositions();
+      });
+      actions.appendChild(this.resetShapeBtn);
+
       this.labelBtn = document.createElement("button");
       this.labelBtn.type = "button";
       this.labelBtn.className = "pb-toggle-btn";
       this.labelBtn.setAttribute("aria-pressed", String(this.showLabels));
       this.labelBtn.textContent = this.showLabels ? "Labels: On" : "Labels: Off";
-      var self = this;
       this.labelBtn.addEventListener("click", function () {
         self.setShowLabels(!self.showLabels);
         if (self.onToggleLabels) self.onToggleLabels(self.showLabels);
@@ -234,7 +243,7 @@
     for (var i = 0; i < 11; i++) {
       var g = el("g", { class: "pb-token pb-home", tabindex: this.interactive ? "0" : "-1", role: this.interactive ? "button" : "presentation", "aria-pressed": "false" }, this.homeLayer);
       if (this.interactive) {
-        el("circle", { cx: 0, cy: 0, r: 6.5, fill: "transparent", class: "pb-hit" }, g);
+        el("circle", { cx: 0, cy: 0, r: 4.2, fill: "transparent", class: "pb-hit" }, g);
       }
       el("circle", { cx: 0, cy: 0, r: 3.3, class: "pb-ring" }, g);
       el("circle", { cx: 0, cy: 0, r: 2.55, class: "pb-disc" }, g);
@@ -243,21 +252,77 @@
       g.style.transform = "translate(50px, 34px)";
       g.style.opacity = "0";
 
-      (function (slotIndex) {
+      (function (slotIndex, node) {
         if (!self.interactive) return;
         var select = function () {
-          var pid = g.getAttribute("data-pid");
+          var pid = node.getAttribute("data-pid");
           if (!pid) return;
           self.selectPlayer(self.selectedPlayerId === pid ? null : pid);
         };
-        g.addEventListener("click", select);
-        g.addEventListener("keydown", function (e) {
+
+        var dragging = false;
+        var moved = false;
+        var startClientX = 0;
+        var startClientY = 0;
+        var pointerId = null;
+
+        node.addEventListener("pointerdown", function (e) {
+          if (e.button !== 0 && e.pointerType === "mouse") return;
+          var pid = node.getAttribute("data-pid");
+          if (!pid) return;
+          dragging = true;
+          moved = false;
+          pointerId = e.pointerId;
+          startClientX = e.clientX;
+          startClientY = e.clientY;
+          try { node.setPointerCapture(pointerId); } catch (err) {}
+        });
+
+        node.addEventListener("pointermove", function (e) {
+          if (!dragging || e.pointerId !== pointerId) return;
+          var dist = Math.hypot(e.clientX - startClientX, e.clientY - startClientY);
+          if (!moved && dist < 5) return;
+          moved = true;
+          var pt = self._clientToPitch(e.clientX, e.clientY);
+          if (!pt) return;
+          var slot = self.homePool[slotIndex];
+          slot.x = pt.x;
+          slot.y = pt.y;
+          node.classList.add("pb-dragging");
+          self._setNodePos(node, pt.x, pt.y, true);
+          if (self.currentPlayers) {
+            var p = self.currentPlayers.find(function (item) { return item.id === slot.pid; });
+            if (p) { p.x = pt.x; p.y = pt.y; }
+          }
+          self.hasCustomMove = true;
+          if (self.resetShapeBtn) self.resetShapeBtn.classList.remove("view-hidden");
+        });
+
+        var endDrag = function (e) {
+          if (!dragging) return;
+          dragging = false;
+          node.classList.remove("pb-dragging");
+          if (pointerId !== null) {
+            try { node.releasePointerCapture(pointerId); } catch (err) {}
+            pointerId = null;
+          }
+          if (!moved) {
+            select();
+          } else {
+            var pid = node.getAttribute("data-pid");
+            if (pid) self.selectPlayer(pid);
+          }
+        };
+
+        node.addEventListener("pointerup", endDrag);
+        node.addEventListener("pointercancel", endDrag);
+        node.addEventListener("keydown", function (e) {
           if (e.key === "Enter" || e.key === " ") {
             e.preventDefault();
             select();
           }
         });
-      })(i);
+      })(i, g);
 
       this.homePool.push({ g: g, roleText: roleText, nameText: nameText, pid: null, data: null });
     }
@@ -343,11 +408,32 @@
     return result;
   };
 
+  PitchBoard.prototype._clientToPitch = function (clientX, clientY) {
+    var rect = this.svg.getBoundingClientRect();
+    if (!rect.width || !rect.height) return null;
+    var x = ((clientX - rect.left) / rect.width) * 106 - 3;
+    var y = ((clientY - rect.top) / rect.height) * 74 - 3;
+    return {
+      x: Math.max(3, Math.min(97, Number(x.toFixed(1)))),
+      y: Math.max(3, Math.min(65, Number(y.toFixed(1))))
+    };
+  };
+
+  PitchBoard.prototype.resetCustomPositions = function () {
+    if (!this.currentFormation) return;
+    this.hasCustomMove = false;
+    if (this.resetShapeBtn) this.resetShapeBtn.classList.add("view-hidden");
+    this.setFormation(this.currentFormation.id, this.lastOpts || {});
+  };
+
   PitchBoard.prototype.setFormation = function (formationId, opts) {
     opts = opts || {};
     var f = window.FORMATIONS && window.FORMATIONS[formationId];
     if (!f) return;
 
+    this.lastOpts = opts;
+    this.hasCustomMove = false;
+    if (this.resetShapeBtn) this.resetShapeBtn.classList.add("view-hidden");
     this.currentFormation = f;
     if (this.codeEl) this.codeEl.textContent = f.code;
     if (this.nameEl) this.nameEl.textContent = f.name;
@@ -531,7 +617,7 @@
     }
     if (this.currentFormation) {
       this.captionEl.textContent = this.interactive
-        ? this.currentFormation.summary + " Tap any player marker to inspect their role."
+        ? this.currentFormation.summary + " Tap any player for role, or drag players to test shapes."
         : this.currentFormation.summary;
     }
   };

@@ -13,23 +13,146 @@ window.EPISODES = (window.EPISODES || []).concat([
     "beats": [
       {
         "heading": "Football With a Pastry Fork",
-        "text": "While England rigidly clung to the {{wm}}, Vienna's coffeehouses buzzed with tactical debates about passing, angles, and space. Hugo Meisl built Austria's Wunderteam around technique and short combinations inspired by Jimmy Hogan. They treated football like music, preferring clever harmony over blunt physical force."
+        "text": "While England rigidly clung to the {{wm}}, Vienna's coffeehouses buzzed with tactical debates about passing, angles, and space. Hugo Meisl built Austria's Wunderteam around technique and short combinations inspired by Jimmy Hogan.",
+        "formationId": "2-3-5",
+        "arrows": [
+          {
+            "from": [
+              24,
+              34
+            ],
+            "to": [
+              46,
+              34
+            ],
+            "kind": "pass"
+          }
+        ],
+        "ball": [
+          46,
+          34
+        ]
       },
       {
         "heading": "The Paper Man Disappears",
-        "text": "Austria's star centre-forward Matthias Sindelar looked far too fragile for bruised-shin battles, earning him the nickname der Papierene, the Paper Man. Instead of wrestling stoppers, he dropped into midfield to trade silky passes and open gaps behind him. Years before modern coaches talked about a {{false-nine}}, Sindelar was already ruining defenders' afternoons."
+        "text": "Austria's star centre-forward Matthias Sindelar looked far too fragile for bruised-shin battles, earning him the nickname der Papierene, the Paper Man.",
+        "formationId": "danubian",
+        "arrows": [
+          {
+            "from": [
+              46,
+              34
+            ],
+            "to": [
+              68,
+              16
+            ],
+            "kind": "pass"
+          },
+          {
+            "from": [
+              68,
+              16
+            ],
+            "to": [
+              80,
+              26
+            ],
+            "kind": "run"
+          }
+        ],
+        "ball": [
+          68,
+          16
+        ]
       },
       {
         "heading": "A Moral Victory in London",
-        "text": "In December 1932, Austria travelled to Stamford Bridge to face England's undefeated home record. England hung on for a frantic 4-3 win, yet the London papers practically handed Austria the trophy for style. Their movement dragged rigid English markers around like lost tourists."
+        "text": "In December 1932, Austria travelled to Stamford Bridge to face England's undefeated home record. England hung on for a frantic 4-3 win, yet the London papers practically handed Austria the trophy for style.",
+        "formationId": "danubian",
+        "arrows": [
+          {
+            "from": [
+              46,
+              34
+            ],
+            "to": [
+              68,
+              52
+            ],
+            "kind": "pass"
+          },
+          {
+            "from": [
+              68,
+              52
+            ],
+            "to": [
+              82,
+              40
+            ],
+            "kind": "run"
+          }
+        ],
+        "ball": [
+          68,
+          52
+        ]
       },
       {
         "heading": "Pozzo's Iron Pragmatism",
-        "text": "South of the Alps, Vittorio Pozzo respected Central Europe's talent yet trusted steel over velvet. His Italy side used the metodo, pulling two inside forwards slightly deeper into a 2-3-2-3 shape that choked space and broke fast. Backed by tough tackles and relentless fitness, Italy won back-to-back World Cups in 1934 and 1938."
+        "text": "South of the Alps, Vittorio Pozzo respected Central Europe's talent yet trusted steel over velvet.",
+        "formationId": "danubian",
+        "arrows": [
+          {
+            "from": [
+              64,
+              24
+            ],
+            "to": [
+              72,
+              34
+            ],
+            "kind": "press"
+          },
+          {
+            "from": [
+              64,
+              44
+            ],
+            "to": [
+              72,
+              34
+            ],
+            "kind": "press"
+          }
+        ],
+        "ball": [
+          72,
+          34
+        ]
       },
       {
         "heading": "The Lights Go Out",
-        "text": "Politics killed the coffeehouse before tactics could. The 1938 Anschluss shattered Vienna's Jewish football culture, broke up the old intellectual circle, and ended the Wunderteam's bright era. Soon after, Sindelar was found dead in his apartment in January 1939, closing a gentle chapter just as Europe slid into war."
+        "text": "Politics killed the coffeehouse before tactics could. The 1938 Anschluss shattered Vienna's Jewish football culture, broke up the old intellectual circle, and ended the Wunderteam's bright era.",
+        "formationId": "danubian",
+        "arrows": [
+          {
+            "from": [
+              24,
+              34
+            ],
+            "to": [
+              46,
+              34
+            ],
+            "kind": "pass"
+          }
+        ],
+        "ball": [
+          46,
+          34
+        ]
       }
     ],
     "puzzles": [
@@ -37,14 +160,14 @@ window.EPISODES = (window.EPISODES || []).concat([
         "prompt": "How did Matthias Sindelar beat heavier, stronger defenders in the 1930s?",
         "options": [
           {
-            "label": "He wandered away from the penalty box into midfield, leaving markers chasing empty grass.",
-            "correct": true,
-            "feedback": "Spot on. By refusing to stand still, Sindelar dragged stoppers out of shape so teammates could dart behind them."
-          },
-          {
             "label": "He spent ninety minutes launching long shots from his own half.",
             "correct": false,
             "feedback": "Sindelar's game depended on short passes, vision, and clever timing rather than wild power."
+          },
+          {
+            "label": "He wandered away from the penalty box into midfield, leaving markers chasing empty grass.",
+            "correct": true,
+            "feedback": "Spot on. By refusing to stand still, Sindelar dragged stoppers out of shape so teammates could dart behind them."
           },
           {
             "label": "He dropped behind the goalkeeper to act as a sweeper.",
@@ -61,7 +184,8 @@ window.EPISODES = (window.EPISODES || []).concat([
         "The 1930s pitted Vienna's romantic passing school against Italy's muscular metodo. Austria played the prettier game, yet Pozzo proved that tournament football often rewards the side that refuses to blink under pressure.",
         "Still, the coffeehouse dream never truly vanished. Its memory travelled east to Hungary and eventually resurfaced in the roaming strikers of modern Europe."
       ]
-    }
+    },
+    "compareFormationId": "2-3-5"
   },
   {
     "id": "ch05",
@@ -76,19 +200,124 @@ window.EPISODES = (window.EPISODES || []).concat([
     "beats": [
       {
         "heading": "No Sacred Cow in Moscow",
-        "text": "Because organized football arrived late in the Soviet Union, local coaches felt no guilt about tinkering with English traditions. Spartak Moscow tested the third back in the 1930s, even when Andrei Starostin complained it would trap him in defence. They treated formations like tools, not commandments carved in stone."
+        "text": "Because organized football arrived late in the Soviet Union, local coaches felt no guilt about tinkering with English traditions.",
+        "formationId": "2-3-5",
+        "arrows": [
+          {
+            "from": [
+              24,
+              34
+            ],
+            "to": [
+              46,
+              34
+            ],
+            "kind": "pass"
+          }
+        ],
+        "ball": [
+          46,
+          34
+        ]
       },
       {
         "heading": "The Fencing Coach's Blueprint",
-        "text": "Boris Arkadiev taught fencing at a military academy before taking over Dinamo Moscow. From duels with foils, he borrowed the rhythm of parry and riposte: absorb pressure, then strike back before the rival recovers. He kept the basic {{wm}} skeleton while tearing up the rulebook about who had to stand where."
+        "text": "Boris Arkadiev taught fencing at a military academy before taking over Dinamo Moscow. From duels with foils, he borrowed the rhythm of parry and riposte: absorb pressure, then strike back before the rival recovers.",
+        "formationId": "wm",
+        "arrows": [
+          {
+            "from": [
+              46,
+              34
+            ],
+            "to": [
+              68,
+              16
+            ],
+            "kind": "pass"
+          },
+          {
+            "from": [
+              68,
+              16
+            ],
+            "to": [
+              80,
+              26
+            ],
+            "kind": "run"
+          }
+        ],
+        "ball": [
+          68,
+          16
+        ]
       },
       {
         "heading": "Passovotchka Meets Man-Marking",
-        "text": "Arkadiev encouraged his forwards to trade places constantly, so defenders never knew who they were supposed to guard. When opponents answered with strict {{man-marking}}, Dinamo simply rotated faster and dragged markers into comical traffic jams. Newspapers dubbed the swirling short-passing game organized disorder, or passovotchka."
+        "text": "Arkadiev encouraged his forwards to trade places constantly, so defenders never knew who they were supposed to guard. When opponents answered with strict {{man-marking}}, Dinamo simply rotated faster and dragged markers into comical traffic jams.",
+        "formationId": "wm",
+        "arrows": [
+          {
+            "from": [
+              46,
+              34
+            ],
+            "to": [
+              68,
+              52
+            ],
+            "kind": "pass"
+          },
+          {
+            "from": [
+              68,
+              52
+            ],
+            "to": [
+              82,
+              40
+            ],
+            "kind": "run"
+          }
+        ],
+        "ball": [
+          68,
+          52
+        ]
       },
       {
         "heading": "Touring Postwar Britain",
-        "text": "In late 1945, Dinamo Moscow sailed to Britain for a goodwill tour that stunned local fans. They drew 3-3 with Chelsea at Stamford Bridge, flattened Cardiff 10-1, beat Arsenal 4-3, and drew 2-2 at Rangers. British journalists stared at their matchday programs in confusion because no Russian stayed in his printed position for two minutes."
+        "text": "In late 1945, Dinamo Moscow sailed to Britain for a goodwill tour that stunned local fans. They drew 3-3 with Chelsea at Stamford Bridge, flattened Cardiff 10-1, beat Arsenal 4-3, and drew 2-2 at Rangers.",
+        "formationId": "wm",
+        "arrows": [
+          {
+            "from": [
+              64,
+              24
+            ],
+            "to": [
+              72,
+              34
+            ],
+            "kind": "press"
+          },
+          {
+            "from": [
+              64,
+              44
+            ],
+            "to": [
+              72,
+              34
+            ],
+            "kind": "press"
+          }
+        ],
+        "ball": [
+          72,
+          34
+        ]
       }
     ],
     "replay": {
@@ -298,9 +527,9 @@ window.EPISODES = (window.EPISODES || []).concat([
         "prompt": "What happens to a strict man-marking defence when attackers keep swapping positions smoothly?",
         "options": [
           {
-            "label": "Defenders either get dragged out of their zone or lose track of who they should follow.",
-            "correct": true,
-            "feedback": "Exactly right. Organized rotation punishes rigid markers and clears lanes right through the middle."
+            "label": "It stops the attackers from ever passing the ball forward.",
+            "correct": false,
+            "feedback": "Fluid swaps actually open new forward passing angles by shuffling defenders sideways."
           },
           {
             "label": "The attacking team automatically commits an offside foul.",
@@ -308,9 +537,9 @@ window.EPISODES = (window.EPISODES || []).concat([
             "feedback": "Swapping spots is completely legal as long as players stay onside when the pass is struck."
           },
           {
-            "label": "It stops the attackers from ever passing the ball forward.",
-            "correct": false,
-            "feedback": "Fluid swaps actually open new forward passing angles by shuffling defenders sideways."
+            "label": "Defenders either get dragged out of their zone or lose track of who they should follow.",
+            "correct": true,
+            "feedback": "Exactly right. Organized rotation punishes rigid markers and clears lanes right through the middle."
           }
         ],
         "id": "ch05-p1"
@@ -322,7 +551,8 @@ window.EPISODES = (window.EPISODES || []).concat([
         "Dinamo's 1945 tour sparked breathless headlines, yet Britain returned to domestic routines quickly. Star wingers still dazzled crowds, and England racked up big wins in the late 1940s, including a 10-0 thrashing of Portugal.",
         "Those comfortable victories hid a growing gap. While Britain celebrated individual wingers, Eastern Europe kept perfecting collective movement."
       ]
-    }
+    },
+    "compareFormationId": "2-3-5"
   },
   {
     "id": "ch06",
@@ -343,24 +573,147 @@ window.EPISODES = (window.EPISODES || []).concat([
     "beats": [
       {
         "heading": "A Striker With Nowhere to Hide",
-        "text": "After the war, Hungarian coach Marton Bukovi had a problem: classic target strikers kept getting bruised into silence by W-M stoppers. His solution looked wonderfully sneaky. Pull the number nine backward into midfield where nobody could mark him without ruining the entire back line."
+        "text": "After the war, Hungarian coach Marton Bukovi had a problem: classic target strikers kept getting bruised into silence by W-M stoppers. His solution looked wonderfully sneaky.",
+        "formationId": "wm",
+        "arrows": [
+          {
+            "from": [
+              24,
+              34
+            ],
+            "to": [
+              46,
+              34
+            ],
+            "kind": "pass"
+          }
+        ],
+        "ball": [
+          46,
+          34
+        ]
       },
       {
         "heading": "Building the Golden Squad",
-        "text": "National coach Gusztav Sebes scaled Bukovi's club idea into the unstoppable Aranycsapat, the Golden Squad. Nandor Hidegkuti wore the number nine shirt as a withdrawn {{false-nine}}, while inside forwards Ferenc Puskas and Sandor Kocsis surged ahead like twin strikers. Behind them, Jozsef Bozsik dictated play while Jozsef Zakarias tucked in to guard the left."
+        "text": "National coach Gusztav Sebes scaled Bukovi's club idea into the unstoppable Aranycsapat, the Golden Squad.",
+        "formationId": "mm",
+        "arrows": [
+          {
+            "from": [
+              46,
+              34
+            ],
+            "to": [
+              68,
+              16
+            ],
+            "kind": "pass"
+          },
+          {
+            "from": [
+              68,
+              16
+            ],
+            "to": [
+              80,
+              26
+            ],
+            "kind": "run"
+          }
+        ],
+        "ball": [
+          68,
+          16
+        ]
       },
       {
         "heading": "Wembley Falls Silent",
-        "text": "On November 25, 1953, Hungary walked onto Wembley Stadium against England, unbeaten at home to continental teams. Inside the first minute, Hidegkuti smashed a volley into the roof of the net. England's centre-half Harry Johnston spent the entire afternoon trapped in a nightmare, unsure whether to follow Hidegkuti deep or guard the empty box.",
-        "callout": "ENGLAND 3 - 6 HUNGARY  |  WEMBLEY 1953"
+        "text": "On November 25, 1953, Hungary walked onto Wembley Stadium against England, unbeaten at home to continental teams. Inside the first minute, Hidegkuti smashed a volley into the roof of the net.",
+        "callout": "ENGLAND 3 - 6 HUNGARY  |  WEMBLEY 1953",
+        "formationId": "mm",
+        "arrows": [
+          {
+            "from": [
+              46,
+              34
+            ],
+            "to": [
+              68,
+              52
+            ],
+            "kind": "pass"
+          },
+          {
+            "from": [
+              68,
+              52
+            ],
+            "to": [
+              82,
+              40
+            ],
+            "kind": "run"
+          }
+        ],
+        "ball": [
+          68,
+          52
+        ]
       },
       {
         "heading": "Puskas Drags It Back",
-        "text": "At 28 minutes, Puskas famously dragged the ball back with his sole, letting England captain Billy Wright slide hopelessly past before rifling home. Hungary even used goalkeeper Gyula Grosics as an early {{sweeper-keeper}}, stepping out to start attacks cleanly. The final score read England 3, Hungary 6, and six months later in Budapest the rematch ended 7-1."
+        "text": "At 28 minutes, Puskas famously dragged the ball back with his sole, letting England captain Billy Wright slide hopelessly past before rifling home.",
+        "formationId": "mm",
+        "arrows": [
+          {
+            "from": [
+              64,
+              24
+            ],
+            "to": [
+              72,
+              34
+            ],
+            "kind": "press"
+          },
+          {
+            "from": [
+              64,
+              44
+            ],
+            "to": [
+              72,
+              34
+            ],
+            "kind": "press"
+          }
+        ],
+        "ball": [
+          72,
+          34
+        ]
       },
       {
         "heading": "Why One Night Changed Everything",
-        "text": "Wembley 1953 ended British isolation forever. In one crisp afternoon, Hungary proved that the {{wm}} was obsolete against intelligent movement and a flipped shape. The M-M had beaten the W-M at its own game."
+        "text": "Wembley 1953 ended British isolation forever. In one crisp afternoon, Hungary proved that the {{wm}} was obsolete against intelligent movement and a flipped shape.",
+        "formationId": "mm",
+        "arrows": [
+          {
+            "from": [
+              24,
+              34
+            ],
+            "to": [
+              46,
+              34
+            ],
+            "kind": "pass"
+          }
+        ],
+        "ball": [
+          46,
+          34
+        ]
       }
     ],
     "replay": {
@@ -669,14 +1022,14 @@ window.EPISODES = (window.EPISODES || []).concat([
         "prompt": "Which teammate dropped deeper to let József Bozsik push forward as Hungary's playmaker?",
         "options": [
           {
-            "label": "József Zakariás, effectively turning the back three into a back four.",
-            "correct": true,
-            "feedback": "Correct. Zakariás provided the quiet balance that freed Bozsik, Hidegkuti, Puskas, and Kocsis."
-          },
-          {
             "label": "Sándor Kocsis, who played mostly as a right full-back.",
             "correct": false,
             "feedback": "Kocsis stayed high up the pitch scoring headers and finishing chances."
+          },
+          {
+            "label": "József Zakariás, effectively turning the back three into a back four.",
+            "correct": true,
+            "feedback": "Correct. Zakariás provided the quiet balance that freed Bozsik, Hidegkuti, Puskas, and Kocsis."
           },
           {
             "label": "Gyula Grosics, who stood on the touchline near the halfway mark.",
@@ -693,7 +1046,8 @@ window.EPISODES = (window.EPISODES || []).concat([
         "Hungary lost only once in four years, yet it happened on the biggest night of all: a shocking 3-2 defeat to West Germany in the 1954 World Cup final in Bern.",
         "Bad luck, a muddy pitch, and a tired, half-fit Puskas cost them the trophy. Even without that medal, their blueprint reshaped every attacking team that followed."
       ]
-    }
+    },
+    "compareFormationId": "wm"
   },
   {
     "id": "ch07",
@@ -709,24 +1063,147 @@ window.EPISODES = (window.EPISODES || []).concat([
     "beats": [
       {
         "heading": "The Silence of Maracana",
-        "text": "At the 1950 World Cup, Brazil needed only a draw against Uruguay in front of nearly 200,000 roaring fans in Rio. They led 1-0, then froze as Uruguay stormed back to win 2-1 in what Brazilians grimly call the Maracanazo. Rigid W-M marking and crushed nerves taught Brazil a harsh lesson about balance."
+        "text": "At the 1950 World Cup, Brazil needed only a draw against Uruguay in front of nearly 200,000 roaring fans in Rio.",
+        "formationId": "wm",
+        "arrows": [
+          {
+            "from": [
+              24,
+              34
+            ],
+            "to": [
+              46,
+              34
+            ],
+            "kind": "pass"
+          }
+        ],
+        "ball": [
+          46,
+          34
+        ]
       },
       {
         "heading": "Finding a Shape That Breathes",
-        "text": "Brazilian coaches like Flavio Costa had already been tilting the old shapes diagonally to suit local flair, and Hungarian coach Bela Guttmann later helped sharpen the idea at Sao Paulo. Instead of chaining artists to rigid {{man-marking}}, Brazil wanted a back line strong enough to let geniuses roam freely ahead."
+        "text": "Brazilian coaches like Flavio Costa had already been tilting the old shapes diagonally to suit local flair, and Hungarian coach Bela Guttmann later helped sharpen the idea at Sao Paulo. Instead of chaining artists to rigid {{man-marking}}, Brazil wanted a back line strong enough to let geniuses roam freely ahead.",
+        "formationId": "4-2-4",
+        "arrows": [
+          {
+            "from": [
+              46,
+              34
+            ],
+            "to": [
+              68,
+              16
+            ],
+            "kind": "pass"
+          },
+          {
+            "from": [
+              68,
+              16
+            ],
+            "to": [
+              80,
+              26
+            ],
+            "kind": "run"
+          }
+        ],
+        "ball": [
+          68,
+          16
+        ]
       },
       {
         "heading": "Birth of the 4-2-4",
-        "text": "By the 1958 World Cup in Sweden, manager Vicente Feola unleashed a bold 4-2-4. Four calm defenders locked down the penalty box with a flat zonal line. Ahead of them, Zito shielded the middle while Didi conducted every pass like a calm maestro in flip-flops."
+        "text": "By the 1958 World Cup in Sweden, manager Vicente Feola unleashed a bold 4-2-4. Four calm defenders locked down the penalty box with a flat zonal line.",
+        "formationId": "4-2-4",
+        "arrows": [
+          {
+            "from": [
+              46,
+              34
+            ],
+            "to": [
+              68,
+              52
+            ],
+            "kind": "pass"
+          },
+          {
+            "from": [
+              68,
+              52
+            ],
+            "to": [
+              82,
+              40
+            ],
+            "kind": "run"
+          }
+        ],
+        "ball": [
+          68,
+          52
+        ]
       },
       {
         "heading": "Zagallo Does the Dirty Work",
-        "text": "A 4-2-4 looks suicidal if four forwards refuse to defend. Brazil solved that riddle with left-winger Mario Zagallo, who sprinted back into midfield whenever the ball was lost, turning the team into a sturdy 4-3-3 or 4-4-2 without sacrificing flair. On the other side, Garrincha tortured full-backs with wicked feints while a seventeen-year-old Pele announced himself to the world.",
-        "callout": "BRAZIL 5 - 2 SWEDEN  |  STOCKHOLM 1958"
+        "text": "A 4-2-4 looks suicidal if four forwards refuse to defend.",
+        "callout": "BRAZIL 5 - 2 SWEDEN  |  STOCKHOLM 1958",
+        "formationId": "4-2-4",
+        "arrows": [
+          {
+            "from": [
+              64,
+              24
+            ],
+            "to": [
+              72,
+              34
+            ],
+            "kind": "press"
+          },
+          {
+            "from": [
+              64,
+              44
+            ],
+            "to": [
+              72,
+              34
+            ],
+            "kind": "press"
+          }
+        ],
+        "ball": [
+          72,
+          34
+        ]
       },
       {
         "heading": "Samba With a Blueprint",
-        "text": "Brazil hammered hosts Sweden 5-2 in the 1958 final to lift their first World Cup. The victory killed off the old W-M globally and showed every coach watching that joy and discipline could win together."
+        "text": "Brazil hammered hosts Sweden 5-2 in the 1958 final to lift their first World Cup. The victory killed off the old W-M globally and showed every coach watching that joy and discipline could win together.",
+        "formationId": "4-2-4",
+        "arrows": [
+          {
+            "from": [
+              24,
+              34
+            ],
+            "to": [
+              46,
+              34
+            ],
+            "kind": "pass"
+          }
+        ],
+        "ball": [
+          46,
+          34
+        ]
       }
     ],
     "replay": {
@@ -936,9 +1413,9 @@ window.EPISODES = (window.EPISODES || []).concat([
         "prompt": "Which quiet tactical sacrifice kept Brazil's 1958 4-2-4 from getting overrun in midfield?",
         "options": [
           {
-            "label": "Left-winger Mario Zagallo tracked back into midfield whenever Brazil lost possession.",
-            "correct": true,
-            "feedback": "Right. Zagallo's tireless work turned four attackers into three midfielders when defending."
+            "label": "Brazil banned their centre-backs from passing forward.",
+            "correct": false,
+            "feedback": "Passing cleanly out from the back was central to Brazil's calm build-up."
           },
           {
             "label": "Garrincha stayed inside the penalty box as a fifth defender.",
@@ -946,9 +1423,9 @@ window.EPISODES = (window.EPISODES || []).concat([
             "feedback": "Garrincha stayed high to roast full-backs on the right wing. Zagallo handled the defensive shift on the left."
           },
           {
-            "label": "Brazil banned their centre-backs from passing forward.",
-            "correct": false,
-            "feedback": "Passing cleanly out from the back was central to Brazil's calm build-up."
+            "label": "Left-winger Mario Zagallo tracked back into midfield whenever Brazil lost possession.",
+            "correct": true,
+            "feedback": "Right. Zagallo's tireless work turned four attackers into three midfielders when defending."
           }
         ],
         "id": "ch07-p1"
@@ -960,6 +1437,7 @@ window.EPISODES = (window.EPISODES || []).concat([
         "After 1958, world football split down the middle. Northern Europe and Britain copied Brazil's flat back four and pressed higher, while Southern Europe trusted a spare sweeper behind strict markers.",
         "Every debate about attacking flair versus defensive safety over the next twenty years traced straight back to Sweden in the summer of 1958."
       ]
-    }
+    },
+    "compareFormationId": "wm"
   }
 ]);

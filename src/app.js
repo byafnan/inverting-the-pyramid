@@ -360,18 +360,36 @@
     $("ep-title").textContent = ep.title;
     $("ep-hook").textContent = ep.hook || "";
 
-    document.querySelectorAll("[data-jump-act]").forEach(function (tile) {
-    tile.addEventListener("click", function () {
-      var actNum = tile.getAttribute("data-jump-act");
-      var target = document.querySelector('[data-act-section="' + actNum + '"]');
-      if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
-    });
-  });
-
   // Initial board state
     var initFormation = ep.formationId || "2-3-5";
     episodeBoard.setShowLabels(state.showLabels);
     episodeBoard.setFormation(initFormation, { instant: true });
+
+    // Before / After shape compare toggle
+    var compareBar = $("compare-bar");
+    if (ep.compareFormationId && formations[ep.compareFormationId] && formations[initFormation]) {
+      var btnBefore = $("btn-compare-before");
+      var btnAfter = $("btn-compare-after");
+      btnBefore.textContent = "Before: " + formations[ep.compareFormationId].code;
+      btnAfter.textContent = "After: " + formations[initFormation].code;
+      btnBefore.classList.remove("active");
+      btnAfter.classList.add("active");
+      compareBar.classList.remove("view-hidden");
+      btnBefore.onclick = function () {
+        stopReplay();
+        btnBefore.classList.add("active");
+        btnAfter.classList.remove("active");
+        episodeBoard.setFormation(ep.compareFormationId);
+      };
+      btnAfter.onclick = function () {
+        stopReplay();
+        btnAfter.classList.add("active");
+        btnBefore.classList.remove("active");
+        episodeBoard.setFormation(initFormation);
+      };
+    } else {
+      compareBar.classList.add("view-hidden");
+    }
 
     // Beats
     renderBeats(ep);

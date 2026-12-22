@@ -18,20 +18,125 @@ window.EPISODES = (window.EPISODES || []).concat([
     "beats": [
       {
         "heading": "Make the Pitch Big, Then Tiny",
-        "text": "Rinus Michels arrived at Ajax with a radical obsession: space rules football. When your team has the ball, spread wide and stretch the grass until opponents lose track of markers. The instant you lose it, shrink the field together so rivals drown in zero time."
+        "text": "Rinus Michels arrived at Ajax with a radical obsession: space rules football. When your team has the ball, spread wide and stretch the grass until opponents lose track of markers.",
+        "formationId": "4-3-3",
+        "arrows": [
+          {
+            "from": [
+              24,
+              34
+            ],
+            "to": [
+              46,
+              34
+            ],
+            "kind": "pass"
+          }
+        ],
+        "ball": [
+          46,
+          34
+        ]
       },
       {
         "heading": "Cruyff Runs the Clock",
-        "text": "Johan Cruyff wore number 14 and refused to stay inside one box on a chalkboard. He dropped into midfield, drifted left, or charged straight through the middle while teammates rotated smoothly into whatever lane he vacated. That constant cover made {{total-football}} dizzying to defend."
+        "text": "Johan Cruyff wore number 14 and refused to stay inside one box on a chalkboard. He dropped into midfield, drifted left, or charged straight through the middle while teammates rotated smoothly into whatever lane he vacated.",
+        "formationId": "total-football",
+        "arrows": [
+          {
+            "from": [
+              46,
+              34
+            ],
+            "to": [
+              68,
+              16
+            ],
+            "kind": "pass"
+          },
+          {
+            "from": [
+              68,
+              16
+            ],
+            "to": [
+              80,
+              26
+            ],
+            "kind": "run"
+          }
+        ],
+        "ball": [
+          68,
+          16
+        ]
       },
       {
         "heading": "Hunting with the Offside Line",
-        "text": "Fluid swapping only worked because the Dutch hunted in packs. Their defenders pushed aggressively toward halfway, springing a brave {{offside}} trap to compress space into a narrow belt. Extreme {{pressing}} left defenders exhausted, yet Ajax lifted three straight European Cups from 1971 to 1973.",
-        "callout": "NETHERLANDS 2 - 0 BRAZIL  |  DORTMUND 1974"
+        "text": "Fluid swapping only worked because the Dutch hunted in packs. Their defenders pushed aggressively toward halfway, springing a brave {{offside}} trap to compress space into a narrow belt.",
+        "callout": "NETHERLANDS 2 - 0 BRAZIL  |  DORTMUND 1974",
+        "formationId": "total-football",
+        "arrows": [
+          {
+            "from": [
+              46,
+              34
+            ],
+            "to": [
+              68,
+              52
+            ],
+            "kind": "pass"
+          },
+          {
+            "from": [
+              68,
+              52
+            ],
+            "to": [
+              82,
+              40
+            ],
+            "kind": "run"
+          }
+        ],
+        "ball": [
+          68,
+          52
+        ]
       },
       {
         "heading": "Hearts Broken in Munich",
-        "text": "At the 1974 World Cup, the Netherlands mesmerized the globe with orange shirts buzzing around the ball like hornets. They won a penalty against West Germany in the final before their opponents even touched the ball. Yet arrogance and fatigue let West Germany claw back to win 2-1, proving even genius fades when pressing drops."
+        "text": "At the 1974 World Cup, the Netherlands mesmerized the globe with orange shirts buzzing around the ball like hornets. They won a penalty against West Germany in the final before their opponents even touched the ball.",
+        "formationId": "total-football",
+        "arrows": [
+          {
+            "from": [
+              64,
+              24
+            ],
+            "to": [
+              72,
+              34
+            ],
+            "kind": "press"
+          },
+          {
+            "from": [
+              64,
+              44
+            ],
+            "to": [
+              72,
+              34
+            ],
+            "kind": "press"
+          }
+        ],
+        "ball": [
+          72,
+          34
+        ]
       }
     ],
     "replay": {
@@ -460,9 +565,9 @@ window.EPISODES = (window.EPISODES || []).concat([
         "prompt": "Your centre-back bursts past halfway with the ball during a Total Football attack. What must happen behind him?",
         "options": [
           {
-            "label": "A midfielder immediately drops into the back line to cover his empty slot.",
-            "correct": true,
-            "feedback": "Spot on. Swapping roles only works when teammates guard the space left behind."
+            "label": "The goalkeeper walks into central midfield to mark the striker.",
+            "correct": false,
+            "feedback": "Jan Jongbloed liked wandering, yet not quite that far upfield."
           },
           {
             "label": "Everyone else sprints into the penalty box to crowd the header.",
@@ -470,9 +575,9 @@ window.EPISODES = (window.EPISODES || []).concat([
             "feedback": "One clearance would turn into an open sprint at your keeper."
           },
           {
-            "label": "The goalkeeper walks into central midfield to mark the striker.",
-            "correct": false,
-            "feedback": "Jan Jongbloed liked wandering, yet not quite that far upfield."
+            "label": "A midfielder immediately drops into the back line to cover his empty slot.",
+            "correct": true,
+            "feedback": "Spot on. Swapping roles only works when teammates guard the space left behind."
           }
         ]
       }
@@ -483,7 +588,8 @@ window.EPISODES = (window.EPISODES || []).concat([
         "Michels could never have drilled Total Football at a part-time club. Pressing nonstop for ninety minutes demanded full-time conditioning, fearless lungs, and players who understood geometry.",
         "When the Dutch stopped hunting as one unit in the 1974 final, West Germany slipped past the line and punished them. Total Football is magic while everyone agrees to run."
       ]
-    }
+    },
+    "compareFormationId": "4-3-3"
   },
   {
     "id": "ch13",
@@ -498,19 +604,124 @@ window.EPISODES = (window.EPISODES || []).concat([
     "beats": [
       {
         "heading": "Maslov Invents the Modern Block",
-        "text": "Before Ajax conquered Europe, Viktor Maslov quietly transformed Dynamo Kyiv in the mid-1960s. Tired of wasted wingers standing idle, he pulled both wide men back into a flat four-man midfield. That early 4-4-2 paired {{zonal-marking}} with coordinated {{pressing}}, killing off old man-marking habits."
+        "text": "Before Ajax conquered Europe, Viktor Maslov quietly transformed Dynamo Kyiv in the mid-1960s. Tired of wasted wingers standing idle, he pulled both wide men back into a flat four-man midfield.",
+        "formationId": "4-3-3",
+        "arrows": [
+          {
+            "from": [
+              24,
+              34
+            ],
+            "to": [
+              46,
+              34
+            ],
+            "kind": "pass"
+          }
+        ],
+        "ball": [
+          46,
+          34
+        ]
       },
       {
         "heading": "The Scientist Who Won the League",
-        "text": "Valeriy Lobanovskyi played under Maslov as a clever winger, yet even when Dynamo lifted their first Soviet title in 1961 he felt uneasy. Winning by luck bored him. As a coach alongside Oleh Bazylevych, he wanted a repeatable system where every pass and run followed clear science."
+        "text": "Valeriy Lobanovskyi played under Maslov as a clever winger, yet even when Dynamo lifted their first Soviet title in 1961 he felt uneasy. Winning by luck bored him.",
+        "formationId": "4-4-2-press",
+        "arrows": [
+          {
+            "from": [
+              46,
+              34
+            ],
+            "to": [
+              68,
+              16
+            ],
+            "kind": "pass"
+          },
+          {
+            "from": [
+              68,
+              16
+            ],
+            "to": [
+              80,
+              26
+            ],
+            "kind": "run"
+          }
+        ],
+        "ball": [
+          68,
+          16
+        ]
       },
       {
         "heading": "Enter the Bioenergetics Lab",
-        "text": "Lobanovskyi teamed up with scientist Anatoliy Zelentsov to measure sprint recovery, player compatibility, and pitch pressure zones. They mapped exactly how far apart teammates should stand so pressing traps stayed unbreakable. Instead of trusting vague gut feelings, Kyiv tracked real error rates after every match."
+        "text": "Lobanovskyi teamed up with scientist Anatoliy Zelentsov to measure sprint recovery, player compatibility, and pitch pressure zones. They mapped exactly how far apart teammates should stand so pressing traps stayed unbreakable.",
+        "formationId": "4-4-2-press",
+        "arrows": [
+          {
+            "from": [
+              46,
+              34
+            ],
+            "to": [
+              68,
+              52
+            ],
+            "kind": "pass"
+          },
+          {
+            "from": [
+              68,
+              52
+            ],
+            "to": [
+              82,
+              40
+            ],
+            "kind": "run"
+          }
+        ],
+        "ball": [
+          68,
+          52
+        ]
       },
       {
         "heading": "Dynamo Kyiv Shocks Europe",
-        "text": "On May 14, 1975, Dynamo Kyiv dismantled Ferencváros 3-0 in Basel to lift the European Cup Winners' Cup. Oleg Blokhin terrified defenders with electric breaks launched straight from collective steals. Football had entered an era where lab coats mattered almost as much as silky boots."
+        "text": "On May 14, 1975, Dynamo Kyiv dismantled Ferencváros 3-0 in Basel to lift the European Cup Winners' Cup. Oleg Blokhin terrified defenders with electric breaks launched straight from collective steals.",
+        "formationId": "4-4-2-press",
+        "arrows": [
+          {
+            "from": [
+              64,
+              24
+            ],
+            "to": [
+              72,
+              34
+            ],
+            "kind": "press"
+          },
+          {
+            "from": [
+              64,
+              44
+            ],
+            "to": [
+              72,
+              34
+            ],
+            "kind": "press"
+          }
+        ],
+        "ball": [
+          72,
+          34
+        ]
       }
     ],
     "puzzles": [
@@ -542,7 +753,8 @@ window.EPISODES = (window.EPISODES || []).concat([
         "Most Western fans credit Alf Ramsey with killing the classic winger in 1966. Yet Maslov in Kyiv was pulling his wide forwards back into a four-man midfield around the exact same time.",
         "Lobanovskyi took Maslov's blueprint and wired it to Soviet data charts. Decades later, pressing coaches across Germany, Italy, and Spain were still running ideas born inside Dynamo's chilly training ground."
       ]
-    }
+    },
+    "compareFormationId": "4-3-3"
   },
   {
     "id": "ch14",
@@ -578,7 +790,36 @@ window.EPISODES = (window.EPISODES || []).concat([
       },
       {
         "heading": "The Captain Arrives Last",
-        "text": "With four minutes left in the final against Italy, Brazil strung together eight unhurried passes before Pelé rolled the ball blindly to his right. Captain Carlos Alberto sprinted onto it from {{full-back}} and blasted home the cleanest {{overlap}} finish the sport has ever seen."
+        "text": "With four minutes left in the final against Italy, Brazil strung together eight unhurried passes before Pelé rolled the ball blindly to his right. Captain Carlos Alberto sprinted onto it from {{full-back}} and blasted home the cleanest {{overlap}} finish the sport has ever seen.",
+        "formationId": "4-3-3",
+        "arrows": [
+          {
+            "from": [
+              64,
+              24
+            ],
+            "to": [
+              72,
+              34
+            ],
+            "kind": "press"
+          },
+          {
+            "from": [
+              64,
+              44
+            ],
+            "to": [
+              72,
+              34
+            ],
+            "kind": "press"
+          }
+        ],
+        "ball": [
+          72,
+          34
+        ]
       }
     ],
     "replay": {
@@ -825,14 +1066,14 @@ window.EPISODES = (window.EPISODES || []).concat([
         "prompt": "You have five brilliant attacking creators and only eleven shirts. How did Zagallo keep Brazil 1970 balanced?",
         "options": [
           {
-            "label": "Keep a disciplined anchor in midfield, drop one forward deep, and ask wide players to tuck in without the ball",
-            "correct": true,
-            "feedback": "Exactly. Clodoaldo and Piazza gave the foundation so Pelé, Tostão, Gérson, Rivellino, and Jairzinho could shine together."
-          },
-          {
             "label": "Play all five creators in a straight line inside the opponent penalty box",
             "correct": false,
             "feedback": "Zero midfield cover would have left Brazil wide open to Italian counterattacks."
+          },
+          {
+            "label": "Keep a disciplined anchor in midfield, drop one forward deep, and ask wide players to tuck in without the ball",
+            "correct": true,
+            "feedback": "Exactly. Clodoaldo and Piazza gave the foundation so Pelé, Tostão, Gérson, Rivellino, and Jairzinho could shine together."
           },
           {
             "label": "Leave two creators on the bench for the entire tournament",
@@ -848,7 +1089,8 @@ window.EPISODES = (window.EPISODES || []).concat([
         "Brazil won all six matches in Mexico, playing at a tempo that modern pressing systems would rarely allow again.",
         "Four years later, Dutch Total Football showed that pressing teams could shrink the time Brazil enjoyed on the ball in 1970."
       ]
-    }
+    },
+    "compareFormationId": "4-2-4"
   },
   {
     "id": "ch15",
@@ -863,19 +1105,124 @@ window.EPISODES = (window.EPISODES || []).concat([
     "beats": [
       {
         "heading": "Six Men in a Windowless Room",
-        "text": "After Crvena Zvezda knocked Liverpool out of Europe 4-2 on aggregate in November 1973, Bill Shankly, Joe Fagan, and Bob Paisley huddled inside Anfield's shabby boot room. Over cups of tea and crates of beer, they agreed English rushing failed abroad. Liverpool shifted toward calmer passing, patient control, and smart {{zonal-marking}}."
+        "text": "After Crvena Zvezda knocked Liverpool out of Europe 4-2 on aggregate in November 1973, Bill Shankly, Joe Fagan, and Bob Paisley huddled inside Anfield's shabby boot room.",
+        "formationId": "4-4-2-press",
+        "arrows": [
+          {
+            "from": [
+              24,
+              34
+            ],
+            "to": [
+              46,
+              34
+            ],
+            "kind": "pass"
+          }
+        ],
+        "ball": [
+          46,
+          34
+        ]
       },
       {
         "heading": "Revie, Clough, and British Glory",
-        "text": "The seventies and early eighties belonged to English clubs in Europe. Don Revie built a ferocious Leeds United side that fought for every inch, while Brian Clough guided humble Nottingham Forest to back-to-back European Cups using clean simplicity and sharp counters. For a golden blink, England sat on top of the continent."
+        "text": "The seventies and early eighties belonged to English clubs in Europe.",
+        "formationId": "4-3-3",
+        "arrows": [
+          {
+            "from": [
+              46,
+              34
+            ],
+            "to": [
+              68,
+              16
+            ],
+            "kind": "pass"
+          },
+          {
+            "from": [
+              68,
+              16
+            ],
+            "to": [
+              80,
+              26
+            ],
+            "kind": "run"
+          }
+        ],
+        "ball": [
+          68,
+          16
+        ]
       },
       {
         "heading": "Charles Hughes and the POMO Gospel",
-        "text": "Then dogma stormed through the FA door. Technical director Charles Hughes resurrected Charles Reep's old pass counts and preached POMO, the Position of Maximum Opportunity. Coaching badges suddenly pushed long diagonal balls into the box instead of nurturing calm touch under pressure."
+        "text": "Then dogma stormed through the FA door. Technical director Charles Hughes resurrected Charles Reep's old pass counts and preached POMO, the Position of Maximum Opportunity.",
+        "formationId": "4-3-3",
+        "arrows": [
+          {
+            "from": [
+              46,
+              34
+            ],
+            "to": [
+              68,
+              52
+            ],
+            "kind": "pass"
+          },
+          {
+            "from": [
+              68,
+              52
+            ],
+            "to": [
+              82,
+              40
+            ],
+            "kind": "run"
+          }
+        ],
+        "ball": [
+          68,
+          52
+        ]
       },
       {
         "heading": "Left Behind Before the Premier League",
-        "text": "While Milan mastered compact {{pressing}} and Spain groomed agile midfielders, English youth academies drilled chasing flick-ons in the mud. Heysel banned English clubs from Europe for five years, hiding how far behind their tactical thinking had fallen until the Premier League opened its doors to foreign coaches."
+        "text": "While Milan mastered compact {{pressing}} and Spain groomed agile midfielders, English youth academies drilled chasing flick-ons in the mud. Heysel banned English clubs from Europe for five years, hiding how far behind their tactical thinking had fallen until the Premier League opened its doors to foreign coaches.",
+        "formationId": "4-3-3",
+        "arrows": [
+          {
+            "from": [
+              64,
+              24
+            ],
+            "to": [
+              72,
+              34
+            ],
+            "kind": "press"
+          },
+          {
+            "from": [
+              64,
+              44
+            ],
+            "to": [
+              72,
+              34
+            ],
+            "kind": "press"
+          }
+        ],
+        "ball": [
+          72,
+          34
+        ]
       }
     ],
     "puzzles": [
@@ -884,9 +1231,9 @@ window.EPISODES = (window.EPISODES || []).concat([
         "prompt": "What lesson did Liverpool's boot room take from losing to Crvena Zvezda in 1973?",
         "options": [
           {
-            "label": "Slow the game down on the ball and stop gifting cheap turnovers to sharp counterattackers.",
-            "correct": true,
-            "feedback": "Spot on. Paisley made Liverpool patient keepers of possession so rivals could not slice them open on breaks."
+            "label": "Switch immediately to an old 1920s W-M.",
+            "correct": false,
+            "feedback": "Liverpool evolved calmly around passing triangles and balanced four-man lines."
           },
           {
             "label": "Boot the ball even higher and faster from the first whistle.",
@@ -894,9 +1241,9 @@ window.EPISODES = (window.EPISODES || []).concat([
             "feedback": "That was the long-ball gospel of Charles Hughes, not the Anfield boot room."
           },
           {
-            "label": "Switch immediately to an old 1920s W-M.",
-            "correct": false,
-            "feedback": "Liverpool evolved calmly around passing triangles and balanced four-man lines."
+            "label": "Slow the game down on the ball and stop gifting cheap turnovers to sharp counterattackers.",
+            "correct": true,
+            "feedback": "Spot on. Paisley made Liverpool patient keepers of possession so rivals could not slice them open on breaks."
           }
         ]
       }
@@ -907,7 +1254,8 @@ window.EPISODES = (window.EPISODES || []).concat([
         "Between 1985 and 1990, English clubs missed five straight seasons of European nights. Without tasting Milan's pressing machine or Barcelona's fluid triangles, domestic coaches kept recycling long-ball clichés.",
         "When English teams returned in the nineties, the gap was embarrassing. It took a wave of overseas managers to remind the birthplace of football that keeping the ball is smarter than chasing it."
       ]
-    }
+    },
+    "compareFormationId": "4-4-2-press"
   },
   {
     "id": "ch16",
@@ -923,19 +1271,124 @@ window.EPISODES = (window.EPISODES || []).concat([
     "beats": [
       {
         "heading": "One Spare Defender Beats Two Strikers",
-        "text": "Most top teams in the eighties attacked with two central strikers. Playing a flat back four meant two centre-backs spent all day locked in risky even duels. Adding a third central defender restored a spare {{libero}} to mop up loose balls while two markers wrestled the forwards."
+        "text": "Most top teams in the eighties attacked with two central strikers. Playing a flat back four meant two centre-backs spent all day locked in risky even duels.",
+        "formationId": "4-4-2-press",
+        "arrows": [
+          {
+            "from": [
+              24,
+              34
+            ],
+            "to": [
+              46,
+              34
+            ],
+            "kind": "pass"
+          }
+        ],
+        "ball": [
+          46,
+          34
+        ]
       },
       {
         "heading": "Bilardo's Cage Around Maradona",
-        "text": "Argentina coach Carlos Bilardo, raised under Estudiantes hard man Osvaldo Zubeldia, unveiled a pragmatic 3-5-2 in Mexico 1986. He packed midfield with gritty runners so wing-backs handled wide chores, freeing Diego Maradona from tracking back. Maradona exploded with genius, dragging Argentina past West Germany 3-2 in the final."
+        "text": "Argentina coach Carlos Bilardo, raised under Estudiantes hard man Osvaldo Zubeldia, unveiled a pragmatic 3-5-2 in Mexico 1986. He packed midfield with gritty runners so wing-backs handled wide chores, freeing Diego Maradona from tracking back.",
+        "formationId": "3-5-2",
+        "arrows": [
+          {
+            "from": [
+              46,
+              34
+            ],
+            "to": [
+              68,
+              16
+            ],
+            "kind": "pass"
+          },
+          {
+            "from": [
+              68,
+              16
+            ],
+            "to": [
+              80,
+              26
+            ],
+            "kind": "run"
+          }
+        ],
+        "ball": [
+          68,
+          16
+        ]
       },
       {
         "heading": "Beckenbauer Finishes the Job",
-        "text": "Four years later in Italy, Franz Beckenbauer used the exact same 3-5-2 blueprint to win the 1990 World Cup. Stefan Reuter and Andreas Brehme bombed up and down the touchlines as tireless wing-backs while Lothar Matthäus drove through the middle. West Germany beat Argentina 1-0, locking the back three into world fashion."
+        "text": "Four years later in Italy, Franz Beckenbauer used the exact same 3-5-2 blueprint to win the 1990 World Cup.",
+        "formationId": "3-5-2",
+        "arrows": [
+          {
+            "from": [
+              46,
+              34
+            ],
+            "to": [
+              68,
+              52
+            ],
+            "kind": "pass"
+          },
+          {
+            "from": [
+              68,
+              52
+            ],
+            "to": [
+              82,
+              40
+            ],
+            "kind": "run"
+          }
+        ],
+        "ball": [
+          68,
+          52
+        ]
       },
       {
         "heading": "England Tries the Shape at Euro 96",
-        "text": "By the mid-nineties, even cautious England flirted with change. At Euro 96, Terry Venables shifted effortlessly between a back four and a fluid back three to free Paul Gascoigne and Alan Shearer. Football had spun another full circle, reviving the spare back just to solve modern two-striker puzzles."
+        "text": "By the mid-nineties, even cautious England flirted with change. At Euro 96, Terry Venables shifted effortlessly between a back four and a fluid back three to free Paul Gascoigne and Alan Shearer.",
+        "formationId": "3-5-2",
+        "arrows": [
+          {
+            "from": [
+              64,
+              24
+            ],
+            "to": [
+              72,
+              34
+            ],
+            "kind": "press"
+          },
+          {
+            "from": [
+              64,
+              44
+            ],
+            "to": [
+              72,
+              34
+            ],
+            "kind": "press"
+          }
+        ],
+        "ball": [
+          72,
+          34
+        ]
       }
     ],
     "puzzles": [
@@ -965,14 +1418,14 @@ window.EPISODES = (window.EPISODES || []).concat([
         "prompt": "Where can a smart opponent hurt a 3-5-2 most painfully?",
         "options": [
           {
-            "label": "Switch the ball quickly into the open grass behind high-flying wing-backs.",
-            "correct": true,
-            "feedback": "Yes. With only one player owning each flank, quick switches isolate the outside centre-backs wide."
-          },
-          {
             "label": "Pass slowly back and forth between your two centre-backs inside your own box.",
             "correct": false,
             "feedback": "That just invites the 3-5-2's crowded midfield to step up and trap you."
+          },
+          {
+            "label": "Switch the ball quickly into the open grass behind high-flying wing-backs.",
+            "correct": true,
+            "feedback": "Yes. With only one player owning each flank, quick switches isolate the outside centre-backs wide."
           },
           {
             "label": "Crowd both strikers onto the exact same blade of grass beside the sweeper.",
@@ -988,6 +1441,7 @@ window.EPISODES = (window.EPISODES || []).concat([
         "Since 1958, Europe had split neatly into two camps: southern countries loving the libero, and northern countries preaching flat back fours and pressing. Bilardo's 3-5-2 blurred those borders overnight.",
         "Once wing-backs learned to defend wide and attack like wingers, the back three stopped looking dusty and old-fashioned. Whenever teams face two dangerous strikers today, the three-man wall quietly sneaks straight back onto the chalkboard."
       ]
-    }
+    },
+    "compareFormationId": "4-4-2-press"
   }
 ]);
