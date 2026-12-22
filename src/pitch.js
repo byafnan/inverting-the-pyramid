@@ -123,6 +123,19 @@
     }, svg);
     dir.textContent = "ATTACK DIRECTION  \u2192";
 
+    // Positional play 5-corridor overlay (toggled by Zones button)
+    var zonesLayer = el("g", { class: "pb-zones-layer" }, svg);
+    var zoneY = [0, 13.84, 24.84, 43.16, 54.16, 68];
+    var zoneLabels = ["WIDE", "HALF-SPACE", "CENTRE", "HALF-SPACE", "WIDE"];
+    for (var z = 1; z < zoneY.length - 1; z++) {
+      el("line", { x1: 0, y1: zoneY[z], x2: 100, y2: zoneY[z], class: "pb-zone-line" }, zonesLayer);
+    }
+    for (var zl = 0; zl < zoneLabels.length; zl++) {
+      var midY = (zoneY[zl] + zoneY[zl + 1]) / 2 + 0.7;
+      var zt = el("text", { x: 50, y: midY, "text-anchor": "middle", class: "pb-zone-label" }, zonesLayer);
+      zt.textContent = zoneLabels[zl];
+    }
+
     // Layers
     var arrowLayer = el("g", { class: "pb-arrows" }, svg);
     var awayLayer = el("g", { class: "pb-away-layer" }, svg);
@@ -210,6 +223,20 @@
       });
       actions.appendChild(this.labelBtn);
 
+      this.showZones = false;
+      this.zonesBtn = document.createElement("button");
+      this.zonesBtn.type = "button";
+      this.zonesBtn.className = "pb-toggle-btn";
+      this.zonesBtn.setAttribute("aria-pressed", "false");
+      this.zonesBtn.textContent = "Zones: Off";
+      this.zonesBtn.addEventListener("click", function () {
+        self.showZones = !self.showZones;
+        self.svg.classList.toggle("pb-zones-on", self.showZones);
+        self.zonesBtn.setAttribute("aria-pressed", String(self.showZones));
+        self.zonesBtn.textContent = self.showZones ? "Zones: On" : "Zones: Off";
+      });
+      actions.appendChild(this.zonesBtn);
+
       bar.appendChild(meta);
       bar.appendChild(actions);
       this.container.appendChild(bar);
@@ -295,6 +322,7 @@
             if (p) { p.x = pt.x; p.y = pt.y; }
           }
           self.hasCustomMove = true;
+          self.arrowLayer.innerHTML = "";
           if (self.resetShapeBtn) self.resetShapeBtn.classList.remove("view-hidden");
         });
 
@@ -532,21 +560,34 @@
         else if (a.kind === "run") { colorName = "gold"; isDashed = true; }
         else if (a.kind === "press") { colorName = "red"; isDashed = true; }
       }
-      var lineAttrs = {
-        x1: (x1 + ux * startTrim).toFixed(2),
-        y1: (y1 + uy * startTrim).toFixed(2),
-        x2: (x2 - ux * endTrim).toFixed(2),
-        y2: (y2 - uy * endTrim).toFixed(2),
+      var tx1 = x1 + ux * startTrim;
+      var ty1 = y1 + uy * startTrim;
+      var tx2 = x2 - ux * endTrim;
+      var ty2 = y2 - uy * endTrim;
+      var commonAttrs = {
         stroke: ARROW_COLORS[colorName],
         "stroke-width": isDashed ? "0.8" : "0.88",
         "stroke-linecap": "round",
+        fill: "none",
         "marker-end": "url(#pb-arrow-" + colorName + "-" + self.instanceId + ")",
         class: "pb-arrow-line"
       };
       if (isDashed) {
-        lineAttrs["stroke-dasharray"] = "2.1 1.5";
+        commonAttrs["stroke-dasharray"] = "2.1 1.5";
       }
-      el("line", lineAttrs, self.arrowLayer);
+      if (typeof a.curve === "number" && a.curve !== 0) {
+        // Quadratic Bezier arc perpendicular to arrow direction
+        var cx = (tx1 + tx2) / 2 - uy * a.curve;
+        var cy = (ty1 + ty2) / 2 + ux * a.curve;
+        commonAttrs.d = "M " + tx1.toFixed(2) + " " + ty1.toFixed(2) + " Q " + cx.toFixed(2) + " " + cy.toFixed(2) + " " + tx2.toFixed(2) + " " + ty2.toFixed(2);
+        el("path", commonAttrs, self.arrowLayer);
+      } else {
+        commonAttrs.x1 = tx1.toFixed(2);
+        commonAttrs.y1 = ty1.toFixed(2);
+        commonAttrs.x2 = tx2.toFixed(2);
+        commonAttrs.y2 = ty2.toFixed(2);
+        el("line", commonAttrs, self.arrowLayer);
+      }
     });
   };
 

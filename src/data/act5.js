@@ -397,28 +397,28 @@ window.EPISODES = (window.EPISODES || []).concat([
       },
       {
         "heading": "Mourinho's Steel and Speed",
-        "text": "José Mourinho took modern pragmatism to the bank with Porto and Chelsea in the mid-2000s. His sides stayed compact, choked central lanes with fierce discipline, and struck like coiled springs the moment a pass went astray.",
+        "text": "José Mourinho won with Porto’s narrow diamond and Chelsea’s steel 4-3-3. Both sides held a tight {{mid-block}} and punished open grass behind advancing full-backs.",
         "formationId": "4-2-3-1",
         "arrows": [
           {
             "from": [
-              46,
+              44,
               34
             ],
             "to": [
-              68,
-              52
+              74,
+              16
             ],
             "kind": "pass"
           },
           {
             "from": [
-              68,
-              52
+              58,
+              13
             ],
             "to": [
               82,
-              40
+              16
             ],
             "kind": "run"
           }
@@ -431,29 +431,29 @@ window.EPISODES = (window.EPISODES || []).concat([
       {
         "heading": "The Old Lock Works One More Time",
         "text": "At Euro 2004, Otto Rehhagel reminded Europe that forgotten ideas still bite when nobody prepares for them.",
-        "formationId": "4-2-3-1",
+        "formationId": "catenaccio",
         "arrows": [
           {
             "from": [
-              64,
-              24
+              26,
+              32
             ],
             "to": [
-              72,
-              34
+              18,
+              32
             ],
-            "kind": "press"
+            "kind": "run"
           },
           {
             "from": [
-              64,
-              44
+              47,
+              41
             ],
             "to": [
-              72,
+              76,
               34
             ],
-            "kind": "press"
+            "kind": "pass"
           }
         ],
         "ball": [
@@ -584,7 +584,7 @@ window.EPISODES = (window.EPISODES || []).concat([
       },
       {
         "heading": "Spalletti's Vanishing Striker",
-        "text": "In 2006-07, Roma coach Luciano Spalletti ran out of fit centre-forwards and accidentally revived an old ghost.",
+        "text": "With zero fit strikers at Roma, Luciano Spalletti dropped Francesco Totti into a strikerless 4-6-0. Totti received on the {{half-turn}} while runners burst into the empty box.",
         "formationId": "4-2-3-1-press",
         "arrows": [
           {
@@ -617,7 +617,7 @@ window.EPISODES = (window.EPISODES || []).concat([
       },
       {
         "heading": "Klopp's Heavy-Metal Trap",
-        "text": "Jürgen Klopp took {{counter-pressing}} to a thrilling extreme at Borussia Dortmund.",
+        "text": "Jürgen Klopp pushed {{counter-pressing}} to the limit at Dortmund. Winning the ball within five seconds near the opponent box creates better chances than any playmaker.",
         "formationId": "4-2-3-1-press",
         "arrows": [
           {
@@ -742,14 +742,15 @@ window.EPISODES = (window.EPISODES || []).concat([
           "arrows": [
             {
               "from": [
-                64,
-                12
+                68,
+                24
               ],
               "to": [
-                56,
-                18
+                70,
+                11
               ],
-              "kind": "press"
+              "kind": "press",
+              "curve": 5
             }
           ]
         },
@@ -842,14 +843,15 @@ window.EPISODES = (window.EPISODES || []).concat([
           "arrows": [
             {
               "from": [
-                52,
-                11
+                56,
+                14
               ],
               "to": [
-                44,
-                17
+                51,
+                10
               ],
-              "kind": "press"
+              "kind": "press",
+              "curve": -4
             }
           ]
         },
@@ -1069,7 +1071,7 @@ window.EPISODES = (window.EPISODES || []).concat([
           {
             "label": "Everyone sprints straight back into your own penalty box",
             "correct": false,
-            "feedback": "That is a low block, useful when protecting a late lead, but it wastes the chance to steal the ball in the danger zone."
+            "feedback": "A deep block is a strong 90-minute match plan too, yet Klopp specifically trained instant five-second counter-pressing to punish disorganized turnovers."
           },
           {
             "label": "Three nearest teammates immediately jump the ball and block the short exit passes",
@@ -1083,7 +1085,8 @@ window.EPISODES = (window.EPISODES || []).concat([
       "title": "Why the best playmaker is a turnover",
       "paragraphs": [
         "Most fans think winning matches is all about threading impossible passes through a packed wall. Klopp looked at the problem backwards: when is a defence ever most disorganized? Exactly one second after it wins the ball and starts stepping forward.",
-        "If your forwards attack the {{half-space}} lanes the moment possession flips, you do not have to break down ten defenders. You catch five of them facing the wrong way."
+        "If your forwards attack the {{half-space}} lanes the moment possession flips, you do not have to break down ten defenders. You catch five of them facing the wrong way.",
+        "Behind every fierce press sits {{rest-defence}}: the holding midfielders and centre-backs who protect empty grass if one pass beats the first wave."
       ]
     },
     "compareFormationId": "4-2-3-1"
@@ -1129,31 +1132,31 @@ window.EPISODES = (window.EPISODES || []).concat([
       },
       {
         "heading": "The Phone Call That Flipped Real Madrid",
-        "text": "In May 2009, right before visiting Real Madrid, Guardiola called Lionel Messi into his office and moved him off the right wing.",
+        "text": "Guardiola moved Lionel Messi off the wing to play {{false-nine}} in the 2009 Clásico. Madrid’s centre-backs refused to follow, handing Barça a 6-2 win and total control.",
         "callout": "REAL MADRID 2 - 6 BARCELONA  |  MADRID 2009",
         "formationId": "4-3-3-false9",
         "arrows": [
           {
             "from": [
-              46,
+              74,
               34
             ],
             "to": [
-              68,
-              16
+              58,
+              34
             ],
-            "kind": "pass"
+            "kind": "run"
           },
           {
             "from": [
-              68,
-              16
+              58,
+              34
             ],
             "to": [
-              80,
-              26
+              78,
+              14
             ],
-            "kind": "run"
+            "kind": "pass"
           }
         ],
         "ball": [
@@ -1197,7 +1200,7 @@ window.EPISODES = (window.EPISODES || []).concat([
       },
       {
         "heading": "Spain's 4-6-0 Crown",
-        "text": "Spain carried the same blueprint onto the international stage, sweeping Euro 2008, the 2010 World Cup, and Euro 2012.",
+        "text": "Spain started the run at Euro 2008, carried {{positional-play}} through the 2010 World Cup, and went strikerless with 4-6-0 to win Euro 2012.",
         "formationId": "4-3-3-false9",
         "arrows": [
           {
@@ -1432,7 +1435,7 @@ window.EPISODES = (window.EPISODES || []).concat([
           "arrows": [
             {
               "from": [
-                74,
+                71,
                 34
               ],
               "to": [
@@ -1541,8 +1544,8 @@ window.EPISODES = (window.EPISODES || []).concat([
                 34
               ],
               "to": [
-                70,
-                34
+                78,
+                18
               ],
               "kind": "pass"
             }
@@ -1642,12 +1645,12 @@ window.EPISODES = (window.EPISODES || []).concat([
           "arrows": [
             {
               "from": [
-                80,
-                28
+                78,
+                18
               ],
               "to": [
                 92,
-                28
+                30
               ],
               "kind": "pass"
             }
@@ -1711,14 +1714,14 @@ window.EPISODES = (window.EPISODES || []).concat([
         "arrows": [
           {
             "from": [
-              24,
+              68,
               34
             ],
             "to": [
-              46,
+              84,
               34
             ],
-            "kind": "pass"
+            "kind": "run"
           }
         ],
         "ball": [
@@ -1762,29 +1765,30 @@ window.EPISODES = (window.EPISODES || []).concat([
       {
         "heading": "What Came Next in Munich",
         "text": "Even Barcelona's peak did not stay frozen forever. In the 2012-13 Champions League semifinal, Jupp Heynckes's Bayern Munich hammered Barça 7-0 over two legs.",
-        "formationId": "4-3-3-false9",
+        "formationId": "4-2-3-1-press",
         "arrows": [
           {
             "from": [
-              46,
+              63,
               34
             ],
             "to": [
-              68,
-              52
+              74,
+              34
             ],
-            "kind": "pass"
+            "kind": "press"
           },
           {
             "from": [
-              68,
-              52
+              64,
+              13
             ],
             "to": [
-              82,
-              40
+              76,
+              18
             ],
-            "kind": "run"
+            "kind": "press",
+            "curve": 4
           }
         ],
         "ball": [
@@ -1837,9 +1841,9 @@ window.EPISODES = (window.EPISODES || []).concat([
             "feedback": "Fun to picture, disastrous against modern passing triangles."
           },
           {
-            "label": "A faster, more vertical pressing evolution that keeps the ball smartly and punishes tired legs",
+            "label": "Compact low/mid-block counters or faster, more vertical pressing",
             "correct": true,
-            "feedback": "Exactly. Heynckes's Bayern beat Barcelona by evolving the style with greater physical power and sharper vertical breaks."
+            "feedback": "Exactly. Both Mourinho’s disciplined blocks (Inter 2010, Chelsea 2012) and Heynckes’s vertical Bayern (2013) proved possession teams are never unbeatable."
           },
           {
             "label": "Banning passes shorter than twenty metres",
@@ -1853,7 +1857,8 @@ window.EPISODES = (window.EPISODES || []).concat([
       "title": "Why the game never truly ends",
       "paragraphs": [
         "In 2007, Roberto Mancini joked that nothing tactically new was left in football, only better fitness. Six years later, teams were winning Europe without a classic number 9 and pressing in coordinated waves from the opening kick.",
-        "As long as eleven humans chase one ball across a giant patch of grass, space will stay scarce and imaginations will keep finding cracks. Every time somebody announces football is solved, a coach somewhere is already sharpening the next surprise."
+        "As long as eleven humans chase one ball across a giant patch of grass, space will stay scarce and imaginations will keep finding cracks. Every time somebody announces football is solved, a coach somewhere is already sharpening the next surprise.",
+        "Soon after 2013, the back three returned as a fluid 3-4-2-1 attacking structure: wing-backs pin the opposition back five while a compact double pivot guards rest defence."
       ]
     },
     "compareFormationId": "1-1-8"

@@ -143,22 +143,23 @@ window.EPISODES = (window.EPISODES || []).concat([
         "prompt": "If formations are just numbers on a TV graphic, why do coaches obsess over changing from a flat four to a diamond?",
         "options": [
           {
-            "label": "Different shapes change passing angles and which areas of the pitch you overload.",
+            "label": "Drop forwards back into midfield and defence to connect play.",
             "correct": true,
-            "feedback": "Spot on. Geometry decides where your extra player appears and which lane stays exposed."
+            "feedback": "Right. Adding layers turns wild dribbling charges into a connected team."
           },
           {
-            "label": "A diamond legally lets teams add a twelfth player during attacks.",
+            "label": "Keep all eight forwards hugging the touchlines to stay wide.",
             "correct": false,
-            "feedback": "Eleven players stay on the grass either way. The magic is how those eleven divide the space."
+            "feedback": "Spreading thin makes you even easier to pick off through the middle."
           },
           {
-            "label": "It confuses the referee into forgetting the offside rule.",
+            "label": "Ask the lone full-back to step up to halfway and kick every ball long.",
             "correct": false,
-            "feedback": "Referees track players, not whiteboard shapes. Opponents are the ones meant to lose their bearings."
+            "feedback": "Leaving zero cover behind him hands opponents a free run at the keeper."
           }
         ],
-        "id": "prologue-p1"
+        "id": "prologue-p1",
+        "formationId": "1-1-8"
       }
     ],
     "deepCut": {
@@ -240,7 +241,7 @@ window.EPISODES = (window.EPISODES || []).concat([
       },
       {
         "heading": "Scotland Starts Sharing",
-        "text": "On November 30, 1872, England met Scotland at Hamilton Crescent in Partick for the first international match.",
+        "text": "In 1872 Scotland played a 0-0 draw with England using a 2-2-6 short-passing game. Passing beat head-down dribbling by tiring English packs out.",
         "formationId": "2-3-5",
         "arrows": [
           {
@@ -756,7 +757,7 @@ window.EPISODES = (window.EPISODES || []).concat([
     "beats": [
       {
         "heading": "Bill McCracken Breaks the Game",
-        "text": "Before 1925, an attacker needed three defenders between himself and the goal line to stay onside.",
+        "text": "Newcastle full-back Bill McCracken exploited the old three-defender {{offside}} rule with a ruthless {{offside-trap}}. Goals vanished, so law-makers cut the requirement to two defenders in 1925.",
         "formationId": "2-3-5",
         "arrows": [
           {
@@ -1105,22 +1106,23 @@ window.EPISODES = (window.EPISODES || []).concat([
         "prompt": "What happened to the classic centre-half after the 1925 offside law change?",
         "options": [
           {
-            "label": "He dropped back into defence to guard the opposing striker directly.",
+            "label": "Pull the centre-half back between the full-backs to mark the striker.",
             "correct": true,
-            "feedback": "Right. That single backward step turned the old attacking hub into the modern centre-back."
+            "feedback": "Spot on. That third back created the W-M and shut down the 1925 goal flood."
           },
           {
-            "label": "He moved forward to play as a second goalkeeper.",
+            "label": "Push the two full-backs higher to keep playing the old offside trap.",
             "correct": false,
-            "feedback": "Rules only let one player handle the ball. He stayed outfield as the third defender."
+            "feedback": "With only two defenders needed for offside, one timed run breaks the line every time."
           },
           {
-            "label": "He drifted out to the touchline to take long throw-ins.",
+            "label": "Move both inside forwards out to the touchlines to stretch play.",
             "correct": false,
-            "feedback": "He moved straight down the middle to plug the giant gap created by the new offside line."
+            "feedback": "That opens an even bigger lane right through the centre of midfield."
           }
         ],
-        "id": "ch03-p1"
+        "id": "ch03-p1",
+        "formationId": "wm"
       }
     ],
     "deepCut": {

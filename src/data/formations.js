@@ -579,7 +579,7 @@ window.FORMATIONS = {
         "label": "False nine",
         "x": 58,
         "y": 34,
-        "duty": "Drops deep into midfield, leaving a hole where the striker should be (e.g. Matthias the centre-forward)."
+        "duty": "Drops deep into midfield, leaving a hole where the striker should be (e.g. Matthias Sindelar)."
       },
       {
         "id": "ir",
@@ -923,7 +923,7 @@ window.FORMATIONS = {
         "label": "Libero",
         "x": 16,
         "y": 34,
-        "duty": "Free sweeper (Armando the libero). Reads danger behind the line and clears loose balls."
+        "duty": "Free sweeper behind the line. Reads danger and clears loose balls (e.g. Armando Picchi)."
       },
       {
         "id": "lb",
@@ -931,7 +931,7 @@ window.FORMATIONS = {
         "label": "Left back",
         "x": 35,
         "y": 11,
-        "duty": "Left full-back who bursts forward like a winger on counters (e.g. Giacinto the left-back)."
+        "duty": "Left full-back who bursts forward like a winger on counters while the other defenders tuck in (e.g. Giacinto Facchetti)."
       },
       {
         "id": "cb",
@@ -1187,7 +1187,7 @@ window.FORMATIONS = {
         "label": "Roam forward",
         "x": 64,
         "y": 34,
-        "duty": "Roams everywhere to drag markers into chaos (e.g. Johan the roaming forward)."
+        "duty": "Roams everywhere to drag markers into chaos (e.g. Johan Cruyff)."
       },
       {
         "id": "rw",
@@ -1231,7 +1231,7 @@ window.FORMATIONS = {
         "label": "Left CB",
         "x": 33,
         "y": 27,
-        "duty": "Raises his arm and pushes the whole defence up (e.g. Franco the left centre-back)."
+        "duty": "Commands the high line and raises his arm to spring the offside trap (e.g. Franco Baresi)."
       },
       {
         "id": "rcb",
@@ -1421,9 +1421,9 @@ window.FORMATIONS = {
         "id": "lb",
         "role": "LB",
         "label": "Left back",
-        "x": 25,
+        "x": 24,
         "y": 11,
-        "duty": "Overlaps outside the tucked-in winger."
+        "duty": "Holds slightly deeper to form a back three when the right-back advances."
       },
       {
         "id": "lcb",
@@ -1445,31 +1445,31 @@ window.FORMATIONS = {
         "id": "rb",
         "role": "RB",
         "label": "Right back",
-        "x": 25,
+        "x": 27,
         "y": 57,
-        "duty": "Times runs up the right flank."
+        "duty": "Overlaps higher on the right flank while the left-back balances rest defence."
       },
       {
         "id": "ldm",
         "role": "DM",
         "label": "Destroyer",
-        "x": 38,
-        "y": 25,
+        "x": 37,
+        "y": 27,
         "duty": "Wins possession and covers full-backs."
       },
       {
         "id": "rdm",
         "role": "DM",
         "label": "Passer",
-        "x": 38,
-        "y": 43,
+        "x": 41,
+        "y": 41,
         "duty": "Turns pressure into clean forward passes."
       },
       {
         "id": "lam",
         "role": "LAM",
         "label": "Left AM",
-        "x": 58,
+        "x": 54,
         "y": 13,
         "duty": "Cuts inside to create space for the left-back."
       },
@@ -1477,15 +1477,15 @@ window.FORMATIONS = {
         "id": "cam",
         "role": "CAM",
         "label": "Number 10",
-        "x": 59,
+        "x": 56,
         "y": 34,
-        "duty": "Lives in the pocket between enemy midfield and defence."
+        "duty": "Lives in the pocket in possession, then screens the opposing pivot or joins the striker in a 4-4-2 mid-block."
       },
       {
         "id": "ram",
         "role": "RAM",
         "label": "Right AM",
-        "x": 58,
+        "x": 54,
         "y": 55,
         "duty": "Links with the striker and attacks the far post."
       },
@@ -1578,8 +1578,8 @@ window.FORMATIONS = {
         "role": "LW",
         "label": "Left wing",
         "x": 75,
-        "y": 15,
-        "duty": "Darts diagonally toward goal as the false nine drops (e.g. David Villa)."
+        "y": 10,
+        "duty": "Pins the right-back wide left to hold width while the left-back tucks in, then darts diagonally behind the line (e.g. David Villa)."
       },
       {
         "id": "cf",
@@ -1587,7 +1587,7 @@ window.FORMATIONS = {
         "label": "False nine",
         "x": 62,
         "y": 34,
-        "duty": "Drops deep to create a 4v3 midfield overload, then slices through (e.g. Lionel the false nine)."
+        "duty": "Drops deep to create a 4v3 midfield overload, then slices through (e.g. Lionel Messi)."
       },
       {
         "id": "rw",

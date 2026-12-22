@@ -2318,6 +2318,38 @@ html, body, .sidebar, .modal-panel {
   border-color: var(--accent);
   color: var(--accent-ink);
 }
+
+/* === Positional Play Zones Overlay === */
+.pb-zones-layer {
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s var(--ease);
+}
+
+.pb-svg.pb-zones-on .pb-zones-layer {
+  opacity: 1;
+}
+
+.pb-zone-line {
+  stroke: rgba(245, 179, 1, 0.55);
+  stroke-width: 0.38;
+  stroke-dasharray: 1.6 1.4;
+}
+
+.pb-zone-label {
+  font-family: var(--font-mono);
+  font-size: 1.45px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  fill: rgba(245, 179, 1, 0.65);
+}
+
+.pb-toolbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex: 0 0 auto;
+}
 </style>
 </head>
 <body>
@@ -3115,7 +3147,7 @@ window.FORMATIONS = {
         "label": "False nine",
         "x": 58,
         "y": 34,
-        "duty": "Drops deep into midfield, leaving a hole where the striker should be (e.g. Matthias the centre-forward)."
+        "duty": "Drops deep into midfield, leaving a hole where the striker should be (e.g. Matthias Sindelar)."
       },
       {
         "id": "ir",
@@ -3459,7 +3491,7 @@ window.FORMATIONS = {
         "label": "Libero",
         "x": 16,
         "y": 34,
-        "duty": "Free sweeper (Armando the libero). Reads danger behind the line and clears loose balls."
+        "duty": "Free sweeper behind the line. Reads danger and clears loose balls (e.g. Armando Picchi)."
       },
       {
         "id": "lb",
@@ -3467,7 +3499,7 @@ window.FORMATIONS = {
         "label": "Left back",
         "x": 35,
         "y": 11,
-        "duty": "Left full-back who bursts forward like a winger on counters (e.g. Giacinto the left-back)."
+        "duty": "Left full-back who bursts forward like a winger on counters while the other defenders tuck in (e.g. Giacinto Facchetti)."
       },
       {
         "id": "cb",
@@ -3723,7 +3755,7 @@ window.FORMATIONS = {
         "label": "Roam forward",
         "x": 64,
         "y": 34,
-        "duty": "Roams everywhere to drag markers into chaos (e.g. Johan the roaming forward)."
+        "duty": "Roams everywhere to drag markers into chaos (e.g. Johan Cruyff)."
       },
       {
         "id": "rw",
@@ -3767,7 +3799,7 @@ window.FORMATIONS = {
         "label": "Left CB",
         "x": 33,
         "y": 27,
-        "duty": "Raises his arm and pushes the whole defence up (e.g. Franco the left centre-back)."
+        "duty": "Commands the high line and raises his arm to spring the offside trap (e.g. Franco Baresi)."
       },
       {
         "id": "rcb",
@@ -3957,9 +3989,9 @@ window.FORMATIONS = {
         "id": "lb",
         "role": "LB",
         "label": "Left back",
-        "x": 25,
+        "x": 24,
         "y": 11,
-        "duty": "Overlaps outside the tucked-in winger."
+        "duty": "Holds slightly deeper to form a back three when the right-back advances."
       },
       {
         "id": "lcb",
@@ -3981,31 +4013,31 @@ window.FORMATIONS = {
         "id": "rb",
         "role": "RB",
         "label": "Right back",
-        "x": 25,
+        "x": 27,
         "y": 57,
-        "duty": "Times runs up the right flank."
+        "duty": "Overlaps higher on the right flank while the left-back balances rest defence."
       },
       {
         "id": "ldm",
         "role": "DM",
         "label": "Destroyer",
-        "x": 38,
-        "y": 25,
+        "x": 37,
+        "y": 27,
         "duty": "Wins possession and covers full-backs."
       },
       {
         "id": "rdm",
         "role": "DM",
         "label": "Passer",
-        "x": 38,
-        "y": 43,
+        "x": 41,
+        "y": 41,
         "duty": "Turns pressure into clean forward passes."
       },
       {
         "id": "lam",
         "role": "LAM",
         "label": "Left AM",
-        "x": 58,
+        "x": 54,
         "y": 13,
         "duty": "Cuts inside to create space for the left-back."
       },
@@ -4013,15 +4045,15 @@ window.FORMATIONS = {
         "id": "cam",
         "role": "CAM",
         "label": "Number 10",
-        "x": 59,
+        "x": 56,
         "y": 34,
-        "duty": "Lives in the pocket between enemy midfield and defence."
+        "duty": "Lives in the pocket in possession, then screens the opposing pivot or joins the striker in a 4-4-2 mid-block."
       },
       {
         "id": "ram",
         "role": "RAM",
         "label": "Right AM",
-        "x": 58,
+        "x": 54,
         "y": 55,
         "duty": "Links with the striker and attacks the far post."
       },
@@ -4114,8 +4146,8 @@ window.FORMATIONS = {
         "role": "LW",
         "label": "Left wing",
         "x": 75,
-        "y": 15,
-        "duty": "Darts diagonally toward goal as the false nine drops (e.g. David Villa)."
+        "y": 10,
+        "duty": "Pins the right-back wide left to hold width while the left-back tucks in, then darts diagonally behind the line (e.g. David Villa)."
       },
       {
         "id": "cf",
@@ -4123,7 +4155,7 @@ window.FORMATIONS = {
         "label": "False nine",
         "x": 62,
         "y": 34,
-        "duty": "Drops deep to create a 4v3 midfield overload, then slices through (e.g. Lionel the false nine)."
+        "duty": "Drops deep to create a 4v3 midfield overload, then slices through (e.g. Lionel Messi)."
       },
       {
         "id": "rw",
@@ -4369,6 +4401,31 @@ window.GLOSSARY = {
     term: "Tiki-taka",
     short: "Quick, short passing built to keep the ball and pull opponents apart.",
     detail: "Popularized by Barcelona and Spain around 2008 to 2012. At its sharpest, short passes tire rivals mentally and open sudden killing lanes."
+  },
+  "positional-play": {
+    term: "Positional play",
+    short: "Using short passes to move opponents and find a free teammate in space.",
+    detail: "Called juego de posición in Spain. Unlike passing just to keep the ball, positional play stations players across width, depth, and half-spaces to provoke one opponent to step out."
+  },
+  "third-man-run": {
+    term: "Third-man run",
+    short: "Passing to a pinned teammate who lays it off for a third player running forward.",
+    detail: "Because defenders stare at the ball and its receiver, the third player arrives facing goal in open grass. It is the cleanest way to break a press."
+  },
+  "rest-defence": {
+    term: "Rest defence",
+    short: "The defenders and holding players you keep positioned behind the ball while attacking.",
+    detail: "Strong rest defence stops counterattacks before they start by marking enemy strikers and covering open transition lanes while teammates push forward."
+  },
+  "mid-block": {
+    term: "Mid-block",
+    short: "Defending compactly near the halfway line instead of deep in your box or high upfield.",
+    detail: "A mid-block invites opponents into wide zones, denies space between the lines, and lets you break fast into the grass left behind advancing full-backs."
+  },
+  "compactness": {
+    term: "Compactness",
+    short: "Keeping short vertical and horizontal gaps between your lines without the ball.",
+    detail: "When defenders, midfielders, and forwards stay close together, opponents cannot slip passes through the middle and must kick wide or backward."
   }
 };
 
@@ -4519,22 +4576,23 @@ window.EPISODES = (window.EPISODES || []).concat([
         "prompt": "If formations are just numbers on a TV graphic, why do coaches obsess over changing from a flat four to a diamond?",
         "options": [
           {
-            "label": "Different shapes change passing angles and which areas of the pitch you overload.",
+            "label": "Drop forwards back into midfield and defence to connect play.",
             "correct": true,
-            "feedback": "Spot on. Geometry decides where your extra player appears and which lane stays exposed."
+            "feedback": "Right. Adding layers turns wild dribbling charges into a connected team."
           },
           {
-            "label": "A diamond legally lets teams add a twelfth player during attacks.",
+            "label": "Keep all eight forwards hugging the touchlines to stay wide.",
             "correct": false,
-            "feedback": "Eleven players stay on the grass either way. The magic is how those eleven divide the space."
+            "feedback": "Spreading thin makes you even easier to pick off through the middle."
           },
           {
-            "label": "It confuses the referee into forgetting the offside rule.",
+            "label": "Ask the lone full-back to step up to halfway and kick every ball long.",
             "correct": false,
-            "feedback": "Referees track players, not whiteboard shapes. Opponents are the ones meant to lose their bearings."
+            "feedback": "Leaving zero cover behind him hands opponents a free run at the keeper."
           }
         ],
-        "id": "prologue-p1"
+        "id": "prologue-p1",
+        "formationId": "1-1-8"
       }
     ],
     "deepCut": {
@@ -4616,7 +4674,7 @@ window.EPISODES = (window.EPISODES || []).concat([
       },
       {
         "heading": "Scotland Starts Sharing",
-        "text": "On November 30, 1872, England met Scotland at Hamilton Crescent in Partick for the first international match.",
+        "text": "In 1872 Scotland played a 0-0 draw with England using a 2-2-6 short-passing game. Passing beat head-down dribbling by tiring English packs out.",
         "formationId": "2-3-5",
         "arrows": [
           {
@@ -5132,7 +5190,7 @@ window.EPISODES = (window.EPISODES || []).concat([
     "beats": [
       {
         "heading": "Bill McCracken Breaks the Game",
-        "text": "Before 1925, an attacker needed three defenders between himself and the goal line to stay onside.",
+        "text": "Newcastle full-back Bill McCracken exploited the old three-defender {{offside}} rule with a ruthless {{offside-trap}}. Goals vanished, so law-makers cut the requirement to two defenders in 1925.",
         "formationId": "2-3-5",
         "arrows": [
           {
@@ -5481,22 +5539,23 @@ window.EPISODES = (window.EPISODES || []).concat([
         "prompt": "What happened to the classic centre-half after the 1925 offside law change?",
         "options": [
           {
-            "label": "He dropped back into defence to guard the opposing striker directly.",
+            "label": "Pull the centre-half back between the full-backs to mark the striker.",
             "correct": true,
-            "feedback": "Right. That single backward step turned the old attacking hub into the modern centre-back."
+            "feedback": "Spot on. That third back created the W-M and shut down the 1925 goal flood."
           },
           {
-            "label": "He moved forward to play as a second goalkeeper.",
+            "label": "Push the two full-backs higher to keep playing the old offside trap.",
             "correct": false,
-            "feedback": "Rules only let one player handle the ball. He stayed outfield as the third defender."
+            "feedback": "With only two defenders needed for offside, one timed run breaks the line every time."
           },
           {
-            "label": "He drifted out to the touchline to take long throw-ins.",
+            "label": "Move both inside forwards out to the touchlines to stretch play.",
             "correct": false,
-            "feedback": "He moved straight down the middle to plug the giant gap created by the new offside line."
+            "feedback": "That opens an even bigger lane right through the centre of midfield."
           }
         ],
-        "id": "ch03-p1"
+        "id": "ch03-p1",
+        "formationId": "wm"
       }
     ],
     "deepCut": {
@@ -6515,22 +6574,23 @@ window.EPISODES = (window.EPISODES || []).concat([
         "prompt": "What dilemma did Nándor Hidegkuti force onto England's centre-half Harry Johnston at Wembley?",
         "options": [
           {
-            "label": "Follow him deep and leave a giant hole, or stay back and let him dictate play unmarked.",
+            "label": "Hold your line so the centre-half protects the box while midfielders screen Hidegkuti.",
             "correct": true,
-            "feedback": "Dead on. Either decision cracked England's W-M open, and Puskas and Kocsis feasted on the space."
+            "feedback": "Sharp. Protecting the central zone stops the inside forwards bursting into space."
           },
           {
-            "label": "Choose whether to take throw-ins or corners for Hungary.",
+            "label": "Follow Hidegkuti deep and leave a gap behind for Puskás and Kocsis.",
             "correct": false,
-            "feedback": "His movement pulled the entire centre of England's defence apart."
+            "feedback": "That is exactly the trap Hungary laid at Wembley."
           },
           {
-            "label": "Switch jerseys at halftime to confuse the crowd.",
+            "label": "Order both full-backs to pinch inside permanently beside the stopper.",
             "correct": false,
-            "feedback": "Shirt numbers stayed the same. Hidegkuti simply refused to stand where a number nine belonged."
+            "feedback": "That leaves the entire flanks wide open for Hungary to switch play."
           }
         ],
-        "id": "ch06-p1"
+        "id": "ch06-p1",
+        "formationId": "mm"
       },
       {
         "prompt": "Which teammate dropped deeper to let József Bozsik push forward as Hungary's playmaker?",
@@ -6665,31 +6725,20 @@ window.EPISODES = (window.EPISODES || []).concat([
       },
       {
         "heading": "Zagallo Does the Dirty Work",
-        "text": "A 4-2-4 looks suicidal if four forwards refuse to defend.",
+        "text": "A 4-2-4 looks suicidal if four forwards refuse to defend. Mário Zagallo tucked inside on the left to become a third midfielder, turning Brazil into a fluid 4-3-3 without the ball.",
         "callout": "BRAZIL 5 - 2 SWEDEN  |  STOCKHOLM 1958",
-        "formationId": "4-2-4",
+        "formationId": "4-3-3",
         "arrows": [
           {
             "from": [
-              64,
-              24
+              65,
+              12
             ],
             "to": [
-              72,
-              34
+              48,
+              20
             ],
-            "kind": "press"
-          },
-          {
-            "from": [
-              64,
-              44
-            ],
-            "to": [
-              72,
-              34
-            ],
-            "kind": "press"
+            "kind": "run"
           }
         ],
         "ball": [
@@ -6972,7 +7021,7 @@ window.EPISODES = (window.EPISODES || []).concat([
     "beats": [
       {
         "heading": "Tea at Five and Long Kicks",
-        "text": "In March 1960, Helenio Herrera stood at Birmingham Airport after his Barcelona side battered Wolves 9-2 on aggregate. He told reporters that English clubs played with huge strength and zero modern method.",
+        "text": "Stan Cullis won three English league titles with Wolves using fierce direct football before Barcelona exposed it 9-2 in 1960. Speed and toughness overwhelmed domestic rivals, yet dry continental turf punished blind long balls.",
         "formationId": "wm",
         "arrows": [
           {
@@ -7093,9 +7142,33 @@ window.EPISODES = (window.EPISODES || []).concat([
       },
       {
         "heading": "Alf Ramsey and the Wingless Wonders",
-        "text": "Alf Ramsey proved English pragmatism could win the biggest prize. At Ipswich in 1962 he used a skewed 4-2-4, letting right winger Roy Stephenson stay wide while Jimmy Leadbetter tucked deep on the left.",
+        "text": "Alf Ramsey won the 1962 title at Ipswich with an asymmetric 4-2-4. For England in 1966 he ditched wingers completely, packing central midfield in a diamond while overlapping full-backs gave width.",
         "callout": "ENGLAND 4 - 2 WEST GERMANY  |  WEMBLEY 1966",
-        "formationId": "4-4-2-diamond"
+        "formationId": "4-4-2-diamond",
+        "arrows": [
+          {
+            "from": [
+              26,
+              11
+            ],
+            "to": [
+              58,
+              10
+            ],
+            "kind": "run"
+          },
+          {
+            "from": [
+              26,
+              57
+            ],
+            "to": [
+              58,
+              58
+            ],
+            "kind": "run"
+          }
+        ]
       }
     ],
     "puzzles": [
@@ -7149,7 +7222,8 @@ window.EPISODES = (window.EPISODES || []).concat([
         "On dry European grass against rested technicians, the magic faded fast. Reep's charts still survived inside English coaching manuals for decades because long balls looked simple, cheap to drill, and comforting whenever a team panicked."
       ]
     },
-    "unlockFormation": "4-4-2-diamond"
+    "unlockFormation": "4-4-2-diamond",
+    "compareFormationId": "wm"
   },
   {
     "id": "ch09",
@@ -7399,21 +7473,22 @@ window.EPISODES = (window.EPISODES || []).concat([
         "prompt": "An opponent keeps pulling your best defender out of position by dragging him into midfield. What Maslov idea fixes this?",
         "options": [
           {
-            "label": "Take off a midfielder and add a second goalkeeper",
+            "label": "Drop the back four five yards deeper and keep strict man-marking.",
             "correct": false,
-            "feedback": "Football laws only allow one keeper, so you would just play short-handed."
+            "feedback": "Dropping deeper just gives the opponent extra time to pick a killer pass."
           },
           {
-            "label": "Tell your defender to follow the striker all the way to the corner flag",
+            "label": "Swap your fastest forward into defence to chase the roaming attacker.",
             "correct": false,
-            "feedback": "That opens a massive empty lane directly in front of your goal."
+            "feedback": "You sacrifice attacking threat and still leave holes in your shape."
           },
           {
-            "label": "Switch to zonal marking so each defender protects a patch of grass and hands runners off",
+            "label": "Switch to zonal marking so each defender guards grass and hands runners off.",
             "correct": true,
             "feedback": "Spot on. Defending space instead of chasing one shirt keeps your back line intact."
           }
-        ]
+        ],
+        "formationId": "4-4-2-press"
       }
     ],
     "deepCut": {
@@ -7499,30 +7574,30 @@ window.EPISODES = (window.EPISODES || []).concat([
         "arrows": [
           {
             "from": [
-              46,
-              34
+              35,
+              11
             ],
             "to": [
-              68,
-              52
+              72,
+              12
             ],
-            "kind": "pass"
+            "kind": "run"
           },
           {
             "from": [
-              68,
-              52
+              47,
+              41
             ],
             "to": [
-              82,
-              40
+              69,
+              14
             ],
-            "kind": "run"
+            "kind": "pass"
           }
         ],
         "ball": [
-          68,
-          52
+          47,
+          41
         ]
       },
       {
@@ -7587,12 +7662,12 @@ window.EPISODES = (window.EPISODES || []).concat([
               "y": 12
             },
             {
-              "id": "lcb",
+              "id": "cb",
               "x": 30,
               "y": 24
             },
             {
-              "id": "rcb",
+              "id": "rb",
               "x": 30,
               "y": 44
             },
@@ -7667,12 +7742,12 @@ window.EPISODES = (window.EPISODES || []).concat([
               "y": 11
             },
             {
-              "id": "lcb",
+              "id": "cb",
               "x": 28,
               "y": 25
             },
             {
-              "id": "rcb",
+              "id": "rb",
               "x": 28,
               "y": 43
             },
@@ -7747,12 +7822,12 @@ window.EPISODES = (window.EPISODES || []).concat([
               "y": 10
             },
             {
-              "id": "lcb",
+              "id": "cb",
               "x": 29,
               "y": 25
             },
             {
-              "id": "rcb",
+              "id": "rb",
               "x": 29,
               "y": 43
             },
@@ -7838,12 +7913,12 @@ window.EPISODES = (window.EPISODES || []).concat([
               "y": 14
             },
             {
-              "id": "lcb",
+              "id": "cb",
               "x": 34,
               "y": 25
             },
             {
-              "id": "rcb",
+              "id": "rb",
               "x": 34,
               "y": 43
             },
@@ -7858,9 +7933,9 @@ window.EPISODES = (window.EPISODES || []).concat([
               "y": 36
             },
             {
-              "id": "cf",
-              "x": 82,
-              "y": 37
+              "id": "ss",
+              "x": 80,
+              "y": 24
             }
           ],
           "arrows": [
@@ -8070,21 +8145,22 @@ window.EPISODES = (window.EPISODES || []).concat([
         "prompt": "In 1962 Brazil dropped Mário Zagallo deeper off the left wing. What did that tweak fix?",
         "options": [
           {
-            "label": "It let Brazil remove their goalkeeper during corner kicks.",
+            "label": "Mark every opponent player individually with zero cover behind.",
             "correct": false,
-            "feedback": "Even Brazil kept Gilmar firmly in goal."
+            "feedback": "One dribble beats the whole line when nobody covers space behind."
           },
           {
-            "label": "It added an extra midfielder without losing attacking balance when Garrincha stayed high.",
+            "label": "Add a disciplined midfielder to win duels and shield the front line.",
             "correct": true,
-            "feedback": "Correct. A two-man midfield got stretched easily, so Zagallo's tracking created a rock-solid 4-3-3 spine."
+            "feedback": "Correct. Balance lets creative forwards attack without getting caught on the break."
           },
           {
-            "label": "It copied catenaccio by placing a permanent sweeper behind both centre-backs.",
+            "label": "Push wingers higher and ask your midfielders to stay wide.",
             "correct": false,
-            "feedback": "Brazil stayed with a flat back four instead of a libero."
+            "feedback": "Stretching wide leaves the central corridor wide open on turnovers."
           }
-        ]
+        ],
+        "formationId": "4-3-3"
       }
     ],
     "deepCut": {
@@ -9229,7 +9305,7 @@ window.EPISODES = (window.EPISODES || []).concat([
       },
       {
         "heading": "Revie, Clough, and British Glory",
-        "text": "The seventies and early eighties belonged to English clubs in Europe.",
+        "text": "The seventies belonged to smart English pragmatism: Don Revie built tough Leeds, Brian Clough won back-to-back European Cups at Forest with crisp passing, and Bob Paisley dominated Europe from Liverpool’s boot room.",
         "formationId": "4-3-3",
         "arrows": [
           {
@@ -9428,30 +9504,30 @@ window.EPISODES = (window.EPISODES || []).concat([
       },
       {
         "heading": "Beckenbauer Finishes the Job",
-        "text": "Four years later in Italy, Franz Beckenbauer used the exact same 3-5-2 blueprint to win the 1990 World Cup.",
+        "text": "A {{wing-back}} owns an entire touchline, dropping into a back five without the ball and pinning wide to create a 3-2-5 in attack. The weak spot opens behind him on a quick {{switch-of-play}}.",
         "formationId": "3-5-2",
         "arrows": [
           {
             "from": [
-              46,
-              34
+              44,
+              9
             ],
             "to": [
               68,
-              52
+              9
             ],
-            "kind": "pass"
+            "kind": "run"
           },
           {
             "from": [
-              68,
-              52
+              26,
+              46
             ],
             "to": [
-              82,
-              40
+              66,
+              12
             ],
-            "kind": "run"
+            "kind": "pass"
           }
         ],
         "ball": [
@@ -9544,7 +9620,217 @@ window.EPISODES = (window.EPISODES || []).concat([
         "Once wing-backs learned to defend wide and attack like wingers, the back three stopped looking dusty and old-fashioned. Whenever teams face two dangerous strikers today, the three-man wall quietly sneaks straight back onto the chalkboard."
       ]
     },
-    "compareFormationId": "4-4-2-press"
+    "compareFormationId": "4-4-2-press",
+    "replay": {
+      "title": "Back Three Morph: 5-3-2 to 3-2-5",
+      "caption": "Watch wing-backs drop into a compact back five, then fly high to pin opponents wide.",
+      "formationId": "3-5-2",
+      "steps": [
+        {
+          "label": "1. Defending as a back five",
+          "caption": "Without the ball, both wing-backs drop level with the centre-backs to protect the entire box width.",
+          "ball": [
+            68,
+            34
+          ],
+          "home": [
+            {
+              "id": "lwb",
+              "x": 26,
+              "y": 10
+            },
+            {
+              "id": "rwb",
+              "x": 26,
+              "y": 58
+            },
+            {
+              "id": "lcm",
+              "x": 46,
+              "y": 20
+            },
+            {
+              "id": "rcm",
+              "x": 46,
+              "y": 48
+            }
+          ],
+          "opponent": [
+            {
+              "role": "LW",
+              "x": 64,
+              "y": 12
+            },
+            {
+              "role": "ST",
+              "x": 68,
+              "y": 34
+            },
+            {
+              "role": "RW",
+              "x": 64,
+              "y": 56
+            }
+          ],
+          "arrows": [
+            {
+              "from": [
+                44,
+                9
+              ],
+              "to": [
+                26,
+                10
+              ],
+              "kind": "run"
+            },
+            {
+              "from": [
+                44,
+                59
+              ],
+              "to": [
+                26,
+                58
+              ],
+              "kind": "run"
+            }
+          ]
+        },
+        {
+          "label": "2. Attacking as a 3-2-5",
+          "caption": "In possession, wing-backs race high to pin the opponent back line while the spare centre-back keeps rest defence.",
+          "ball": [
+            42,
+            34
+          ],
+          "home": [
+            {
+              "id": "sw",
+              "x": 24,
+              "y": 34
+            },
+            {
+              "id": "lwb",
+              "x": 68,
+              "y": 9
+            },
+            {
+              "id": "rwb",
+              "x": 68,
+              "y": 59
+            },
+            {
+              "id": "lcm",
+              "x": 46,
+              "y": 24
+            },
+            {
+              "id": "rcm",
+              "x": 46,
+              "y": 44
+            }
+          ],
+          "opponent": [
+            {
+              "role": "LB",
+              "x": 76,
+              "y": 12
+            },
+            {
+              "role": "CB",
+              "x": 78,
+              "y": 34
+            },
+            {
+              "role": "RB",
+              "x": 76,
+              "y": 56
+            }
+          ],
+          "arrows": [
+            {
+              "from": [
+                42,
+                34
+              ],
+              "to": [
+                68,
+                9
+              ],
+              "kind": "pass"
+            },
+            {
+              "from": [
+                44,
+                59
+              ],
+              "to": [
+                68,
+                59
+              ],
+              "kind": "run"
+            }
+          ]
+        },
+        {
+          "label": "3. The switch-of-play danger",
+          "caption": "If possession turns over while both wing-backs are high, one fast diagonal switch attacks empty grass behind them.",
+          "ball": [
+            72,
+            56
+          ],
+          "home": [
+            {
+              "id": "lwb",
+              "x": 68,
+              "y": 9
+            },
+            {
+              "id": "rwb",
+              "x": 68,
+              "y": 59
+            },
+            {
+              "id": "lcb",
+              "x": 28,
+              "y": 20
+            },
+            {
+              "id": "rcb",
+              "x": 28,
+              "y": 48
+            }
+          ],
+          "opponent": [
+            {
+              "role": "CM",
+              "x": 44,
+              "y": 24
+            },
+            {
+              "role": "RW",
+              "x": 68,
+              "y": 56
+            }
+          ],
+          "arrows": [
+            {
+              "from": [
+                44,
+                24
+              ],
+              "to": [
+                72,
+                56
+              ],
+              "kind": "pass",
+              "curve": -6
+            }
+          ]
+        }
+      ]
+    }
   }
 ]);
 
@@ -9949,28 +10235,28 @@ window.EPISODES = (window.EPISODES || []).concat([
       },
       {
         "heading": "Mourinho's Steel and Speed",
-        "text": "José Mourinho took modern pragmatism to the bank with Porto and Chelsea in the mid-2000s. His sides stayed compact, choked central lanes with fierce discipline, and struck like coiled springs the moment a pass went astray.",
+        "text": "José Mourinho won with Porto’s narrow diamond and Chelsea’s steel 4-3-3. Both sides held a tight {{mid-block}} and punished open grass behind advancing full-backs.",
         "formationId": "4-2-3-1",
         "arrows": [
           {
             "from": [
-              46,
+              44,
               34
             ],
             "to": [
-              68,
-              52
+              74,
+              16
             ],
             "kind": "pass"
           },
           {
             "from": [
-              68,
-              52
+              58,
+              13
             ],
             "to": [
               82,
-              40
+              16
             ],
             "kind": "run"
           }
@@ -9983,29 +10269,29 @@ window.EPISODES = (window.EPISODES || []).concat([
       {
         "heading": "The Old Lock Works One More Time",
         "text": "At Euro 2004, Otto Rehhagel reminded Europe that forgotten ideas still bite when nobody prepares for them.",
-        "formationId": "4-2-3-1",
+        "formationId": "catenaccio",
         "arrows": [
           {
             "from": [
-              64,
-              24
+              26,
+              32
             ],
             "to": [
-              72,
-              34
+              18,
+              32
             ],
-            "kind": "press"
+            "kind": "run"
           },
           {
             "from": [
-              64,
-              44
+              47,
+              41
             ],
             "to": [
-              72,
+              76,
               34
             ],
-            "kind": "press"
+            "kind": "pass"
           }
         ],
         "ball": [
@@ -10136,7 +10422,7 @@ window.EPISODES = (window.EPISODES || []).concat([
       },
       {
         "heading": "Spalletti's Vanishing Striker",
-        "text": "In 2006-07, Roma coach Luciano Spalletti ran out of fit centre-forwards and accidentally revived an old ghost.",
+        "text": "With zero fit strikers at Roma, Luciano Spalletti dropped Francesco Totti into a strikerless 4-6-0. Totti received on the {{half-turn}} while runners burst into the empty box.",
         "formationId": "4-2-3-1-press",
         "arrows": [
           {
@@ -10169,7 +10455,7 @@ window.EPISODES = (window.EPISODES || []).concat([
       },
       {
         "heading": "Klopp's Heavy-Metal Trap",
-        "text": "Jürgen Klopp took {{counter-pressing}} to a thrilling extreme at Borussia Dortmund.",
+        "text": "Jürgen Klopp pushed {{counter-pressing}} to the limit at Dortmund. Winning the ball within five seconds near the opponent box creates better chances than any playmaker.",
         "formationId": "4-2-3-1-press",
         "arrows": [
           {
@@ -10294,14 +10580,15 @@ window.EPISODES = (window.EPISODES || []).concat([
           "arrows": [
             {
               "from": [
-                64,
-                12
+                68,
+                24
               ],
               "to": [
-                56,
-                18
+                70,
+                11
               ],
-              "kind": "press"
+              "kind": "press",
+              "curve": 5
             }
           ]
         },
@@ -10394,14 +10681,15 @@ window.EPISODES = (window.EPISODES || []).concat([
           "arrows": [
             {
               "from": [
-                52,
-                11
+                56,
+                14
               ],
               "to": [
-                44,
-                17
+                51,
+                10
               ],
-              "kind": "press"
+              "kind": "press",
+              "curve": -4
             }
           ]
         },
@@ -10621,7 +10909,7 @@ window.EPISODES = (window.EPISODES || []).concat([
           {
             "label": "Everyone sprints straight back into your own penalty box",
             "correct": false,
-            "feedback": "That is a low block, useful when protecting a late lead, but it wastes the chance to steal the ball in the danger zone."
+            "feedback": "A deep block is a strong 90-minute match plan too, yet Klopp specifically trained instant five-second counter-pressing to punish disorganized turnovers."
           },
           {
             "label": "Three nearest teammates immediately jump the ball and block the short exit passes",
@@ -10635,7 +10923,8 @@ window.EPISODES = (window.EPISODES || []).concat([
       "title": "Why the best playmaker is a turnover",
       "paragraphs": [
         "Most fans think winning matches is all about threading impossible passes through a packed wall. Klopp looked at the problem backwards: when is a defence ever most disorganized? Exactly one second after it wins the ball and starts stepping forward.",
-        "If your forwards attack the {{half-space}} lanes the moment possession flips, you do not have to break down ten defenders. You catch five of them facing the wrong way."
+        "If your forwards attack the {{half-space}} lanes the moment possession flips, you do not have to break down ten defenders. You catch five of them facing the wrong way.",
+        "Behind every fierce press sits {{rest-defence}}: the holding midfielders and centre-backs who protect empty grass if one pass beats the first wave."
       ]
     },
     "compareFormationId": "4-2-3-1"
@@ -10681,31 +10970,31 @@ window.EPISODES = (window.EPISODES || []).concat([
       },
       {
         "heading": "The Phone Call That Flipped Real Madrid",
-        "text": "In May 2009, right before visiting Real Madrid, Guardiola called Lionel Messi into his office and moved him off the right wing.",
+        "text": "Guardiola moved Lionel Messi off the wing to play {{false-nine}} in the 2009 Clásico. Madrid’s centre-backs refused to follow, handing Barça a 6-2 win and total control.",
         "callout": "REAL MADRID 2 - 6 BARCELONA  |  MADRID 2009",
         "formationId": "4-3-3-false9",
         "arrows": [
           {
             "from": [
-              46,
+              74,
               34
             ],
             "to": [
-              68,
-              16
+              58,
+              34
             ],
-            "kind": "pass"
+            "kind": "run"
           },
           {
             "from": [
-              68,
-              16
+              58,
+              34
             ],
             "to": [
-              80,
-              26
+              78,
+              14
             ],
-            "kind": "run"
+            "kind": "pass"
           }
         ],
         "ball": [
@@ -10749,7 +11038,7 @@ window.EPISODES = (window.EPISODES || []).concat([
       },
       {
         "heading": "Spain's 4-6-0 Crown",
-        "text": "Spain carried the same blueprint onto the international stage, sweeping Euro 2008, the 2010 World Cup, and Euro 2012.",
+        "text": "Spain started the run at Euro 2008, carried {{positional-play}} through the 2010 World Cup, and went strikerless with 4-6-0 to win Euro 2012.",
         "formationId": "4-3-3-false9",
         "arrows": [
           {
@@ -10984,7 +11273,7 @@ window.EPISODES = (window.EPISODES || []).concat([
           "arrows": [
             {
               "from": [
-                74,
+                71,
                 34
               ],
               "to": [
@@ -11093,8 +11382,8 @@ window.EPISODES = (window.EPISODES || []).concat([
                 34
               ],
               "to": [
-                70,
-                34
+                78,
+                18
               ],
               "kind": "pass"
             }
@@ -11194,12 +11483,12 @@ window.EPISODES = (window.EPISODES || []).concat([
           "arrows": [
             {
               "from": [
-                80,
-                28
+                78,
+                18
               ],
               "to": [
                 92,
-                28
+                30
               ],
               "kind": "pass"
             }
@@ -11263,14 +11552,14 @@ window.EPISODES = (window.EPISODES || []).concat([
         "arrows": [
           {
             "from": [
-              24,
+              68,
               34
             ],
             "to": [
-              46,
+              84,
               34
             ],
-            "kind": "pass"
+            "kind": "run"
           }
         ],
         "ball": [
@@ -11314,29 +11603,30 @@ window.EPISODES = (window.EPISODES || []).concat([
       {
         "heading": "What Came Next in Munich",
         "text": "Even Barcelona's peak did not stay frozen forever. In the 2012-13 Champions League semifinal, Jupp Heynckes's Bayern Munich hammered Barça 7-0 over two legs.",
-        "formationId": "4-3-3-false9",
+        "formationId": "4-2-3-1-press",
         "arrows": [
           {
             "from": [
-              46,
+              63,
               34
             ],
             "to": [
-              68,
-              52
+              74,
+              34
             ],
-            "kind": "pass"
+            "kind": "press"
           },
           {
             "from": [
-              68,
-              52
+              64,
+              13
             ],
             "to": [
-              82,
-              40
+              76,
+              18
             ],
-            "kind": "run"
+            "kind": "press",
+            "curve": 4
           }
         ],
         "ball": [
@@ -11389,9 +11679,9 @@ window.EPISODES = (window.EPISODES || []).concat([
             "feedback": "Fun to picture, disastrous against modern passing triangles."
           },
           {
-            "label": "A faster, more vertical pressing evolution that keeps the ball smartly and punishes tired legs",
+            "label": "Compact low/mid-block counters or faster, more vertical pressing",
             "correct": true,
-            "feedback": "Exactly. Heynckes's Bayern beat Barcelona by evolving the style with greater physical power and sharper vertical breaks."
+            "feedback": "Exactly. Both Mourinho’s disciplined blocks (Inter 2010, Chelsea 2012) and Heynckes’s vertical Bayern (2013) proved possession teams are never unbeatable."
           },
           {
             "label": "Banning passes shorter than twenty metres",
@@ -11405,7 +11695,8 @@ window.EPISODES = (window.EPISODES || []).concat([
       "title": "Why the game never truly ends",
       "paragraphs": [
         "In 2007, Roberto Mancini joked that nothing tactically new was left in football, only better fitness. Six years later, teams were winning Europe without a classic number 9 and pressing in coordinated waves from the opening kick.",
-        "As long as eleven humans chase one ball across a giant patch of grass, space will stay scarce and imaginations will keep finding cracks. Every time somebody announces football is solved, a coach somewhere is already sharpening the next surprise."
+        "As long as eleven humans chase one ball across a giant patch of grass, space will stay scarce and imaginations will keep finding cracks. Every time somebody announces football is solved, a coach somewhere is already sharpening the next surprise.",
+        "Soon after 2013, the back three returned as a fluid 3-4-2-1 attacking structure: wing-backs pin the opposition back five while a compact double pivot guards rest defence."
       ]
     },
     "compareFormationId": "1-1-8"
@@ -11539,6 +11830,19 @@ window.EPISODES = (window.EPISODES || []).concat([
     }, svg);
     dir.textContent = "ATTACK DIRECTION  \u2192";
 
+    // Positional play 5-corridor overlay (toggled by Zones button)
+    var zonesLayer = el("g", { class: "pb-zones-layer" }, svg);
+    var zoneY = [0, 13.84, 24.84, 43.16, 54.16, 68];
+    var zoneLabels = ["WIDE", "HALF-SPACE", "CENTRE", "HALF-SPACE", "WIDE"];
+    for (var z = 1; z < zoneY.length - 1; z++) {
+      el("line", { x1: 0, y1: zoneY[z], x2: 100, y2: zoneY[z], class: "pb-zone-line" }, zonesLayer);
+    }
+    for (var zl = 0; zl < zoneLabels.length; zl++) {
+      var midY = (zoneY[zl] + zoneY[zl + 1]) / 2 + 0.7;
+      var zt = el("text", { x: 50, y: midY, "text-anchor": "middle", class: "pb-zone-label" }, zonesLayer);
+      zt.textContent = zoneLabels[zl];
+    }
+
     // Layers
     var arrowLayer = el("g", { class: "pb-arrows" }, svg);
     var awayLayer = el("g", { class: "pb-away-layer" }, svg);
@@ -11626,6 +11930,20 @@ window.EPISODES = (window.EPISODES || []).concat([
       });
       actions.appendChild(this.labelBtn);
 
+      this.showZones = false;
+      this.zonesBtn = document.createElement("button");
+      this.zonesBtn.type = "button";
+      this.zonesBtn.className = "pb-toggle-btn";
+      this.zonesBtn.setAttribute("aria-pressed", "false");
+      this.zonesBtn.textContent = "Zones: Off";
+      this.zonesBtn.addEventListener("click", function () {
+        self.showZones = !self.showZones;
+        self.svg.classList.toggle("pb-zones-on", self.showZones);
+        self.zonesBtn.setAttribute("aria-pressed", String(self.showZones));
+        self.zonesBtn.textContent = self.showZones ? "Zones: On" : "Zones: Off";
+      });
+      actions.appendChild(this.zonesBtn);
+
       bar.appendChild(meta);
       bar.appendChild(actions);
       this.container.appendChild(bar);
@@ -11711,6 +12029,7 @@ window.EPISODES = (window.EPISODES || []).concat([
             if (p) { p.x = pt.x; p.y = pt.y; }
           }
           self.hasCustomMove = true;
+          self.arrowLayer.innerHTML = "";
           if (self.resetShapeBtn) self.resetShapeBtn.classList.remove("view-hidden");
         });
 
@@ -11948,21 +12267,34 @@ window.EPISODES = (window.EPISODES || []).concat([
         else if (a.kind === "run") { colorName = "gold"; isDashed = true; }
         else if (a.kind === "press") { colorName = "red"; isDashed = true; }
       }
-      var lineAttrs = {
-        x1: (x1 + ux * startTrim).toFixed(2),
-        y1: (y1 + uy * startTrim).toFixed(2),
-        x2: (x2 - ux * endTrim).toFixed(2),
-        y2: (y2 - uy * endTrim).toFixed(2),
+      var tx1 = x1 + ux * startTrim;
+      var ty1 = y1 + uy * startTrim;
+      var tx2 = x2 - ux * endTrim;
+      var ty2 = y2 - uy * endTrim;
+      var commonAttrs = {
         stroke: ARROW_COLORS[colorName],
         "stroke-width": isDashed ? "0.8" : "0.88",
         "stroke-linecap": "round",
+        fill: "none",
         "marker-end": "url(#pb-arrow-" + colorName + "-" + self.instanceId + ")",
         class: "pb-arrow-line"
       };
       if (isDashed) {
-        lineAttrs["stroke-dasharray"] = "2.1 1.5";
+        commonAttrs["stroke-dasharray"] = "2.1 1.5";
       }
-      el("line", lineAttrs, self.arrowLayer);
+      if (typeof a.curve === "number" && a.curve !== 0) {
+        // Quadratic Bezier arc perpendicular to arrow direction
+        var cx = (tx1 + tx2) / 2 - uy * a.curve;
+        var cy = (ty1 + ty2) / 2 + ux * a.curve;
+        commonAttrs.d = "M " + tx1.toFixed(2) + " " + ty1.toFixed(2) + " Q " + cx.toFixed(2) + " " + cy.toFixed(2) + " " + tx2.toFixed(2) + " " + ty2.toFixed(2);
+        el("path", commonAttrs, self.arrowLayer);
+      } else {
+        commonAttrs.x1 = tx1.toFixed(2);
+        commonAttrs.y1 = ty1.toFixed(2);
+        commonAttrs.x2 = tx2.toFixed(2);
+        commonAttrs.y2 = ty2.toFixed(2);
+        el("line", commonAttrs, self.arrowLayer);
+      }
     });
   };
 
@@ -12660,7 +12992,7 @@ window.EPISODES = (window.EPISODES || []).concat([
 
       var prompt = document.createElement("p");
       prompt.className = "puzzle-prompt";
-      prompt.textContent = pz.prompt;
+      prompt.innerHTML = renderGlossaryText(pz.prompt);
       card.appendChild(prompt);
 
       var optsWrap = document.createElement("div");

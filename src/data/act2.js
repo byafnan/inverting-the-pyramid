@@ -1001,22 +1001,23 @@ window.EPISODES = (window.EPISODES || []).concat([
         "prompt": "What dilemma did Nándor Hidegkuti force onto England's centre-half Harry Johnston at Wembley?",
         "options": [
           {
-            "label": "Follow him deep and leave a giant hole, or stay back and let him dictate play unmarked.",
+            "label": "Hold your line so the centre-half protects the box while midfielders screen Hidegkuti.",
             "correct": true,
-            "feedback": "Dead on. Either decision cracked England's W-M open, and Puskas and Kocsis feasted on the space."
+            "feedback": "Sharp. Protecting the central zone stops the inside forwards bursting into space."
           },
           {
-            "label": "Choose whether to take throw-ins or corners for Hungary.",
+            "label": "Follow Hidegkuti deep and leave a gap behind for Puskás and Kocsis.",
             "correct": false,
-            "feedback": "His movement pulled the entire centre of England's defence apart."
+            "feedback": "That is exactly the trap Hungary laid at Wembley."
           },
           {
-            "label": "Switch jerseys at halftime to confuse the crowd.",
+            "label": "Order both full-backs to pinch inside permanently beside the stopper.",
             "correct": false,
-            "feedback": "Shirt numbers stayed the same. Hidegkuti simply refused to stand where a number nine belonged."
+            "feedback": "That leaves the entire flanks wide open for Hungary to switch play."
           }
         ],
-        "id": "ch06-p1"
+        "id": "ch06-p1",
+        "formationId": "mm"
       },
       {
         "prompt": "Which teammate dropped deeper to let József Bozsik push forward as Hungary's playmaker?",
@@ -1151,31 +1152,20 @@ window.EPISODES = (window.EPISODES || []).concat([
       },
       {
         "heading": "Zagallo Does the Dirty Work",
-        "text": "A 4-2-4 looks suicidal if four forwards refuse to defend.",
+        "text": "A 4-2-4 looks suicidal if four forwards refuse to defend. Mário Zagallo tucked inside on the left to become a third midfielder, turning Brazil into a fluid 4-3-3 without the ball.",
         "callout": "BRAZIL 5 - 2 SWEDEN  |  STOCKHOLM 1958",
-        "formationId": "4-2-4",
+        "formationId": "4-3-3",
         "arrows": [
           {
             "from": [
-              64,
-              24
+              65,
+              12
             ],
             "to": [
-              72,
-              34
+              48,
+              20
             ],
-            "kind": "press"
-          },
-          {
-            "from": [
-              64,
-              44
-            ],
-            "to": [
-              72,
-              34
-            ],
-            "kind": "press"
+            "kind": "run"
           }
         ],
         "ball": [

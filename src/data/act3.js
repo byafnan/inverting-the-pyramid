@@ -12,7 +12,7 @@ window.EPISODES = (window.EPISODES || []).concat([
     "beats": [
       {
         "heading": "Tea at Five and Long Kicks",
-        "text": "In March 1960, Helenio Herrera stood at Birmingham Airport after his Barcelona side battered Wolves 9-2 on aggregate. He told reporters that English clubs played with huge strength and zero modern method.",
+        "text": "Stan Cullis won three English league titles with Wolves using fierce direct football before Barcelona exposed it 9-2 in 1960. Speed and toughness overwhelmed domestic rivals, yet dry continental turf punished blind long balls.",
         "formationId": "wm",
         "arrows": [
           {
@@ -133,9 +133,33 @@ window.EPISODES = (window.EPISODES || []).concat([
       },
       {
         "heading": "Alf Ramsey and the Wingless Wonders",
-        "text": "Alf Ramsey proved English pragmatism could win the biggest prize. At Ipswich in 1962 he used a skewed 4-2-4, letting right winger Roy Stephenson stay wide while Jimmy Leadbetter tucked deep on the left.",
+        "text": "Alf Ramsey won the 1962 title at Ipswich with an asymmetric 4-2-4. For England in 1966 he ditched wingers completely, packing central midfield in a diamond while overlapping full-backs gave width.",
         "callout": "ENGLAND 4 - 2 WEST GERMANY  |  WEMBLEY 1966",
-        "formationId": "4-4-2-diamond"
+        "formationId": "4-4-2-diamond",
+        "arrows": [
+          {
+            "from": [
+              26,
+              11
+            ],
+            "to": [
+              58,
+              10
+            ],
+            "kind": "run"
+          },
+          {
+            "from": [
+              26,
+              57
+            ],
+            "to": [
+              58,
+              58
+            ],
+            "kind": "run"
+          }
+        ]
       }
     ],
     "puzzles": [
@@ -189,7 +213,8 @@ window.EPISODES = (window.EPISODES || []).concat([
         "On dry European grass against rested technicians, the magic faded fast. Reep's charts still survived inside English coaching manuals for decades because long balls looked simple, cheap to drill, and comforting whenever a team panicked."
       ]
     },
-    "unlockFormation": "4-4-2-diamond"
+    "unlockFormation": "4-4-2-diamond",
+    "compareFormationId": "wm"
   },
   {
     "id": "ch09",
@@ -439,21 +464,22 @@ window.EPISODES = (window.EPISODES || []).concat([
         "prompt": "An opponent keeps pulling your best defender out of position by dragging him into midfield. What Maslov idea fixes this?",
         "options": [
           {
-            "label": "Take off a midfielder and add a second goalkeeper",
+            "label": "Drop the back four five yards deeper and keep strict man-marking.",
             "correct": false,
-            "feedback": "Football laws only allow one keeper, so you would just play short-handed."
+            "feedback": "Dropping deeper just gives the opponent extra time to pick a killer pass."
           },
           {
-            "label": "Tell your defender to follow the striker all the way to the corner flag",
+            "label": "Swap your fastest forward into defence to chase the roaming attacker.",
             "correct": false,
-            "feedback": "That opens a massive empty lane directly in front of your goal."
+            "feedback": "You sacrifice attacking threat and still leave holes in your shape."
           },
           {
-            "label": "Switch to zonal marking so each defender protects a patch of grass and hands runners off",
+            "label": "Switch to zonal marking so each defender guards grass and hands runners off.",
             "correct": true,
             "feedback": "Spot on. Defending space instead of chasing one shirt keeps your back line intact."
           }
-        ]
+        ],
+        "formationId": "4-4-2-press"
       }
     ],
     "deepCut": {
@@ -539,30 +565,30 @@ window.EPISODES = (window.EPISODES || []).concat([
         "arrows": [
           {
             "from": [
-              46,
-              34
+              35,
+              11
             ],
             "to": [
-              68,
-              52
+              72,
+              12
             ],
-            "kind": "pass"
+            "kind": "run"
           },
           {
             "from": [
-              68,
-              52
+              47,
+              41
             ],
             "to": [
-              82,
-              40
+              69,
+              14
             ],
-            "kind": "run"
+            "kind": "pass"
           }
         ],
         "ball": [
-          68,
-          52
+          47,
+          41
         ]
       },
       {
@@ -627,12 +653,12 @@ window.EPISODES = (window.EPISODES || []).concat([
               "y": 12
             },
             {
-              "id": "lcb",
+              "id": "cb",
               "x": 30,
               "y": 24
             },
             {
-              "id": "rcb",
+              "id": "rb",
               "x": 30,
               "y": 44
             },
@@ -707,12 +733,12 @@ window.EPISODES = (window.EPISODES || []).concat([
               "y": 11
             },
             {
-              "id": "lcb",
+              "id": "cb",
               "x": 28,
               "y": 25
             },
             {
-              "id": "rcb",
+              "id": "rb",
               "x": 28,
               "y": 43
             },
@@ -787,12 +813,12 @@ window.EPISODES = (window.EPISODES || []).concat([
               "y": 10
             },
             {
-              "id": "lcb",
+              "id": "cb",
               "x": 29,
               "y": 25
             },
             {
-              "id": "rcb",
+              "id": "rb",
               "x": 29,
               "y": 43
             },
@@ -878,12 +904,12 @@ window.EPISODES = (window.EPISODES || []).concat([
               "y": 14
             },
             {
-              "id": "lcb",
+              "id": "cb",
               "x": 34,
               "y": 25
             },
             {
-              "id": "rcb",
+              "id": "rb",
               "x": 34,
               "y": 43
             },
@@ -898,9 +924,9 @@ window.EPISODES = (window.EPISODES || []).concat([
               "y": 36
             },
             {
-              "id": "cf",
-              "x": 82,
-              "y": 37
+              "id": "ss",
+              "x": 80,
+              "y": 24
             }
           ],
           "arrows": [
@@ -1110,21 +1136,22 @@ window.EPISODES = (window.EPISODES || []).concat([
         "prompt": "In 1962 Brazil dropped Mário Zagallo deeper off the left wing. What did that tweak fix?",
         "options": [
           {
-            "label": "It let Brazil remove their goalkeeper during corner kicks.",
+            "label": "Mark every opponent player individually with zero cover behind.",
             "correct": false,
-            "feedback": "Even Brazil kept Gilmar firmly in goal."
+            "feedback": "One dribble beats the whole line when nobody covers space behind."
           },
           {
-            "label": "It added an extra midfielder without losing attacking balance when Garrincha stayed high.",
+            "label": "Add a disciplined midfielder to win duels and shield the front line.",
             "correct": true,
-            "feedback": "Correct. A two-man midfield got stretched easily, so Zagallo's tracking created a rock-solid 4-3-3 spine."
+            "feedback": "Correct. Balance lets creative forwards attack without getting caught on the break."
           },
           {
-            "label": "It copied catenaccio by placing a permanent sweeper behind both centre-backs.",
+            "label": "Push wingers higher and ask your midfielders to stay wide.",
             "correct": false,
-            "feedback": "Brazil stayed with a flat back four instead of a libero."
+            "feedback": "Stretching wide leaves the central corridor wide open on turnovers."
           }
-        ]
+        ],
+        "formationId": "4-3-3"
       }
     ],
     "deepCut": {

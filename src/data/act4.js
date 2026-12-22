@@ -1127,7 +1127,7 @@ window.EPISODES = (window.EPISODES || []).concat([
       },
       {
         "heading": "Revie, Clough, and British Glory",
-        "text": "The seventies and early eighties belonged to English clubs in Europe.",
+        "text": "The seventies belonged to smart English pragmatism: Don Revie built tough Leeds, Brian Clough won back-to-back European Cups at Forest with crisp passing, and Bob Paisley dominated Europe from Liverpool’s boot room.",
         "formationId": "4-3-3",
         "arrows": [
           {
@@ -1326,30 +1326,30 @@ window.EPISODES = (window.EPISODES || []).concat([
       },
       {
         "heading": "Beckenbauer Finishes the Job",
-        "text": "Four years later in Italy, Franz Beckenbauer used the exact same 3-5-2 blueprint to win the 1990 World Cup.",
+        "text": "A {{wing-back}} owns an entire touchline, dropping into a back five without the ball and pinning wide to create a 3-2-5 in attack. The weak spot opens behind him on a quick {{switch-of-play}}.",
         "formationId": "3-5-2",
         "arrows": [
           {
             "from": [
-              46,
-              34
+              44,
+              9
             ],
             "to": [
               68,
-              52
+              9
             ],
-            "kind": "pass"
+            "kind": "run"
           },
           {
             "from": [
-              68,
-              52
+              26,
+              46
             ],
             "to": [
-              82,
-              40
+              66,
+              12
             ],
-            "kind": "run"
+            "kind": "pass"
           }
         ],
         "ball": [
@@ -1442,6 +1442,216 @@ window.EPISODES = (window.EPISODES || []).concat([
         "Once wing-backs learned to defend wide and attack like wingers, the back three stopped looking dusty and old-fashioned. Whenever teams face two dangerous strikers today, the three-man wall quietly sneaks straight back onto the chalkboard."
       ]
     },
-    "compareFormationId": "4-4-2-press"
+    "compareFormationId": "4-4-2-press",
+    "replay": {
+      "title": "Back Three Morph: 5-3-2 to 3-2-5",
+      "caption": "Watch wing-backs drop into a compact back five, then fly high to pin opponents wide.",
+      "formationId": "3-5-2",
+      "steps": [
+        {
+          "label": "1. Defending as a back five",
+          "caption": "Without the ball, both wing-backs drop level with the centre-backs to protect the entire box width.",
+          "ball": [
+            68,
+            34
+          ],
+          "home": [
+            {
+              "id": "lwb",
+              "x": 26,
+              "y": 10
+            },
+            {
+              "id": "rwb",
+              "x": 26,
+              "y": 58
+            },
+            {
+              "id": "lcm",
+              "x": 46,
+              "y": 20
+            },
+            {
+              "id": "rcm",
+              "x": 46,
+              "y": 48
+            }
+          ],
+          "opponent": [
+            {
+              "role": "LW",
+              "x": 64,
+              "y": 12
+            },
+            {
+              "role": "ST",
+              "x": 68,
+              "y": 34
+            },
+            {
+              "role": "RW",
+              "x": 64,
+              "y": 56
+            }
+          ],
+          "arrows": [
+            {
+              "from": [
+                44,
+                9
+              ],
+              "to": [
+                26,
+                10
+              ],
+              "kind": "run"
+            },
+            {
+              "from": [
+                44,
+                59
+              ],
+              "to": [
+                26,
+                58
+              ],
+              "kind": "run"
+            }
+          ]
+        },
+        {
+          "label": "2. Attacking as a 3-2-5",
+          "caption": "In possession, wing-backs race high to pin the opponent back line while the spare centre-back keeps rest defence.",
+          "ball": [
+            42,
+            34
+          ],
+          "home": [
+            {
+              "id": "sw",
+              "x": 24,
+              "y": 34
+            },
+            {
+              "id": "lwb",
+              "x": 68,
+              "y": 9
+            },
+            {
+              "id": "rwb",
+              "x": 68,
+              "y": 59
+            },
+            {
+              "id": "lcm",
+              "x": 46,
+              "y": 24
+            },
+            {
+              "id": "rcm",
+              "x": 46,
+              "y": 44
+            }
+          ],
+          "opponent": [
+            {
+              "role": "LB",
+              "x": 76,
+              "y": 12
+            },
+            {
+              "role": "CB",
+              "x": 78,
+              "y": 34
+            },
+            {
+              "role": "RB",
+              "x": 76,
+              "y": 56
+            }
+          ],
+          "arrows": [
+            {
+              "from": [
+                42,
+                34
+              ],
+              "to": [
+                68,
+                9
+              ],
+              "kind": "pass"
+            },
+            {
+              "from": [
+                44,
+                59
+              ],
+              "to": [
+                68,
+                59
+              ],
+              "kind": "run"
+            }
+          ]
+        },
+        {
+          "label": "3. The switch-of-play danger",
+          "caption": "If possession turns over while both wing-backs are high, one fast diagonal switch attacks empty grass behind them.",
+          "ball": [
+            72,
+            56
+          ],
+          "home": [
+            {
+              "id": "lwb",
+              "x": 68,
+              "y": 9
+            },
+            {
+              "id": "rwb",
+              "x": 68,
+              "y": 59
+            },
+            {
+              "id": "lcb",
+              "x": 28,
+              "y": 20
+            },
+            {
+              "id": "rcb",
+              "x": 28,
+              "y": 48
+            }
+          ],
+          "opponent": [
+            {
+              "role": "CM",
+              "x": 44,
+              "y": 24
+            },
+            {
+              "role": "RW",
+              "x": 68,
+              "y": 56
+            }
+          ],
+          "arrows": [
+            {
+              "from": [
+                44,
+                24
+              ],
+              "to": [
+                72,
+                56
+              ],
+              "kind": "pass",
+              "curve": -6
+            }
+          ]
+        }
+      ]
+    }
   }
 ]);

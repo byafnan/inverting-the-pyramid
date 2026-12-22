@@ -128,5 +128,30 @@ window.GLOSSARY = {
     term: "Tiki-taka",
     short: "Quick, short passing built to keep the ball and pull opponents apart.",
     detail: "Popularized by Barcelona and Spain around 2008 to 2012. At its sharpest, short passes tire rivals mentally and open sudden killing lanes."
+  },
+  "positional-play": {
+    term: "Positional play",
+    short: "Using short passes to move opponents and find a free teammate in space.",
+    detail: "Called juego de posición in Spain. Unlike passing just to keep the ball, positional play stations players across width, depth, and half-spaces to provoke one opponent to step out."
+  },
+  "third-man-run": {
+    term: "Third-man run",
+    short: "Passing to a pinned teammate who lays it off for a third player running forward.",
+    detail: "Because defenders stare at the ball and its receiver, the third player arrives facing goal in open grass. It is the cleanest way to break a press."
+  },
+  "rest-defence": {
+    term: "Rest defence",
+    short: "The defenders and holding players you keep positioned behind the ball while attacking.",
+    detail: "Strong rest defence stops counterattacks before they start by marking enemy strikers and covering open transition lanes while teammates push forward."
+  },
+  "mid-block": {
+    term: "Mid-block",
+    short: "Defending compactly near the halfway line instead of deep in your box or high upfield.",
+    detail: "A mid-block invites opponents into wide zones, denies space between the lines, and lets you break fast into the grass left behind advancing full-backs."
+  },
+  "compactness": {
+    term: "Compactness",
+    short: "Keeping short vertical and horizontal gaps between your lines without the ball.",
+    detail: "When defenders, midfielders, and forwards stay close together, opponents cannot slip passes through the middle and must kick wide or backward."
   }
 };

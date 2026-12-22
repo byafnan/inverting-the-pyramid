@@ -615,7 +615,7 @@
 
       var prompt = document.createElement("p");
       prompt.className = "puzzle-prompt";
-      prompt.textContent = pz.prompt;
+      prompt.innerHTML = renderGlossaryText(pz.prompt);
       card.appendChild(prompt);
 
       var optsWrap = document.createElement("div");
